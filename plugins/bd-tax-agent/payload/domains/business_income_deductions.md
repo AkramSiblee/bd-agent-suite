@@ -55,3 +55,4 @@ status: updated 2026-11-06; [V] from ITA English text (current to FA 2024) and F
 
 ## 7. Sources
 - Income Tax Act 2023 ss.45-56, 67, 70-75 (Authentic English Text) `[V]`; Finance Act 2026 ss.41-50, 56, 58-59 `[V]`.
+- See also: Partner remuneration (s.55(b)) and the s.73 audit test for firms: `partnership_firm_aop_taxation.md`.

@@ -1,0 +1,16 @@
+{
+  "assessment_year": "2026-27",
+  "income_year_end": "2026-06-30",
+  "category": "non_listed_company",
+  "company_name": "C07 Cash-heavy distributor",
+  "turnover": 300000000,
+  "accounting_profit": 25000000,
+  "expenses": {
+    "payments_total_excl_salary_rent_raw_materials": 40000000,
+    "payments_non_bank": 24000000,
+    "perquisites_by_employee": [
+      4000000,
+      1500000
+    ]
+  }
+}

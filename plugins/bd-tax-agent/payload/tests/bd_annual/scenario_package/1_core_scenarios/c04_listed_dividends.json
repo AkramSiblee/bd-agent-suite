@@ -1,0 +1,15 @@
+{
+  "assessment_year": "2026-27",
+  "income_year_end": "2026-06-30",
+  "category": "listed_ge10pct_float",
+  "company_name": "C04 Listed company",
+  "turnover": 2000000000,
+  "accounting_profit": 150000000,
+  "bank_transfer_compliant": true,
+  "dividends": {
+    "post_tax_profit": 120000000,
+    "cash_dividend": 20000000,
+    "stock_dividend": 30000000
+  },
+  "source_tax_credit": 12000000
+}

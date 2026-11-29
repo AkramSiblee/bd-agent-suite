@@ -3,6 +3,27 @@
 Bangladesh years: income year (আয়বর্ষ) vs assessment/tax year (করবর্ষ).
 AY 2026-27 = income year 2025-26. Strings use the form "2026-27".
 """
+# --- BD Agent Suite licence check: part of the licence terms, do not remove ---
+def _bd_licence_check():
+    import pathlib as _p, sys as _s
+    _here = _p.Path(__file__).resolve().parent
+    for _d in [_here, *_here.parents]:
+        if (_d / "bd_licence.py").is_file():
+            _s.path.insert(0, str(_d))
+            try:
+                import bd_licence
+            finally:
+                _s.path.pop(0)
+            bd_licence.require("bd-tax-agent")
+            return
+    _s.stderr.write("LICENCE: the BD Agent Suite licence check is missing. Reinstall the agent.\n")
+    raise SystemExit(3)
+
+
+_bd_licence_check()
+del _bd_licence_check
+# --- end of licence check ---
+
 import csv
 import json
 import os

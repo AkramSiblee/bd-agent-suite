@@ -33,3 +33,4 @@ status: updated 2026-11-06; [V] from FA 2026 gazette and ITA English text
 
 ## 7. Sources
 - Finance Act 2026 ss.23, 28-29, 72, 158 `[V]`; ITA 2023 ss.2(81), 22, 23, 117, 119; Sixth Sch. Part 1 paras 32, 36; Seventh Sch. (Authentic English Text) `[V]`.
+- See also: Deemed dividends (s.2(81)(g)) and shareholder loans: `shareholder_related_party_payments.md`; salary vs dividend for owners: `owner_manager_planning.md` and `calc_ownermgr.py`.

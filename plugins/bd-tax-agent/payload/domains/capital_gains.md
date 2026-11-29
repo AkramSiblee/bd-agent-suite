@@ -52,3 +52,5 @@ status: updated 2026-11-06; [V] from ITA English text (current to FA 2024, with 
 
 ## 7. Sources
 - Income Tax Act 2023 ss.2(77), 41, 57-61, 67, 125-126; Sixth Schedule Part 1 para 36; Seventh Schedule para 1; Eighth Schedule Part 1 (Authentic English Text) `[V]`; Finance Act 2026 ss.23, 51-52, 54, 76, 158 `[V]`.
+- See also: Amalgamation and demerger tests (75% continuity, non-share consideration, loss carry-over, WDV cap): `reorganisations_amalgamation.md`; share vs asset sale on exit: `owner_manager_planning.md`.
+- See also: Cost of inherited assets: `trusts_estates_inheritance.md` §1.5.

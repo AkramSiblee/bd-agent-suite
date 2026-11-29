@@ -28,3 +28,4 @@ status: updated 2026-11-06; FA 2026 provisions [V]; platform VAT rates [S]
 
 ## 7. Sources
 - PwC Key Amendments.
+- See also: Freelancers' and creators' income tax, the bank-transfer condition and crypto: `freelance_digital_crypto_income.md`.

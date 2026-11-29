@@ -1,0 +1,10 @@
+{
+  "intake": {
+    "company_name": "X",
+    "assessment_year": "2022-23",
+    "category": "non_listed_company",
+    "turnover": 1,
+    "accounting_profit": 1
+  },
+  "error_contains": "Ordinance"
+}

@@ -42,3 +42,4 @@ status: updated 2026-11-06; [V] from ITA English text and FA 2026 gazette
 
 ## 7. Sources
 - Income Tax Act 2023 ss.46, 52-53, 55, 197, 230-242, 276-279 (Authentic English Text) `[V]`; Finance Act 2026 ss.23, 42, 45-46, 116, 130 `[V]`.
+- See also: Domestic related-party payments (12% interest floor, rent, director pay): `shareholder_related_party_payments.md`.

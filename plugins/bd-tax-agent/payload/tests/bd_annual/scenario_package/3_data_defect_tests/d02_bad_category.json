@@ -1,0 +1,10 @@
+{
+  "intake": {
+    "company_name": "X",
+    "assessment_year": "2026-27",
+    "category": "plc",
+    "turnover": 1,
+    "accounting_profit": 1
+  },
+  "error_contains": "category"
+}

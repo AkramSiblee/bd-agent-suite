@@ -54,3 +54,4 @@ status: updated 2026-11-08; FY 2025-26 TDS rule tables (SRO 157/269/362/379/317 
 
 ## 7. Sources
 - Income Tax Act 2023 Part 7 (Authentic English Text, current to FA 2024) `[V]`; Finance Act 2026 ss.49-50, 65-86, 160 `[V]`; Tax Deducted at Source Rules 2026 `[S, not yet read]`.
+- See also: Deposit and return dates with the holiday shift: `calc_keydates.tds_deposit_due`, `withholding_return_dates` – `key_dates_calendar.md`.

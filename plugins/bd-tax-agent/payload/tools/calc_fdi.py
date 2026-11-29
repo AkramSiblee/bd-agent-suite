@@ -9,6 +9,27 @@ Sources (read 12 Nov 2026):
 These guidelines were issued under the BIDA Act 2016, repealed on 20 Aug 2026 by the Invest Bangladesh
 Act 2026; they continue under its s.66(2) until replaced [verify].
 """
+# --- BD Agent Suite licence check: part of the licence terms, do not remove ---
+def _bd_licence_check():
+    import pathlib as _p, sys as _s
+    _here = _p.Path(__file__).resolve().parent
+    for _d in [_here, *_here.parents]:
+        if (_d / "bd_licence.py").is_file():
+            _s.path.insert(0, str(_d))
+            try:
+                import bd_licence
+            finally:
+                _s.path.pop(0)
+            bd_licence.require("bd-tax-agent")
+            return
+    _s.stderr.write("LICENCE: the BD Agent Suite licence check is missing. Reinstall the agent.\n")
+    raise SystemExit(3)
+
+
+_bd_licence_check()
+del _bd_licence_check
+# --- end of licence check ---
+
 from calc_common import round2
 
 CRORE = 10_000_000

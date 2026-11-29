@@ -1,5 +1,20 @@
 # What's new in the BD Tax Agent
 
+## 0.2.0
+- **Annual company tax, rebuilt**: fill the new Excel intake (`templates/Company_Intake_Workbook.xlsx`, with a live
+  Dashboard tab) and the agent now works out tax depreciation (Third Schedule), the s.55 expense limits, losses brought
+  forward (6 years), excess turnover tax brought forward, the tobacco surcharge, the listed-company dividend taxes and
+  next year's advance-tax instalments, then writes a results workbook and a Word report.
+- **Company secretarial documents**: fill `templates/Corporate_Intake_Workbook.xlsx` and say "process corporate input"
+  to get draft RJSC documents (board and allotment resolutions, Forms IX, XII, XV, 117, VIII, IV, VI particulars, AGM
+  notice and minutes, Schedule X sheet, share certificate, registers, checklists), with deadlines and fees.
+- **Client letters**: intake questionnaire, engagement letter, document request lists and 12 email templates in
+  `templates/communications/`.
+- **Better reports**: cover page, contents, your firm's colours, page headers and footers, redesigned slides.
+- **New topics**: payroll and employer duties, key dates, partnership firms and AOPs, trusts and inheritance, NGOs and
+  charities, payments to shareholders and directors, salary vs dividend for owners, mergers and reorganisations,
+  freelancers and crypto, and a line-by-line guide to the return forms.
+
 ## 0.1.0
 - First release as a plugin of the BD Agent Suite. Installs into its own folder with `/bd-tax-agent:setup`; updates
   to the knowledge base, rates and calculators now arrive automatically instead of by `git pull`.

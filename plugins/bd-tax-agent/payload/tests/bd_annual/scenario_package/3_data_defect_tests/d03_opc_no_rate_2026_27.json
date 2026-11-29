@@ -1,0 +1,10 @@
+{
+  "intake": {
+    "company_name": "X",
+    "assessment_year": "2026-27",
+    "category": "one_person_company",
+    "turnover": 1,
+    "accounting_profit": 1
+  },
+  "error_contains": "No verified company rate"
+}

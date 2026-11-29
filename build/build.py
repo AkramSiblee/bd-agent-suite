@@ -11,7 +11,8 @@ For each agent it:
   2. drops the agent's `exclude` patterns (publisher-only tools, internal research notes);
   3. applies `replace`, `strip_sections` and `append` edits, then copies the plugin's own `overrides/` on top;
   4. writes plugins/<agent>/payload/ and payload-manifest.json (sha256 per file);
-  5. copies the shared code (agent_sync.py, bd_licence.py, dashboard/) and writes bin/<agent>-sync.
+  5. copies the shared code (agent_sync.py, bd_licence.py, dashboard/) and writes bin/<agent>-sync;
+  6. inserts the licence check (bd_licence.require) into every file matching the agent's `licence_check` globs.
 
 The source folder is only read, never changed. Refuses to build if the source has uncommitted changes to files that
 ship (pass --allow-dirty to override while testing).
@@ -88,6 +89,51 @@ def transform(rel, data, acfg):
     return text.encode("utf-8")
 
 
+LICENCE_SNIPPET = """# --- BD Agent Suite licence check: part of the licence terms, do not remove ---
+def _bd_licence_check():
+    import pathlib as _p, sys as _s
+    _here = _p.Path(__file__).resolve().parent
+    for _d in [_here, *_here.parents]:
+        if (_d / "bd_licence.py").is_file():
+            _s.path.insert(0, str(_d))
+            try:
+                import bd_licence
+            finally:
+                _s.path.pop(0)
+            bd_licence.require("{agent}")
+            return
+    _s.stderr.write("LICENCE: the BD Agent Suite licence check is missing. Reinstall the agent.\\n")
+    raise SystemExit(3)
+
+
+_bd_licence_check()
+del _bd_licence_check
+# --- end of licence check ---
+"""
+
+
+def inject_licence(text, agent):
+    """Insert the licence check after the module docstring and any `from __future__` imports."""
+    if "_bd_licence_check" in text:
+        return text
+    lines = text.splitlines(keepends=True)
+    i = 1 if lines and lines[0].startswith("#!") else 0
+    head = lines[i].lstrip() if i < len(lines) else ""
+    for q in ('"""', "'''"):
+        if head.startswith(q):
+            if head.count(q) >= 2:
+                i += 1
+            else:
+                i += 1
+                while i < len(lines) and q not in lines[i]:
+                    i += 1
+                i += 1
+            break
+    while i < len(lines) and lines[i].startswith("from __future__"):
+        i += 1
+    return "".join(lines[:i]) + LICENCE_SNIPPET.format(agent=agent) + "\n" + "".join(lines[i:])
+
+
 def build(name, check=False, allow_dirty=False):
     acfg = CFG["agents"][name]
     src = (ROOT / acfg["source"]).resolve()
@@ -103,6 +149,8 @@ def build(name, check=False, allow_dirty=False):
         p = src / rel
         if p.is_file():
             content[rel] = transform(rel, p.read_bytes(), acfg)
+            if any(fnmatch.fnmatch(rel, g) for g in acfg.get("licence_check", [])):
+                content[rel] = inject_licence(content[rel].decode("utf-8"), name).encode("utf-8")
     over = plugin / "overrides"
     if over.is_dir():
         for p in sorted(over.rglob("*")):

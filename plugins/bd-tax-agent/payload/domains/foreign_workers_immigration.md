@@ -75,8 +75,8 @@ USD per month, by post level and nationality group:
 - No organisation or NGO may run voluntary activities with foreign donations without **registration with the NGO Affairs Bureau** (s.3, substituted by Act 54 of 2026). Registration and renewal last **10 years**. Apply for renewal **6 months** before expiry (s.4(7)-(8)).
 - **Foreign advisers, experts or officers** on an approved project: apply to the Director-General for **security clearance** for appointment or extension (s.8(1)). The proposal must stay within the **person-months** in the approved project (s.8(2)). The Bureau sends it to the Ministry of Home Affairs. If the Ministry does not reply in the prescribed time, the DG may approve with reasons (s.8(3)-(5)).
 - Other limits:
-  - administrative costs may not exceed **20%** of a project's approved cost (s.7(8));
-  - foreign donations up to **BDT 50 lakh** a year need no Bureau approval, but the Bureau must be told in advance and an audit report filed at the end (s.7(9));
+  - administrative costs may not exceed **20%** of a project's approved cost (s.6(8) as substituted by Act 54 of 2026, deemed from 11 Dec 2025);
+  - foreign donations up to **BDT 50 lakh** a year need no Bureau approval, but the Bureau must be told in advance and an audit report filed at the end (s.6(9));
   - all donations go through a single "mother account" at a scheduled bank (s.9).
 - The NGO work permit itself and visa practice follow the Bureau's procedures `[verify]`.
 
@@ -141,3 +141,5 @@ USD per month, by post level and nationality group:
 - Income Tax Act 2023 (NBR Authentic English Text) ss.2(45), 86, 193, 243; Finance Act 2026 Sch.2 `[V]`.
 - Foreign Donations (Voluntary Activities) Regulation Act 2016 (act-1197) and Amendment Act 2026 (act-1683) `[V]`.
 - Visa categories: Invest Bangladesh page "What type of VISA is available for foreigners…" `[S-office]`; law-firm summaries of the Visa Policy `[S-press]`.
+- See also: Payroll for expatriates (s.119 for non-residents, s.86 for residents): `payroll_employer_obligations.md`.
+- See also: Tax and accounts of NGOs: `nonprofit_ngo_charities.md`.

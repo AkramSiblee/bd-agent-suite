@@ -1,0 +1,14 @@
+{
+  "taxable_income": 38000000.0,
+  "normal_tax": 9500000.0,
+  "turnover_tax": 5000000.0,
+  "income_tax": 9500000.0,
+  "total_tax": 9500000.0,
+  "credits": 7500000.0,
+  "balance_payable": 2000000.0,
+  "refund_or_carry_forward": 0.0,
+  "tax_depreciation": 0.0,
+  "s55_disallowed": 0.0,
+  "losses_set_off": 0.0,
+  "filing_adjustment": 0.0
+}

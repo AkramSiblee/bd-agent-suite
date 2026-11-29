@@ -3,6 +3,8 @@
   "agents": {
     "bd-tax-agent": {
       "source": "../bd_tax_agent",
+      "licence_check": ["tools/calc_*.py", "tools/tax_calcs.py", "tools/bd_annual/engine.py", "tools/corporate/generate.py",
+                        "tools/communications/build_communications.py", "tools/io/build_output.py", "tools/io/extract_input.py"],
       "exclude": [
         "^\\.vscode/", "^\\.gitattributes$", "^\\.gitignore$",
         "^tools/update/", "^tests/test_update_check\\.py$",

@@ -58,3 +58,4 @@ status: updated 2026-11-06; rates [V] from the FA 2026 gazette
 ## 7. Sources
 - Finance Act 2026 (Act 96 of 2026) s.160 and Schedule 2 Part 1 Anuchhed-gha; ss.23, 28-29 (ITA ss.2, 22, 23) `[V]`.
 - PwC Bangladesh, Finance Act 2026 Key Amendments `[S]` (consistent).
+- See also: Firms, AOPs and trusts in detail: `partnership_firm_aop_taxation.md`, `trusts_estates_inheritance.md`; NGOs: `nonprofit_ngo_charities.md`.

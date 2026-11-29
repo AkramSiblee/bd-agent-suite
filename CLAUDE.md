@@ -19,5 +19,7 @@ which is the reference for every design choice.
   setup + licence skills; dashboard overview, agent page, tasks tested). Dashboard agent list fixed (was the CPA list).
 - Next: package `bd-audit-prep-agent` (source `../bd_Audit_Prep_Agent`; data `engagements/`, demo `sample_engagement_bd`;
   commit its pending changes first), then `bd-business-review-agent` (exclude `sales/`, `developer/`).
-- Open gaps: tools-level licence check (`require()`) not yet added to the BD calculators.
+- Done 2026-11-29: `bd-tax-agent` 0.2.0 (Canadian-agent parity: engine v2, RJSC documents, communications, reports,
+  10 new domains); the build inserts the licence check into every file in the agent's `licence_check` globs
+  (`build.py` `inject_licence`); 195 shipped tests pass with a licence, tools exit 3 without one.
 - GitHub: `AkramSiblee/bd-agent-suite` (public), branch `main`. Firms: `/plugin marketplace add AkramSiblee/bd-agent-suite`.

@@ -39,7 +39,7 @@ status: updated 2026-11-06; [V] from ITA text and FA 2026 gazette
 - **Quarterly withholding returns** (s.177(3), substituted by Act 89 s.102) `[V]`: due **25 October** (Jul-Sep), **25 January** (Oct-Dec), **25 April** (Jan-Mar) and **25 July** (Apr-Jun); next working day if a holiday. Filers: every company except government ministries/departments and MPO educational institutions (s.177(1)(ka) as substituted).
 
 ## 2. Calculations
-- `calc_pit.filing_adjustment(tax, date)` applies the individual windows. Company due date: compute as above (no function).
+- `calc_pit.filing_adjustment(tax, date)` applies the individual windows. Company due date and individual windows: `calc_keydates.company_return_due` (with the early-rebate cut-off) and `individual_return_windows` – `key_dates_calendar.md`.
 
 ## 3. Planning
 - Individuals: file 1 Jul-30 Sep for up to BDT 25,000 off; filing after 31 Dec always costs at least BDT 3,000.
@@ -61,3 +61,5 @@ status: updated 2026-11-06; [V] from ITA text and FA 2026 gazette
 
 ## 7. Sources
 - Income Tax Act 2023 ss.162, 166, 169-177, 180, 183, 197, 212, 215, 261-264, 334 (Authentic English Text) `[V]`; Finance Act 2026 ss.89, 94-107, 116, 124, 126, 137-138, 152 `[V]`.
+- See also: Line-by-line guide to IT-11GA, IT-11GHA, the withholding return and Mushak 9.1: `return_forms_guide.md`.
+- See also: Returns of firms, AOPs and trusts: `partnership_firm_aop_taxation.md`, `trusts_estates_inheritance.md`.

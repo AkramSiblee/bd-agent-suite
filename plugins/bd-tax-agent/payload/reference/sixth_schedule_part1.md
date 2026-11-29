@@ -68,3 +68,5 @@ Para 33 was omitted by FA 2024. A late return loses all Part 1 exemptions except
 ## Sources
 - Income Tax Act 2023, Authentic English Text (current to FA 2024), Sixth Schedule `[V]`.
 - Finance (FY 2025-26) Act 2026 (Act 89 of 2026) s.135, bdlaws print 8 Nov 2026 `[V]`.
+
+See also: paras 11-13 and 15-16 in context – `trusts_estates_inheritance.md`, `nonprofit_ngo_charities.md`, `partnership_firm_aop_taxation.md`.

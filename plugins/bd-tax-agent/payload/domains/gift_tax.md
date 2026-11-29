@@ -53,3 +53,4 @@ status: created 2026-11-06; Act text [V] from the bdlaws compiled text hosted by
 ## 7. Sources
 - Gift Tax Act 1990 (Act 44 of 1990), compiled Bangla text (Legislative and Parliamentary Affairs Division), hosted at https://nbr.gov.bd/uploads/acts/22.pdf, read 2026-11-06 `[V]`.
 - Finance Act 2026 s.76 inserting ITA s.125(2ka) `[V]`; ITA 2023 Sixth Schedule Part 1 para 35 `[V]`.
+- See also: Inheritance, trusts and estates: `trusts_estates_inheritance.md`.

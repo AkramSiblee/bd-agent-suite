@@ -42,3 +42,5 @@ status: updated 2026-11-06; sections [V] (ITA English text current to FA 2024 + 
 - Income Tax Act 2023 ss.30, 32-34, 86-87; Sixth Schedule Part 1 para 27 (Authentic English Text, SRO 404-Law/2025) `[V]`.
 - Finance Act 2026 ss.32, 48, 157 `[V]`.
 - NBR Income Tax Guide 2026-27 (Bangla) – not yet read.
+- See also: Employer monthly deduction: `calc_payroll.monthly_tds` (s.86 average rate with the s.86(4) true-up) – `payroll_employer_obligations.md`.
+- See also: Directors are employees (s.2(25)(a)); owner salary planning: `owner_manager_planning.md`.

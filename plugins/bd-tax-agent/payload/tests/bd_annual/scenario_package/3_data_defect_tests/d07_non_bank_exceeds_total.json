@@ -1,0 +1,14 @@
+{
+  "intake": {
+    "company_name": "X",
+    "assessment_year": "2026-27",
+    "category": "non_listed_company",
+    "turnover": 1,
+    "accounting_profit": 1,
+    "expenses": {
+      "payments_total_excl_salary_rent_raw_materials": 10,
+      "payments_non_bank": 20
+    }
+  },
+  "error_contains": "cannot exceed"
+}

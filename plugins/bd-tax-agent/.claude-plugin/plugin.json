@@ -1,8 +1,8 @@
 {
   "name": "bd-tax-agent",
   "displayName": "BD Tax Agent",
-  "version": "0.1.0",
-  "description": "Bangladesh tax for audit and advisory firms: income tax, VAT and SD, customs, excise, land and company law knowledge base with dated NBR rates, tested calculators, the annual company tax computation and client-ready reports.",
+  "version": "0.2.0",
+  "description": "Bangladesh tax for audit and advisory firms: income tax, VAT and SD, customs, excise, land and company law knowledge base with dated NBR rates, tested calculators, the annual company tax computation (Excel intake), RJSC company documents, client letters and client-ready reports.",
   "author": { "name": "AkramSiblee" },
   "homepage": "https://github.com/AkramSiblee/bd-agent-suite",
   "license": "LicenseRef-Proprietary"

@@ -1,6 +1,27 @@
 """Withholding / advance-tax lookups by item and date from reference/wht_rates_by_section_and_date.csv.
 Rows are tagged per source (ITA text, Act 89 of 2026, Finance Act 2026, Tax at Source Rules 2024 as amended by
 SRO 157/2025 for FY 2025-26, Withholding Tax Rules 2026 from 1 Jul 2026) [V]; items not in the CSV raise [verify]."""
+# --- BD Agent Suite licence check: part of the licence terms, do not remove ---
+def _bd_licence_check():
+    import pathlib as _p, sys as _s
+    _here = _p.Path(__file__).resolve().parent
+    for _d in [_here, *_here.parents]:
+        if (_d / "bd_licence.py").is_file():
+            _s.path.insert(0, str(_d))
+            try:
+                import bd_licence
+            finally:
+                _s.path.pop(0)
+            bd_licence.require("bd-tax-agent")
+            return
+    _s.stderr.write("LICENCE: the BD Agent Suite licence check is missing. Reinstall the agent.\n")
+    raise SystemExit(3)
+
+
+_bd_licence_check()
+del _bd_licence_check
+# --- end of licence check ---
+
 from datetime import date
 
 from calc_common import load_csv, round2

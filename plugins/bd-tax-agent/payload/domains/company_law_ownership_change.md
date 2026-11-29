@@ -64,7 +64,7 @@ status: created 2026-11-11; Companies Act 1994 sections [V] (bdlaws act-788, rea
   - companies, AOPs and trusts → **15%**;
   - listed shares: individuals exempt up to BDT 50 lakh (non-sponsor).
 - **Gift of shares**: gift tax under the Gift Tax Act 1990 (`gift_tax.md`); stamp duty on gift instruments (`land_stamp_registration.md`); the donee's cost is FMV (s.58(2)).
-- **Business reorganisations**: firm-to-company and amalgamation/demerger relief (ITA s.61, Eighth Schedule) in `capital_gains.md`. Whether tax losses carry forward after a change in shareholding is not covered in the KB `[verify]`.
+- **Business reorganisations**: firm-to-company and amalgamation/demerger relief (ITA s.61, Eighth Schedule) in `capital_gains.md`. Losses on amalgamation/demerger: Eighth Schedule Part 1 paras 3 and 6 `[V]` – `reorganisations_amalgamation.md`; a plain change in shareholding is not restricted by s.70 in the English text `[verify]`.
 - **Directors**: a directorship is on the PSR list, so new directors need proof of return submission (s.264, `returns_tin_psr_deadlines.md`).
 
 ## 2. Calculations

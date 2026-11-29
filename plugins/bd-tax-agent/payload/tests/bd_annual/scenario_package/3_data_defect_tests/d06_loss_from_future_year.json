@@ -1,0 +1,16 @@
+{
+  "intake": {
+    "company_name": "X",
+    "assessment_year": "2026-27",
+    "category": "non_listed_company",
+    "turnover": 1,
+    "accounting_profit": 1,
+    "losses_brought_forward": [
+      {
+        "assessment_year": "2027-28",
+        "amount": 5
+      }
+    ]
+  },
+  "error_contains": "not earlier"
+}

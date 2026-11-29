@@ -1,0 +1,23 @@
+{
+  "assessment_year": "2026-27",
+  "income_year_end": "2026-06-30",
+  "category": "non_listed_company",
+  "company_name": "C01 Basic bank-transfer company",
+  "turnover": 500000000,
+  "accounting_profit": 40000000,
+  "add_backs": [
+    {
+      "label": "Accounting depreciation",
+      "amount": 6000000
+    }
+  ],
+  "deductions": [
+    {
+      "label": "Tax depreciation",
+      "amount": 8000000
+    }
+  ],
+  "bank_transfer_compliant": true,
+  "source_tax_credit": 3500000,
+  "advance_tax_paid": 4000000
+}

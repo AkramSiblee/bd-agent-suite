@@ -124,3 +124,4 @@ Section numbers follow the Bangla text. Part X-A (one person companies) uses Ban
 - bdlaws chronological index: amending Acts 7/2005, 7/2020, 24/2020 `[V]`.
 - RJSC (roc.gov.bd): name clearance, registration, registration fee and name-clearance fee pages `[V-office]`.
 - Draft Third Amendment: The Business Standard reports, Aug-Sep 2026 `[S-press]`.
+- See also: s.28 licence (non-profit companies) detail and tax: `nonprofit_ngo_charities.md`.

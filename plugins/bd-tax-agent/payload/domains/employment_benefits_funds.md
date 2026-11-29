@@ -34,3 +34,4 @@ status: updated 2026-11-06; section numbers [V] (ITA English text, current to FA
 
 ## 7. Sources
 - Income Tax Act 2023; Bangladesh Labour Act (WPPF) `[verify]`.
+- See also: Labour Act s.264 provident fund (compulsory at 100+ permanent workers on a two-thirds demand, or Universal Pension 'Progoti' 50/50): `payroll_employer_obligations.md`.

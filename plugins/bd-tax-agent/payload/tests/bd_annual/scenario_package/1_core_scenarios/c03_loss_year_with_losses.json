@@ -1,0 +1,15 @@
+{
+  "assessment_year": "2026-27",
+  "income_year_end": "2026-06-30",
+  "category": "non_listed_company",
+  "company_name": "C03 Loss-making manufacturer",
+  "turnover": 30000000,
+  "accounting_profit": -4000000,
+  "first_three_years_manufacturing": true,
+  "losses_brought_forward": [
+    {
+      "assessment_year": "2024-25",
+      "amount": 2000000
+    }
+  ]
+}

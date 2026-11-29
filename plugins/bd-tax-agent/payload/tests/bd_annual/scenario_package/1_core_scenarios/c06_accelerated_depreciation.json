@@ -1,0 +1,23 @@
+{
+  "assessment_year": "2026-27",
+  "income_year_end": "2026-06-30",
+  "category": "non_listed_company",
+  "company_name": "C06 New plant outside Dhaka",
+  "turnover": 250000000,
+  "accounting_profit": 90000000,
+  "accounting_depreciation": 10000000,
+  "fixed_assets": [
+    {
+      "description": "New plant (Rangpur)",
+      "asset_class": "machinery_plant",
+      "additions": 100000000,
+      "accelerated_year": 1
+    },
+    {
+      "description": "Office equipment",
+      "asset_class": "office_equipment",
+      "opening_wdv": 5000000,
+      "additions": 1000000
+    }
+  ]
+}

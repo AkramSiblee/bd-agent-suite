@@ -1,0 +1,35 @@
+{
+  "_note": "ITA 2023 s.55 limits and Third Schedule cost rules used by the annual company engine. One block per range of assessment years. FA 2026 changes are applied from AY 2026-27 (income year 2025-26), the same year the substituted s.163 applies (NBR Income Tax Paripatra 2026-27); the start year of each FA 2026 s.55 / Third Schedule change is [verify] until NBR confirms it. Sources: domains/business_income_deductions.md, domains/depreciation_allowances.md.",
+  "periods": [
+    {
+      "ay_from": "2025-26", "ay_to": "2025-26",
+      "source": "ITA 2023 s.55 as amended by the Finance (FY2025-26) Act 2026 (Act 89 of 2026); Third Schedule (FA 2024 text)",
+      "tag": "[V]",
+      "perquisite_cap_per_employee": 2000000,
+      "entertainment_pct_of_income": 0.04,
+      "promotion_pct_of_turnover": 0.005,
+      "overseas_travel_pct_of_turnover": 0.005,
+      "royalty_pct_of_turnover": 0.06,
+      "royalty_pct_of_net_profit": 0.15,
+      "non_bank_payment_share_trigger": 0.50,
+      "non_bank_disallow_pct": 0.25,
+      "passenger_car_cost_cap": 3000000,
+      "accelerated_depreciation": {"scheme": "50/30/20", "years": [0.5, 0.3, 0.2]}
+    },
+    {
+      "ay_from": "2026-27", "ay_to": "2030-31",
+      "source": "ITA 2023 s.55 and Third Schedule as amended by the Finance Act 2026 (Act 96 of 2026) ss.48, 154",
+      "tag": "[V] text; [verify] start year",
+      "perquisite_cap_per_employee": 2500000,
+      "entertainment_pct_of_income": 0.04,
+      "promotion_pct_of_turnover": 0.01,
+      "overseas_travel_pct_of_turnover": 0.005,
+      "royalty_pct_of_turnover": 0.06,
+      "royalty_pct_of_net_profit": 0.15,
+      "non_bank_payment_share_trigger": 0.50,
+      "non_bank_disallow_pct": 0.25,
+      "passenger_car_cost_cap": 6000000,
+      "accelerated_depreciation": {"scheme": "60/40 outside Dhaka and Chattogram city corporations (manufacturing, tourism, sports)", "years": [0.6, 0.4]}
+    }
+  ]
+}

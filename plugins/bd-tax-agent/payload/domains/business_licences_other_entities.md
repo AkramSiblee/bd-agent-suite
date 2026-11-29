@@ -43,7 +43,7 @@ status: created 2026-11-12; Partnership Act 1932 [V] (bdlaws act-157); Companies
   - **by notice**, for a partnership at will (s.43);
   - **by the court**: unsound mind, permanent incapacity, misconduct, persistent breach, transfer of interest, continuing losses, or just and equitable grounds (s.44).
   - **Settling accounts** (s.48): losses come first out of profits, then capital, then partners in profit-sharing ratio. Assets go first to third-party debts, then partners' advances, then capital, and the residue in profit-sharing ratio.
-- **Tax**: a firm is a separate taxpayer at 27.5% (`corporate_tax_rates.md`). Partners' share of firm income is exempt in their hands (Sixth Schedule) `[verify para]`. Conversion of a firm into a company has a capital-gains relief (ITA s.61(4)-(6) – `capital_gains.md`).
+- **Tax**: a firm is a separate taxpayer at 27.5% (`corporate_tax_rates.md`). Partners include their share of firm income (s.31(1)(a)) and get average-rate relief (s.80) `[V]` – see `partnership_firm_aop_taxation.md` (conflict #56). Conversion of a firm into a company has a capital-gains relief (ITA s.61(4)-(6) – `capital_gains.md`).
 
 ### 1.3 Trade organisations and societies (brief)
 - **Trade organisations** (chambers, associations): Trade Organisations Act 2022 (amended 2023) and Trade Organisations Rules 2025 – Ministry of Commerce licence, then RJSC registration under Companies Act s.28 `[V-listing; detail not read]`. RJSC fees: filing BDT 400 per document; registration fee by membership BDT 1,000-7,500 `[V-office]`.
@@ -108,3 +108,4 @@ Since 2026 the Government's BanglaBiz portal handles name clearance, RJSC regist
 - bdlaws: Partnership Act 1932 (act-157); Companies Act 1994 s.4 (act-788); Bangladesh Labour Act 2006 (act-952); Fire Prevention and Extinguishing Act 2003 (act-900); Environment Conservation Act 1995 (act-791); Drugs and Cosmetics Act 2023 (act-1447); Imports and Exports (Control) Act 1950 (act-236, listed) `[V]`.
 - RJSC fee and return-filing pages (partnerships, societies, trade organisations) `[V-office]`.
 - Invest Bangladesh "Key Information on Licensing Requirements (post BanglaBiz)" (Feb 2026) `[V-office]`.
+- See also: Societies, s.28 companies and NGOs – tax and NGO rules: `nonprofit_ngo_charities.md`.

@@ -1,7 +1,7 @@
 {
   "plugin": "bd-tax-agent",
   "display": "BD Tax Agent",
-  "description": "Bangladesh tax for audit and advisory firms: income tax, VAT and SD, customs, excise, land and company law knowledge base with dated NBR rates, tested calculators, the annual company tax computation and client-ready reports.",
+  "description": "Bangladesh tax for audit and advisory firms: income tax, VAT and SD, customs, excise, land and company law knowledge base with dated NBR rates, tested calculators, the annual company tax computation (Excel intake), RJSC company documents, client letters and client-ready reports.",
   "state_dir": ".bd-tax-agent",
   "data": [
     "^input/",
@@ -22,7 +22,7 @@
   "examples": [
     "Process input",
     "Annual tax position for the company intake in input/",
-    "Minimum tax vs regular tax for a private limited company, income year 2025-26",
+    "Salary or dividend for the owner of a private company, AY 2026-27",
     "VAT and VDS on imported software services"
   ],
   "app": {
@@ -133,7 +133,7 @@
     ],
     "prompts": [
       "Process input",
-      "Minimum tax vs regular tax for a private limited company, income year 2025-26",
+      "Salary or dividend for the owner of a private company, AY 2026-27",
       "Tax on salary of BDT 1,800,000 for a resident individual, assessment year 2026-27",
       "Write a client memo on VAT and VDS for imported software services"
     ],

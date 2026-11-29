@@ -1,0 +1,12 @@
+{
+  "intake": {
+    "company_name": "X",
+    "assessment_year": "2026-27",
+    "category": "non_listed_company",
+    "turnover": 1,
+    "accounting_profit": 1,
+    "tin": "12-34",
+    "income_year_end": "30/06/2026"
+  },
+  "error_contains": "tin"
+}

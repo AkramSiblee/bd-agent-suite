@@ -1,0 +1,41 @@
+{
+  "company_name": "Sample Garments Ltd (sample)",
+  "tin": "123456789012",
+  "assessment_year": "2026-27",
+  "income_year_end": "2026-06-30",
+  "category": "non_listed_company",
+  "bank_transfer_compliant": false,
+  "turnover": 850000000,
+  "accounting_profit": 52000000,
+  "accounting_depreciation": 9500000,
+  "add_backs": [
+    {"label": "Donation to a non-approved body", "amount": 400000}
+  ],
+  "deductions": [
+    {"label": "Dividend income taxed separately (final)", "amount": 1200000}
+  ],
+  "expenses": {
+    "entertainment": 3500000,
+    "promotion": 9000000,
+    "overseas_travel": 5000000,
+    "royalty_technical_fees": 2000000,
+    "perquisites_by_employee": [3200000, 1800000, 2700000],
+    "payments_total_excl_salary_rent_raw_materials": 60000000,
+    "payments_non_bank": 4000000
+  },
+  "fixed_assets": [
+    {"description": "Factory building", "asset_class": "factory_building", "opening_wdv": 40000000, "additions": 0},
+    {"description": "Machinery pool", "asset_class": "machinery_plant", "opening_wdv": 30000000, "additions": 12000000, "first_year": true},
+    {"description": "Director car", "asset_class": "motor_vehicle_not_for_hire", "opening_wdv": 0, "additions": 8500000, "passenger_car": true},
+    {"description": "Computers", "asset_class": "computer_hardware", "opening_wdv": 2400000, "additions": 600000},
+    {"description": "Old generator (sold)", "asset_class": "machinery_plant", "opening_wdv": 900000, "disposed": true, "disposal_proceeds": 650000}
+  ],
+  "losses_brought_forward": [
+    {"assessment_year": "2019-20", "amount": 1500000},
+    {"assessment_year": "2022-23", "amount": 6000000}
+  ],
+  "source_tax_credit": 6200000,
+  "advance_tax_paid": 5000000,
+  "turnover_tax_bf": 800000,
+  "filing_date": "2026-12-20"
+}

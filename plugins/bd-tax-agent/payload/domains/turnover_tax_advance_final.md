@@ -65,3 +65,4 @@ status: updated 2026-11-06; [V] from ITA English text and FA 2026 gazette
 
 ## 7. Sources
 - Income Tax Act 2023 ss.154-155, 163-164 (Authentic English Text, current to FA 2024) `[V]`; Finance Act 2026 ss.87-92, 160 `[V]`.
+- See also: Instalment dates with the holiday shift: `calc_keydates.advance_tax_dates`.

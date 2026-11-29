@@ -1,0 +1,23 @@
+asset_class,label,rate,initial_rate,tag,source,last_verified,notes
+building,Building (general),0.05,0.10,[V],ITA 2023 Third Schedule Part 1 paras 4-5,2026-11-06,initial 10% in first year of use
+factory_building,Factory building,0.10,0.10,[V],ITA 2023 Third Schedule Part 1 paras 4-5,2026-11-06,initial 10% in first year of use (building)
+furniture_fittings,Furniture and fittings,0.10,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+office_equipment,Office equipment,0.10,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+machinery_plant,"Machinery, plant and equipment",0.10,0.25,[V],ITA 2023 Third Schedule Part 1 paras 4-5,2026-11-06,initial 25% in first year of use or commercial production
+ship_new,Ocean-going ship (new),0.05,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,ships excluded from initial allowance
+ship_second_hand_lt10,Ocean-going ship (second-hand under 10 years),0.10,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+ship_second_hand_ge10,Ocean-going ship (second-hand 10 years or more),0.20,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+xray_electrotherapeutic,X-ray and electrotherapeutic apparatus,0.20,0.25,[V],ITA 2023 Third Schedule Part 1 paras 4-5,2026-11-06,initial as machinery [verify]
+battery_apparatus,Battery-operated apparatus and rechargeable batteries,0.30,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+audio_visual,Audio-visual production/display equipment,0.20,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+motor_vehicle_not_for_hire,Motor vehicle not plying for hire,0.10,0,[V],ITA 2023 Third Schedule Part 1 paras 3-5,2026-11-06,no initial allowance; passenger-car cost cap applies
+motor_vehicle_for_hire,Motor vehicle plying for hire,0.20,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,initial allowance not confirmed [verify]
+computer_hardware,Computer hardware,0.25,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+professional_books,Professional and reference books,0.25,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+aircraft,Aircraft and aero engines,0.30,0,[verify],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,column alignment in the aviation rows of the extract is ambiguous
+moulds,"Moulds (glass, plastic, concrete pipe)",0.30,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+mineral_oil_below_ground,Mineral oil concern - below-ground installations,1.00,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+mineral_oil_above_ground,Mineral oil concern - above-ground installations,0.25,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+bridges_roads_flyovers,"Bridges, roads, flyovers",0.02,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,
+runways_aprons,Runways/taxiways and aprons,0.025,0,[verify],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,column alignment in the aviation rows of the extract is ambiguous
+other_physical_assets,Other physical assets,0.10,0,[V],ITA 2023 Third Schedule Part 1 para 4,2026-11-06,

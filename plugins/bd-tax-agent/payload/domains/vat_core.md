@@ -58,3 +58,4 @@ status: updated 2026-11-08; SRO 125/2026 Rules amendments [V]
 
 ## 7. Sources
 - NBR VAT Acts and Rules pages; PwC Key Amendments; NBR VAT Instruction 2026-27 (PDF).
+- See also: Return due dates with the holiday shift: `calc_keydates.vat_return_due`.

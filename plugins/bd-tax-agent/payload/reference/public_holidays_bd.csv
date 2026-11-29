@@ -1,0 +1,54 @@
+date,name,type,scope,tag,source,notes
+2026-02-04,Shab-e-Barat,executive_order,national,[S-press],"Ministry of Public Administration notification of the 2026 holiday list, as reported by The Daily Star 10 Nov 2025 (updated 12 Jan 2026)",moon-dependent
+2026-02-21,Shaheed Day and International Mother Language Day,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-03-17,Shab-e-Qadr,executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-03-19,Eid-ul-Fitr (day before),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-03-20,Jumatul Bida; Eid-ul-Fitr (day before),general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",listed both as a general holiday and in the Eid executive-order block; moon-dependent
+2026-03-21,Eid-ul-Fitr,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-03-22,Eid-ul-Fitr (day after),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-03-23,Eid-ul-Fitr (day after),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-03-26,Independence and National Day,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-04-14,Bangla New Year (Pahela Baishakh),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-05-01,May Day; Buddha Purnima,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-05-26,Eid-ul-Azha (day before),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-05-27,Eid-ul-Azha (day before),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-05-28,Eid-ul-Azha,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-05-29,Eid-ul-Azha (day after),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-05-30,Eid-ul-Azha (day after),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-05-31,Eid-ul-Azha (day after),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-06-26,Ashura,executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-08-05,Mass Uprising Day,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-08-26,Eid-e-Miladunnabi,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",moon-dependent
+2026-09-04,Janmashtami,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-10-20,Durga Puja (Mahanabami),executive_order,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-10-21,Durga Puja (Bijoya Dashami),general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-12-16,Victory Day,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2026-12-25,Christmas Day,general,national,[S-press],"MoPA 2026 list via The Daily Star 10 Nov 2025",
+2027-01-24,Shab-e-Barat,executive_order,national,[S-press],"2027 list approved by the Cabinet on 2 Nov 2026 and gazetted, as reported by Prothom Alo",moon-dependent
+2027-02-21,International Mother Language Day,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-03-05,Jumatul Bida,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-03-07,Shab-e-Qadr,executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-03-08,Eid-ul-Fitr (day before),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-03-09,Eid-ul-Fitr (day before),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-03-10,Eid-ul-Fitr,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-03-11,Eid-ul-Fitr (day after),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-03-12,Eid-ul-Fitr (day after),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-03-26,Independence and National Day,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-04-13,Chaitra Sankranti,general,hill_districts,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)","Rangamati, Khagrachari and Bandarban only"
+2027-04-14,Bangla New Year (Pahela Baishakh),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-05-01,May Day,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-05-15,Eid-ul-Azha (day before),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-05-16,Eid-ul-Azha (day before),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-05-17,Eid-ul-Azha,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-05-18,Eid-ul-Azha (day after),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-05-19,Eid-ul-Azha (day after),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-05-20,Buddha Purnima; Eid-ul-Azha (day after),general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",general holiday and also in the Eid executive-order block
+2027-06-16,Ashura,executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-08-05,July People's Uprising Day,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-08-15,Eid-e-Miladunnabi,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",moon-dependent
+2027-08-25,Janmashtami,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-10-09,Durga Puja (Mahanabami),executive_order,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-10-10,Durga Puja (Bijoya Dashami),general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-11-07,National Revolution and Solidarity Day,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-12-16,Victory Day,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",
+2027-12-25,Christmas Day,general,national,[S-press],"2027 list via Prothom Alo (Cabinet 2 Nov 2026)",

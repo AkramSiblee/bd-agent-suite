@@ -189,3 +189,6 @@ Keep **books and vouchers for 12 years** (Companies Act s.181(5)), and keep tax 
 - Partnership Act 1932 (act-157) `[V]`.
 - Invest Bangladesh practical guide (2026) `[V-office]`.
 - KPMG Bangladesh "Exit Options for Foreign Investors" (hosted by Invest Bangladesh) `[S: KPMG]`.
+- See also: Final dues within 30 working days of separation (Labour Act s.123(2)): `calc_keydates.final_settlement_due`; unused annual leave paid on separation (s.11): `calc_payroll.leave_encashment`.
+- See also: Exit by share sale vs asset sale: `owner_manager_planning.md`.
+- See also: Discontinued or dissolved firms and AOPs (s.256): `partnership_firm_aop_taxation.md` §1.5.
