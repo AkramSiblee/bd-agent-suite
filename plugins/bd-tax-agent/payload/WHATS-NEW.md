@@ -1,5 +1,13 @@
 # What's new in the BD Tax Agent
 
+## 0.2.1
+- Annual company tax: when credits exceed the tax, a late-filing charge (or early-filing rebate) is now netted against
+  the refund; the report's key figures show the refund; overdue advance-tax instalments are flagged; the workbook
+  Dashboard now includes the due date and the filing rebate or charge.
+- Company documents: each transaction now has its own folder, `output/<company>/<transaction>/`, so an AGM and a share
+  allotment for the same company no longer overwrite each other's deadlines.
+- Reports: table columns are sized to their contents, so figures no longer wrap.
+
 ## 0.2.0
 - **Annual company tax, rebuilt**: fill the new Excel intake (`templates/Company_Intake_Workbook.xlsx`, with a live
   Dashboard tab) and the agent now works out tax depreciation (Third Schedule), the s.55 expense limits, losses brought

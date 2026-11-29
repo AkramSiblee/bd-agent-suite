@@ -26,6 +26,8 @@ Everything else is optional: leave it blank if the client did not give it. **Nev
 
 If anything is missing or invalid, the validator raises one `IntakeError` that names every problem. Ask the user for all of them in one message.
 
+Optional JSON-only field `as_of` (a date, default today): the date used to flag advance-tax instalments that are already past.
+
 ## Sheets
 | Sheet | Fields | Law |
 |---|---|---|

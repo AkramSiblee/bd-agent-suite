@@ -24,7 +24,7 @@ from openpyxl.utils import get_column_letter  # noqa: E402
 from openpyxl.workbook.defined_name import DefinedName  # noqa: E402
 from openpyxl.worksheet.datavalidation import DataValidation  # noqa: E402
 
-from calc_common import ROOT, ay_start, load_csv  # noqa: E402
+from calc_common import ROOT, ay_start, load_csv, load_rates  # noqa: E402
 from bd_annual.calc.limits import depreciation_classes  # noqa: E402
 from bd_annual.intake import layout as LY  # noqa: E402
 from bd_annual.intake.schema import DIVIDEND_FIELDS, SECTORS, categories  # noqa: E402
@@ -328,9 +328,18 @@ DASH_ROWS = [
      "=IF(d_listed=1,IF(AND(N(in_stock_dividend)>0,N(in_stock_dividend)>N(in_cash_dividend)),ROUND(0.1*N(in_stock_dividend),2),0),0)"),
     ("d_total_tax", "Total tax", "=ROUND(d_income_tax+d_surcharge+d_s22+d_s23,2)"),
     ("d_credits", "Credits: source tax + advance tax", "=ROUND(N(in_source_tax_credit)+N(in_advance_tax_paid),2)"),
-    ("d_balance", "Balance payable before the filing-window adjustment", "=MAX(ROUND(d_total_tax-d_credits,2),0)"),
-    ("d_refund", "Refund or carry-forward", "=MAX(ROUND(d_credits-d_total_tax,2),0)"),
+    ("d_due", "Return due date (s.170(2))",
+     '=IF(N(in_income_year_end)>0,DATE(YEAR(in_income_year_end),MONTH(in_income_year_end)+9,15),"")'),
+    ("d_filing_adj", "Filing-window rebate (-) / charge (+)",
+     '=IF(OR(N(in_filing_date)=0,N(in_income_year_end)=0),0,IF(in_filing_date<=EDATE(d_due,-2),'
+     '-ROUND(MIN(d_income_tax*%(e_pct)s,%(e_cap)s),2),IF(in_filing_date>d_due,ROUND(MAX(d_income_tax*%(l_pct)s,%(l_min)s),2),0)))'),
+    ("d_balance", "Balance payable", "=MAX(ROUND(d_total_tax+d_filing_adj-d_credits,2),0)"),
+    ("d_refund", "Refund or carry-forward", "=MAX(ROUND(d_credits-d_total_tax-d_filing_adj,2),0)"),
 ]
+_FW = load_rates()["filing_windows_individual"]["non_individual"]
+DASH_ROWS = [(n, l, f % {"e_pct": _FW["early_2_months_before"]["pct"], "e_cap": _FW["early_2_months_before"]["cap"],
+                         "l_pct": _FW["after_due_date_within_tax_year"]["pct"], "l_min": _FW["after_due_date_within_tax_year"]["min"]})
+             if n == "d_filing_adj" else (n, l, f) for n, l, f in DASH_ROWS]
 # engine result key for each Dashboard row the test compares
 DASH_TO_ENGINE = {"d_add_backs": "add_backs", "d_deductions": "deductions", "d_book_dep": "accounting_depreciation",
                   "d_tax_dep": "tax_depreciation", "d_s55": "s55_disallowed", "d_income_before_losses": "income_before_losses",
@@ -338,20 +347,21 @@ DASH_TO_ENGINE = {"d_add_backs": "add_backs", "d_deductions": "deductions", "d_b
                   "d_tt_rate": "turnover_rate", "d_tt": "turnover_tax", "d_liability": "liability",
                   "d_tt_bf_used": "turnover_tax_bf_used", "d_income_tax": "income_tax", "d_surcharge": "tobacco_surcharge",
                   "d_s22": "retained_earnings_tax", "d_s23": "stock_dividend_tax", "d_total_tax": "total_tax",
-                  "d_credits": "credits", "d_refund": "refund_or_carry_forward"}
+                  "d_credits": "credits", "d_filing_adj": "filing_adjustment", "d_balance": "balance_payable",
+                  "d_refund": "refund_or_carry_forward"}
 
 
 def _dashboard(wb):
     ws = wb.create_sheet(LY.SH_DASH)
     _title(ws, "Dashboard - annual company tax position (formulas)", "Reviewer view only: the agent computes from the input sheets. "
-           "Figures follow the engine; the filing-window rebate/charge and the flags are in the agent's report.")
+           "Figures follow the engine; the flags and [verify] conventions are in the agent's report.")
     _header(ws, 3, ["Step", "BDT"])
     for i, (name, label, f) in enumerate(DASH_ROWS):
         r = 4 + i
         ws.cell(row=r, column=1, value=label)
         c = ws.cell(row=r, column=2, value=f)
         c.fill = CALC
-        c.number_format = "0.0%" if name in ("d_rate", "d_tt_rate") else ("0" if name in ("d_has_fa", "d_listed", "d_sector") else NUM)
+        c.number_format = "yyyy-mm-dd" if name == "d_due" else "0.0%" if name in ("d_rate", "d_tt_rate") else ("0" if name in ("d_has_fa", "d_listed", "d_sector") else NUM)
         if name in ("d_taxable", "d_total_tax", "d_balance"):
             ws.cell(row=r, column=1).font = BOLD
             c.font = BOLD

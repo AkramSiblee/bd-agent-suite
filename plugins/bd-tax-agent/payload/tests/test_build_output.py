@@ -109,3 +109,15 @@ def test_pptx_long_table_continues():
     titles = [sh.text_frame.text for sl in prs.slides for sh in sl.shapes if sh.has_text_frame]
     assert sum("(continued)" in t for t in titles) == 2                   # 30 rows -> 3 slides of 12
     assert prs.slide_width / prs.slide_height > 1.7                       # 16:9
+
+
+def test_auto_column_weights_fit_numbers():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("bo", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools", "io", "build_output.py"))
+    bo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bo)
+    tb = {"columns": ["Option", "Total tax", "Refund (+) / payable (-)"],
+          "rows": [["As filed (planned 5 Apr 2027)", 22668064.38, 3478574.33], ["Alt", 15632331.25, -25000]]}
+    w = bo._auto_weights(tb)
+    assert w[1] >= len("22,668,064.38") and w[2] >= len("3,478,574.33")   # numbers never squeezed below their width
+    assert w[0] <= 48

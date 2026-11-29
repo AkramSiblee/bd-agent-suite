@@ -72,6 +72,22 @@ def _fmt(v):
     return "" if v is None else str(v)
 
 
+def _auto_weights(tb):
+    """Column weights from content: numeric columns get room for their widest formatted figure so they never wrap;
+    text columns share the rest (a long label column is capped so the numbers keep their space)."""
+    cols = tb["columns"]
+    w = []
+    for j, h in enumerate(cols):
+        vals = [r[j] for r in tb["rows"] if j < len(r)]
+        numeric = vals and all(_num(v) or v in (None, "") for v in vals)
+        longest_word = max((len(x) for x in str(h).split()), default=4)
+        if numeric:
+            w.append(max(max((len(_fmt(v)) for v in vals), default=6) + 2, longest_word + 1))
+        else:
+            w.append(min(max([len(str(h))] + [len(_fmt(v)) for v in vals]), 48))
+    return w
+
+
 def _hex(h):
     return h.lstrip("#").upper()
 
@@ -401,7 +417,7 @@ def to_docx(spec, p):
             _borders(t)
             cw = tb.get("col_widths")
             if not (cw and len(cw) == ncol):
-                cw = [0.5 if ncol > 2 else 0.6] + [(0.5 if ncol > 2 else 0.4) / max(ncol - 1, 1)] * (ncol - 1)
+                cw = _auto_weights(tb)
             widths = [int(width * f / sum(cw)) for f in cw]
             t.autofit = False
             for col, w in zip(t.columns, widths):
@@ -683,11 +699,9 @@ def to_pdf(spec, p):
             if tb:
                 ncol = len(tb["columns"])
                 cw = tb.get("col_widths")
-                if cw and len(cw) == ncol:
-                    widths = [width * f / sum(cw) for f in cw]
-                else:
-                    first = width * (0.5 if ncol > 2 else 0.6)
-                    widths = [first] + [(width - first) / max(ncol - 1, 1)] * (ncol - 1)
+                if not (cw and len(cw) == ncol):
+                    cw = _auto_weights(tb)
+                widths = [width * f / sum(cw) for f in cw]
                 data = [[Paragraph(escape(str(h)), head) for h in tb["columns"]]]
                 last = len(tb["rows"]) - 1
                 for ri, row in enumerate(tb["rows"]):

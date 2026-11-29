@@ -87,7 +87,7 @@ Trigger: "process corporate input", a filled `templates/Corporate_Intake_Workboo
 3. Deadlines and fees: `tools/calc_corporate_filings.py` (`corpfile_deadlines`, `corpfile_fees`) and `calc_company_law.py`. Never count days by hand. A fee shown as None is `[verify]`.
 4. Documents: fill the intake, then run `python tools/corporate/generate.py input/<file>.xlsx`.
    - Ask once for all missing facts, using `templates/corporate/communications/01_corporate_intake_questionnaire.docx`.
-   - Outputs go to `output/<company>/`: Word drafts, client emails, `deadlines.md` and `_missing_fields.md`.
+   - Outputs go to `output/<company>/<transaction_type>/`: Word drafts, client emails, `deadlines.md` and `_missing_fields.md`.
    - Report the missing fields to the user. Do not invent names, addresses, dates or share numbers.
 5. Every document is a draft for review by legal counsel before signing or filing. Keep the header and say so in the answer. Do not give legal advice or draft share purchase or shareholders' agreements; list them as counsel's work.
 6. Personal information (NID, passport, TIN, home addresses) stays in `input/` and `output/`, never in the knowledge base.

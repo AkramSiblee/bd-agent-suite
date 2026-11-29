@@ -1,0 +1,127 @@
+{
+  "company_name": "C09 Comprehensive: refund, late filing, every block",
+  "tin": "487215903364",
+  "assessment_year": "2026-27",
+  "income_year_end": "2026-06-30",
+  "category": "non_listed_company",
+  "bank_transfer_compliant": false,
+  "turnover": 1450000000,
+  "accounting_profit": 118500000,
+  "accounting_depreciation": 21800000,
+  "add_backs": [
+    {
+      "label": "Donation to non-approved bodies",
+      "amount": 750000
+    },
+    {
+      "label": "Impairment loss on receivables (s.55)",
+      "amount": 2400000
+    },
+    {
+      "label": "IFRS 16 right-of-use depreciation and interest",
+      "amount": 6100000
+    }
+  ],
+  "deductions": [
+    {
+      "label": "Lease rent actually paid (IFRS 16 reversal)",
+      "amount": 5400000
+    },
+    {
+      "label": "Cash dividend from listed shares (final tax)",
+      "amount": 1800000
+    }
+  ],
+  "expenses": {
+    "entertainment": 6800000,
+    "promotion": 18500000,
+    "overseas_travel": 9200000,
+    "royalty_technical_fees": 21000000,
+    "perquisites_by_employee": [
+      3400000,
+      2900000,
+      2600000,
+      2100000,
+      1500000
+    ],
+    "payments_total_excl_salary_rent_raw_materials": 140000000,
+    "payments_non_bank": 78000000
+  },
+  "fixed_assets": [
+    {
+      "description": "Head office building",
+      "asset_class": "building",
+      "opening_wdv": 85000000
+    },
+    {
+      "description": "Factory building (Bogura)",
+      "asset_class": "factory_building",
+      "opening_wdv": 62000000,
+      "additions": 18000000,
+      "first_year": true
+    },
+    {
+      "description": "Processing line (Bogura) - accelerated yr 2",
+      "asset_class": "machinery_plant",
+      "opening_wdv": 48000000,
+      "cost": 120000000,
+      "accelerated_year": 2
+    },
+    {
+      "description": "Packaging machinery pool",
+      "asset_class": "machinery_plant",
+      "opening_wdv": 36000000,
+      "additions": 9500000,
+      "first_year": true
+    },
+    {
+      "description": "Managing director car",
+      "asset_class": "motor_vehicle_not_for_hire",
+      "additions": 9800000,
+      "passenger_car": true
+    },
+    {
+      "description": "Delivery trucks",
+      "asset_class": "motor_vehicle_for_hire",
+      "opening_wdv": 14000000,
+      "additions": 6000000
+    },
+    {
+      "description": "Computers and servers",
+      "asset_class": "computer_hardware",
+      "opening_wdv": 3200000,
+      "additions": 1800000
+    },
+    {
+      "description": "Furniture",
+      "asset_class": "furniture_fittings",
+      "opening_wdv": 4100000
+    },
+    {
+      "description": "Old boiler (sold)",
+      "asset_class": "machinery_plant",
+      "opening_wdv": 2600000,
+      "disposed": true,
+      "disposal_proceeds": 1900000
+    }
+  ],
+  "losses_brought_forward": [
+    {
+      "assessment_year": "2019-20",
+      "amount": 4000000
+    },
+    {
+      "assessment_year": "2020-21",
+      "amount": 7500000
+    },
+    {
+      "assessment_year": "2023-24",
+      "amount": 12000000
+    }
+  ],
+  "source_tax_credit": 14600000,
+  "advance_tax_paid": 12000000,
+  "turnover_tax_bf": 1100000,
+  "unabsorbed_depreciation_bf": 2500000,
+  "filing_date": "2027-04-05"
+}

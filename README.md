@@ -6,7 +6,7 @@ into the firm's own folder, keeps it updated at every session start, and never t
 
 | Plugin | Source folder | Status |
 |---|---|---|
-| `bd-tax-agent` | `../bd_tax_agent` | 0.2.0 built and tested (licence check in every calculator) |
+| `bd-tax-agent` | `../bd_tax_agent` | 0.2.1 built and tested (licence check in every calculator) |
 | `bd-audit-prep-agent` | `../bd_Audit_Prep_Agent` | to do |
 | `bd-business-review-agent` | `../business-plan-review-agent-BD` | to do |
 | `bd-suite` (hub: one key installs all, dashboard) | - | 0.1.0 built and tested (covers every built agent) |

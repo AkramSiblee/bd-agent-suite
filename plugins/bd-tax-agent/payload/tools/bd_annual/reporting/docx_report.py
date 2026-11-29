@@ -34,6 +34,7 @@ def _shade(cell, color):
 
 
 def _rich(par, text):
+    text = text.replace("`", "")  # markdown code marks (file names) print as plain text
     for k, part in enumerate(re.split(r"\*\*", text)):
         if part:
             par.add_run(part).bold = (k % 2 == 1)
@@ -93,8 +94,10 @@ def build_report(res, rec_text, out):
         meta = "Return due date: %s. " % res["due_date"] + meta
     d.add_paragraph(meta)
     d.add_heading("Key figures", 1)
-    _table(d, ["Taxable income", "Total tax", "Credits", "Balance payable"],
-           [[res["taxable_income"], res["total_tax"], res["credits"], res["balance_payable"]]], num_cols=(0, 1, 2, 3))
+    refund = res.get("refund_or_carry_forward", 0.0) > 0
+    _table(d, ["Taxable income", "Total tax", "Credits", "Refund or carry-forward" if refund else "Balance payable"],
+           [[res["taxable_income"], res["total_tax"], res["credits"],
+             res["refund_or_carry_forward"] if refund else res["balance_payable"]]], num_cols=(0, 1, 2, 3))
     d.add_heading("Computation", 1)
     keys = [k for k in COMPUTATION_KEYS if res.get(k) or k in BOLD_ROWS or k in ("normal_tax", "turnover_tax", "liability")]
     _table(d, ["Item", "BDT"], [[LABELS[k], res.get(k, 0.0)] for k in keys], num_cols=(1,),

@@ -192,7 +192,9 @@ def compute(intake):
     if iye and intake.get("filing_date"):
         kind, adj, due = filing_adjustment(income_tax, iye, date.fromisoformat(intake["filing_date"][:10]))
         res.update({"due_date": due.isoformat(), "filing_adjustment_kind": kind, "filing_adjustment": adj,
-                    "balance_payable": round2(max(res["balance_payable"] + adj, 0.0))})
+                    "balance_payable": 0.0, "refund_or_carry_forward": 0.0})
+        net = round2(total_tax + adj - credits)  # the rebate or charge nets against a refund too
+        res["balance_payable" if net > 0 else "refund_or_carry_forward"] = abs(net)
     elif iye:
         due = company_due_date(iye)
         res["due_date"] = due.isoformat()
@@ -206,6 +208,12 @@ def compute(intake):
             flags.append("Advance tax for the next income year: estimate BDT %s in 4 instalments from %s (s.155) [V]; the estimate "
                          "uses this year's tax less this year's source tax [verify convention]."
                          % (_fmt(plan["estimate"]), plan["instalments"][0]["due"]))
+            today = date.fromisoformat(intake["as_of"][:10]) if intake.get("as_of") else date.today()
+            past = [i["due"] for i in plan["instalments"] if date.fromisoformat(i["due"]) < today]
+            if past:
+                flags.append("Advance-tax instalment(s) due %s are already past at %s: unpaid instalments roll into the next one "
+                             "(s.155) and a missed instalment makes the company an assessee in default (s.157); interest under "
+                             "s.162 [V]. Confirm what was paid." % (", ".join(past), today.isoformat()))
     res["flags"] = flags
     res["tag"] = "[V] rates, turnover tax, depreciation rates, s.55 limits and filing window; conventions as flagged [verify]"
     return res

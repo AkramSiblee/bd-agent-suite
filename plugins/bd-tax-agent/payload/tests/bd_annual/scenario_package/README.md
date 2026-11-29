@@ -15,6 +15,7 @@ Each case is an intake plus `.expected.json`. The figures were checked by hand w
 | c06 accelerated depreciation | 60% year 1 | 100m x 60% + 6m x 10% = 60.6m; taxable 39.4m |
 | c07 s.55 non-bank and perquisites | 25% of non-bank when over 50% | 24m x 25% = 6m; perquisite 4m - 2.5m = 1.5m |
 | c08 late filing, turnover tax b/f | 2% charge; b/f used | 1.65m - 0.2m = 1.45m; 2% = 29,000 |
+| c09 comprehensive | every intake block; credits exceed tax; late-filing charge netted against the refund | depreciation 74,817,500; s.55 38,396,825; losses 19.5m (AY 2019-20 expired); 86,429,325 x 27.5% = 23,768,064.38 - 1.1m b/f; credits 26.6m; charge 2% = 453,361.29; refund 3,478,574.33 |
 
 ## 2. Category sweep (generated)
 Every category and assessment year in `reference/corporate_rates_by_ay.csv`, with and without the bank-transfer test. The rate applied must equal the table.

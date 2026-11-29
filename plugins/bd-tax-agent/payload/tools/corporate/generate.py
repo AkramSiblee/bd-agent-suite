@@ -1,6 +1,7 @@
 """Generate the RJSC documents, client emails and a deadline list from a filled corporate intake workbook.
 
 Usage: python tools/corporate/generate.py input/<file>.xlsx [--out output/<name>] [--keep-notes]
+(default output folder: output/<company>/<transaction_type>/)
 - Picks the document set for the transaction type; drops blocks marked {"only": [...]} for other company types.
 - Fills the data tables from the Directors, Shareholders and Transactions sheets.
 - Drops preparer notes unless --keep-notes. Every document keeps the legal-review header.
@@ -183,7 +184,7 @@ def generate(xlsx, out=None, keep_notes=False):
             if label.startswith("Stamp duty on the transfer") and amt is not None:
                 values.setdefault("stamp_duty_amount", format(amt, ",.0f"))
     name = re.sub(r"[^A-Za-z0-9]+", "_", values.get("company_name", "company")).strip("_") or "company"
-    out = out or os.path.join(ROOT, "output", name)
+    out = out or os.path.join(ROOT, "output", name, tx)  # one folder per transaction, so deadlines and missing fields are not overwritten
     os.makedirs(out, exist_ok=True)
     missing, written = {}, []
     ids = DOC_SETS[tx]

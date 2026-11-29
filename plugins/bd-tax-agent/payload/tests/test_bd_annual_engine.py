@@ -157,3 +157,20 @@ def test_blank_template_reads_as_missing_fields():
         assert "company_name" in str(e) and "turnover" in str(e)
         return
     raise AssertionError("expected IntakeError")
+
+
+def test_filing_charge_nets_against_refund():
+    # credits 30m exceed tax 2.75m; late filing adds max(2% x 2.75m, 25,000) = 55,000 -> refund 27,195,000, nothing payable
+    r = compute(_base(income_year_end="2026-06-30", filing_date="2027-04-05", source_tax_credit=30_000_000))
+    assert r["filing_adjustment"] == 55_000
+    assert r["balance_payable"] == 0 and r["refund_or_carry_forward"] == 27_195_000
+    # early-filing rebate on a payable balance: 5% capped at 25,000
+    r2 = compute(_base(income_year_end="2026-06-30", filing_date="2026-12-01"))
+    assert r2["filing_adjustment"] == -25_000 and r2["balance_payable"] == 2_725_000
+
+
+def test_past_instalments_flagged():
+    r = compute(_base(income_year_end="2026-06-30", as_of="2026-11-29"))
+    assert any("2026-09-15 are already past" in f for f in r["flags"])
+    r2 = compute(_base(income_year_end="2026-06-30", as_of="2026-08-01"))
+    assert not any("already past" in f for f in r2["flags"])
