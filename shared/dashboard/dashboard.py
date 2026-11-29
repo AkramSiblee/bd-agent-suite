@@ -45,8 +45,8 @@ HOME = pathlib.Path(os.environ.get("BD_SUITE_HOME") or (pathlib.Path.home() / ".
 JOBS_DIR = HOME / "jobs"
 STATE = HOME / "dashboard-state.json"
 MARKETPLACE = "AkramSiblee/bd-agent-suite"
-SUITE = [("tax-planning-agent", "Tax Planning Agent"), ("invoice-agent", "Invoice Processing Agent"),
-         ("business-review-agent", "Business Review Agent"), ("audit-prep-agent", "Audit Prep Agent")]
+SUITE = [("bd-tax-agent", "BD Tax Agent"), ("bd-audit-prep-agent", "BD Audit Prep Agent"),
+         ("bd-business-review-agent", "BD Business Plan Review Agent")]  # keep in step with bd_updates.AGENTS
 NAME_RX = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,59}$")
 MAX_UPLOAD = 300 * 1024 * 1024
 LAST_SEEN = [time.time()]

@@ -13,11 +13,11 @@ which is the reference for every design choice.
 - Test installs in a scratch folder with `BD_SUITE_HOME` pointed at a temp folder, so the real licence folder is untouched.
 - Commit/push only when the user asks.
 
-## Status (2026-11-28)
+## Status (2026-11-29)
 - Done: `bd-tax-agent` 0.1.0 built and tested (install, licence gate, 123 agent tests passing, update with backup,
-  client data kept, unrelated folders untouched).
-- Next: package `bd-audit-prep-agent` (source `../bd_Audit_Prep_Agent`; data `engagements/`, demo `sample_engagement_bd`),
-  then `bd-business-review-agent` (exclude `sales/`, `developer/`), then the `bd-suite` hub
-  (one key installs all, like `cpa-suite` with `suite_agents.json`).
+  client data kept, unrelated folders untouched). `bd-suite` hub 0.1.0 (licence/install/status/shortcut/updates,
+  setup + licence skills; dashboard overview, agent page, tasks tested). Dashboard agent list fixed (was the CPA list).
+- Next: package `bd-audit-prep-agent` (source `../bd_Audit_Prep_Agent`; data `engagements/`, demo `sample_engagement_bd`;
+  commit its pending changes first), then `bd-business-review-agent` (exclude `sales/`, `developer/`).
 - Open gaps: tools-level licence check (`require()`) not yet added to the BD calculators.
-- GitHub: `AkramSiblee/bd-agent-suite` (private), branch `main`.
+- GitHub: `AkramSiblee/bd-agent-suite` (public), branch `main`. Firms: `/plugin marketplace add AkramSiblee/bd-agent-suite`.

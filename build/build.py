@@ -4,6 +4,7 @@
   python build/build.py bd-tax-agent          build one
   python build/build.py --all                 build every agent in build/agents.json
   python build/build.py bd-tax-agent --check  show what would ship, write nothing
+  python build/build.py bd-suite              refresh only the hub (also done after every agent build)
 
 For each agent it:
   1. takes the files committed in the source repo (git ls-files), so local client files, caches and secrets never ship;
@@ -138,6 +139,30 @@ def build(name, check=False, allow_dirty=False):
     print(f"Built {name} {version}: {len(manifest)} files from {src.name} (commit {head(src)}).")
 
 
+HUB = "bd-suite"
+
+
+def build_hub():
+    """Refresh the bd-suite hub: shared licence + dashboard code, and suite_agents.json from every agent plugin."""
+    hub = ROOT / "plugins" / HUB
+    agents = []
+    for name in CFG["agents"]:
+        meta_path = ROOT / "plugins" / name / "agent.json"
+        if not (ROOT / "plugins" / name / "payload-manifest.json").exists():
+            continue  # not built yet: firms could not install it
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        agents.append({"plugin": name, "display": meta["display"], "requirements": meta.get("requirements", "")})
+    (hub / "suite_agents.json").write_text(json.dumps({"marketplace": "bd-agent-suite", "agents": agents}, indent=2) + "\n",
+                                           encoding="utf-8")
+    shutil.copy2(SHARED / "bd_licence.py", hub / "bd_licence.py")
+    if (hub / "dashboard").exists():
+        shutil.rmtree(hub / "dashboard")
+    shutil.copytree(SHARED / "dashboard", hub / "dashboard", ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copy2(SHARED / "bd_licence.py", hub / "dashboard" / "bd_licence.py")
+    version = json.loads((hub / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))["version"]
+    print(f"Built {HUB} {version}: hub for {', '.join(a['plugin'] for a in agents)}.")
+
+
 def head(src):
     return subprocess.run(["git", "-C", str(src), "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
 
@@ -151,9 +176,12 @@ def main():
     a = p.parse_args()
     names = list(CFG["agents"]) if a.all else [a.agent]
     if not names or names == [None]:
-        p.error("name an agent or pass --all")
+        p.error("name an agent, bd-suite, or pass --all")
     for n in names:
-        build(n, a.check, a.allow_dirty)
+        if n != HUB:
+            build(n, a.check, a.allow_dirty)
+    if not a.check:
+        build_hub()  # always: the hub carries the same dashboard and licence code as the agents
 
 
 if __name__ == "__main__":

@@ -1,0 +1,10 @@
+{
+  "marketplace": "bd-agent-suite",
+  "agents": [
+    {
+      "plugin": "bd-tax-agent",
+      "display": "BD Tax Agent",
+      "requirements": "python3 -m pip install --user -r requirements.txt"
+    }
+  ]
+}

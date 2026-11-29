@@ -1,8 +1,15 @@
 {
   "name": "bd-agent-suite",
-  "owner": { "name": "AkramSiblee" },
+  "owner": {
+    "name": "AkramSiblee"
+  },
   "description": "BD Agent Suite: AI agents for Bangladesh audit, tax and advisory firms (tax, audit prep, business plan review)",
   "plugins": [
+    {
+      "name": "bd-suite",
+      "source": "./plugins/bd-suite",
+      "description": "Start here: enter your licence key and install every agent your firm licensed, in one step, with the BD Agent Suite Dashboard."
+    },
     {
       "name": "bd-tax-agent",
       "source": "./plugins/bd-tax-agent",

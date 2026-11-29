@@ -1,0 +1,5 @@
+#!/bin/sh
+# BD Agent Suite installer. See suite_tool.py.
+HERE="$(dirname "$0")/.."
+if command -v python3 >/dev/null 2>&1 && python3 -c "" >/dev/null 2>&1; then exec python3 "$HERE/suite_tool.py" "$@"; fi
+exec python "$HERE/suite_tool.py" "$@"

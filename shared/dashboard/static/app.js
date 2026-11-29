@@ -27,7 +27,7 @@ const extOf = (name) => { const m = /\.([a-z0-9]{1,5})$/i.exec(name || ""); retu
 const baseName = (rel) => String(rel).split("/").pop();
 const dirName = (rel) => String(rel).split("/").slice(0, -1).join("/");
 
-const INDEX = { "tax-planning-agent": "TX", "invoice-agent": "AP", "business-review-agent": "BR", "audit-prep-agent": "AU" };
+const INDEX = { "bd-tax-agent": "TX", "bd-audit-prep-agent": "AU", "bd-business-review-agent": "BR" };
 const STATUS = {
   running: ["run", "◷", "Running"], done: ["ok", "✓", "Done"], failed: ["bad", "✗", "Failed"], stopped: ["warn", "■", "Stopped"],
 };
