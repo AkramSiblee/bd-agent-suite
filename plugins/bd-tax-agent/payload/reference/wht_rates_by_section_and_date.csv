@@ -1,0 +1,74 @@
+item,rate,effective_from,tag,source,notes
+inward_remittance_service_fee,0.05,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.75 amending ITA s.124,cut from 7.5%
+freight_forwarder_gross_bill,0.01,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.75 (ITA s.124 proviso),"1% of gross bill or 10% of stated commission, whichever is higher"
+export_cash_subsidy,0.05,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.69 (ITA s.112),cut from 10%
+advance_tax_supplies_to_retailers,0.002,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.78 (new ITA s.130ka),collected by manufacturers/importers/distributors/aratdars from retailers; credited to registered retailer
+gold_and_jewellery_purchase,0.005,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.70 (new ITA s.112ka),deducted by dealers from sellers of gold/silver/jewellery/gems/platinum
+lottery_and_online_games,0.25,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.73 (ITA s.118 substituted),"incl. puzzles, card games, online games; prizes in kind"
+club_fees,0.1,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.80 (new ITA s.137ka),"membership, renewal, transfer fees of registered clubs"
+dividend_resident_individual,0.15,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.72 (ITA s.117 substituted),Bangladesh company paying a resident individual; not on tax-exempt dividends
+dividend_resident_other,0.2,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.72 (ITA s.117 substituted),resident non-individual shareholders/unit holders
+power_purchase,0.03,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.71 (ITA s.114),cut from 4%
+bank_financed_agri_produce_purchase,0.005,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.65 (ITA s.97(5)),bank/FC deducts on LC/financing for purchase of listed agricultural produce
+local_lc_cement_iron_ferro_alloy,0.02,2026-07-01,[V],Finance Act 2026 (Gazette 30 Jun 2026) s.65 (new ITA s.97(5ka)),except MS billet
+interest_paid_to_non_bank,0.1,2024-07-01,[V],ITA 2023 Authentic English Text (current to FA 2024) s.104,specified person paying interest to anyone other than a bank/FC; check later amendments
+savings_certificate_profit,0.1,2024-07-01,[V],ITA 2023 Authentic English Text (current to FA 2024) s.105,"final for individuals in tax year 2025-26 (Act 89); from tax year 2026-27 a credit, not final (Nirdeshika 2026-27 ex.18)"
+export_proceeds,0.01,2024-07-01,[V],ITA 2023 Authentic English Text (current to FA 2024) s.123,check FA 2025/2026 amendments
+import_advance_income_tax_ait,0.05,2026-07-01,[S],PwC Worldwide Tax Summaries Other taxes (reviewed 31 Jul 2026),ITA s.120; rates by item are in the TDS Rules; applied to assessable value
+import_advance_tax_at,0.075,2026-07-01,[S],PwC Worldwide Tax Summaries Other taxes (reviewed 31 Jul 2026),VAT-side advance tax in customs stack (not income tax)
+rent_paid_by_specified_person,0.1,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.70 (ITA s.109); applies from income year starting 1 Jul 2025 (s.137(3)),5% -> 10%
+convention_hall_services,0.1,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.71 (ITA s.110); applies from income year starting 1 Jul 2025 (s.137(3)),5% -> 10%
+savings_fdr_interest_company_trust_aop,0.2,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.67 (ITA s.102); applies from income year starting 1 Jul 2025 (s.137(3)),
+savings_fdr_interest_other,0.1,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.67 (ITA s.102); applies from income year starting 1 Jul 2025 (s.137(3)),
+securities_interest_company,0.15,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.69 (ITA s.106); applies from income year starting 1 Jul 2025 (s.137(3)),
+securities_interest_other,0.1,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.69 (ITA s.106); applies from income year starting 1 Jul 2025 (s.137(3)),
+agent_commission,0.075,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.73 (ITA s.116); applies from income year starting 1 Jul 2025 (s.137(3)),10% -> 7.5%
+power_purchase,0.04,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.72 (ITA s.114); applies from income year starting 1 Jul 2025 (s.137(3)),6% -> 4%; FA 2026: 3% from 1 Jul 2026
+securities_transfer_sponsor,0.15,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.83 (ITA s.135); applies from income year starting 1 Jul 2025 (s.137(3)),10% -> 15%
+stock_exchange_member_turnover,0.0003,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.85 (ITA s.137); applies from income year starting 1 Jul 2025 (s.137(3)),0.05% -> 0.03%
+wppf_payout_to_beneficiary,0.1,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.62 (ITA s.88); applies from income year starting 1 Jul 2025 (s.137(3)),
+intangible_property_payment,0.1,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.63 (ITA s.91); applies from income year starting 1 Jul 2025 (s.137(3)),10% of base value
+cotton_yarn_local_lc,0.01,2025-07-01,[V],Finance (FY2025-26) Act 2026 (Act 89 of 2026) s.65 (ITA s.97(4)); applies from income year starting 1 Jul 2025 (s.137(3)),
+inward_remittance_service_fee,0.075,2024-07-01,[V],ITA s.124 (FA 2024 text),FA 2026: 5% from 1 Jul 2026
+export_cash_subsidy,0.1,2024-07-01,[V],ITA s.112 (FA 2024 text),FA 2026: 5% from 1 Jul 2026
+dividend_resident_individual,0.1,2024-07-01,[V],ITA s.117 (FA 2024 text),non-company shareholder with TIN 10% (15% without TIN); company shareholders at the company rate; FA 2026: 15% individuals / 20% others from 1 Jul 2026
+contract_works_manufacturing_construction,0.05,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.3 item 18 (ITA s.89)","civil works, construction, engineering, processing"
+supply_goods_general,0.05,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.3 item 20 (ITA s.89)",any supply not listed; see reference/withholding_rules_2026.md for 0.5%-10% items
+supply_industrial_raw_materials,0.03,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.3 item 17 (ITA s.89)",
+supply_agricultural_produce,0.005,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.3 item 4 (ITA s.89)",
+consultancy_resident_individual,0.15,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.4 item 1 (ITA s.90)",
+consultancy_resident_other,0.075,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.4 item 1 (ITA s.90)",
+technical_service_resident_other,0.1,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.4 item 3 (ITA s.90)",
+service_other_resident,0.1,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.4 item 19 (ITA s.90)",residual service rate
+catering_event_pr_courier_gross,0.02,2026-07-01,[V],"Withholding Tax Rules 2026 as gazetted 5 Jul 2026 rule r.4 item 5 (ITA s.90)","on gross bill; SRO 210 text of 8 Jun 2026 said 4% – superseded by the gazette text"
+cleaning_security_manpower_media_gross,0.01,2026-07-01,[V],"Withholding Tax Rules 2026 as gazetted 5 Jul 2026 rule r.4 item 4 (ITA s.90)","1% of gross bill or 10% of commission, higher; includes creative media and print/electronic media agencies"
+nr_consultancy_professional_technical_non_individual,0.1,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 items 1,3,4 (ITA s.119)",individual payee 20%
+nr_consultancy_professional_technical_individual,0.2,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 items 1,3,4 (ITA s.119)",
+nr_royalty_licence_intangible,0.2,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 item 11 (ITA s.119)",
+nr_interest,0.1,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 item 12 (ITA s.119)",
+nr_dividend_company_fund_trust,0.2,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 item 21 (ITA s.119)",
+nr_dividend_other,0.25,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 item 21 (ITA s.119)",
+nr_salary_remuneration,0.3,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 item 23 (ITA s.119)",
+nr_supply_or_contract,0.06,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 items 16-17 (ITA s.119)",
+nr_capital_gain,0.15,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 item 18 (ITA s.119)",
+nr_other_payment,0.2,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.5 item 30 (ITA s.119)",residual; treaty relief by Board certificate
+import_ait_default,0.05,2026-07-01,[V],"Withholding Tax Rules 2026 (SRO 210-Law/Income Tax-1/2026, 8 Jun 2026) rule r.8(2) (ITA s.120)",on customs value; 0%/1%/2%/3%/20% lists and BDT 600/t in r.8(1)
+contract_works_manufacturing_construction,0.05,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.3 item 17 (ITA s.89)",
+supply_goods_general,0.05,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.3 item 19 (ITA s.89)",
+supply_industrial_raw_materials,0.03,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.3 item 15 (ITA s.89)",
+supply_agricultural_produce,0.005,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.3 item 4 (ITA s.89)",
+consultancy_resident_individual,0.15,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.4 item 1 (ITA s.90)",
+consultancy_resident_other,0.075,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.4 item 1 (ITA s.90)",
+technical_service_resident_other,0.1,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.4 item 3 (ITA s.90)",all payees in FY 2025-26
+service_other_resident,0.1,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.4 item 19 (ITA s.90)",
+catering_event_pr_courier_gross,0.02,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.4 item 4 (ITA s.90)","or 10% of commission/fee, higher (proviso (b) as corrected by SRO 269/2025)"
+nr_consultancy_professional_technical_non_individual,0.1,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 items 1, 3 (ITA s.119)",consultancy/professional only; technical services 20% for all payees in FY 2025-26 (item 4)
+nr_consultancy_professional_technical_individual,0.2,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 items 1, 3, 4 (ITA s.119)",
+nr_royalty_licence_intangible,0.2,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 item 11 (ITA s.119)",
+nr_interest,0.2,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 item 12 (ITA s.119)",20% in FY 2025-26; 10% from 1 Jul 2026
+nr_dividend_company_fund_trust,0.2,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 item 21 (ITA s.119)",
+nr_dividend_other,0.3,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 item 21 (ITA s.119)",30% in FY 2025-26; 25% from 1 Jul 2026
+nr_salary_remuneration,0.3,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 item 23 (ITA s.119)",
+nr_supply_or_contract,0.075,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 items 16-17 (ITA s.119)",7.5% in FY 2025-26; 6% from 1 Jul 2026
+nr_capital_gain,0.15,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 item 18 (ITA s.119)",
+nr_other_payment,0.2,2025-07-01,[V],"Tax at Source Rules 2024 as amended by SRO 157-Law/Income Tax-12/2025 (26 May 2025) rule r.5 item 30 (ITA s.119)",

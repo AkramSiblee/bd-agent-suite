@@ -1,0 +1,12 @@
+item,date_or_window,applies,tag,source,notes
+individual_return_rebate_window,1 Jul-30 Sep (5% rebate max BDT 25000),AY 2026-27 onward,[S],PwC Finance Act 2026 Key Amendments,
+individual_return_neutral_window,1 Oct-31 Dec,AY 2026-27 onward,[S],PwC,
+individual_return_additional_tax_1,1 Jan-31 Mar (+2% min BDT 3000),AY 2026-27 onward,[S],PwC,
+individual_return_additional_tax_2,1 Apr-30 Jun (+5% min BDT 5000),AY 2026-27 onward,[S],PwC,
+individual_return_statutory_date,30 Nov 2026 per practitioner calendar,AY 2026-27,[verify],practitioner calendar,NBR extension power repealed by Finance Act 2026 [S]; confirm 'tax day' wording in the Act
+corporate_return_due,15th day of 9th month after year-end,income years ending on or after 30 Jun [verify],[verify],PwC WWTS overview,confirm in Act
+advance_tax_threshold,estimated liability above BDT 1 million (was 600000),AY 2026-27,[S],PwC,instalment dates [verify]
+vat_return_quarterly,15th day after quarter end,from 1 Jul 2026,[S],PwC,monthly optional: last day of following month
+vat_audit_closure,within 1 year,from 1 Jul 2026,[S],PwC,
+vat_interest_waiver_window,6 months from 1 Jul 2026 (new section 137A),legacy cases,[S],PwC,section number from PwC [verify]
+ldc_graduation,24 Nov 2029,trade preferences,[S-press],UNGA resolution A/81/L.8 29 Oct 2026 per press,

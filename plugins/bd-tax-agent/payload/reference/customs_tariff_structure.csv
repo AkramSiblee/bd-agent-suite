@@ -1,0 +1,9 @@
+component,base,rate_or_note,tag,source
+assessable_value,CIF plus landing charge,"landing charge 1% of CIF [S-secondary, verify]",[verify],bdadvocacy/secondary
+customs_duty_cd,assessable value,"tiers 0/1/3/5/10/15/25 [verify]; 3% tier added FY2025-26 [S-press]",[verify],TBS June 2025
+regulatory_duty_rd,assessable value,per tariff line; withdrawn on 113 products FY2026-27 [S],[S],PwC Finance Act 2026
+supplementary_duty_sd,AV + CD + RD,per tariff line,[S],PwC WWTS Other taxes
+vat,AV + CD + RD + SD,15% standard,[S],PwC WWTS Other taxes
+advance_income_tax_ait,assessable value,5%,[S],PwC WWTS Other taxes
+advance_tax_at,AV + CD + RD + SD,7.5%,[S],PwC WWTS Other taxes
+note,,"Base for AT: report says 'SD-inclusive base'; confirm whether VAT is in the base [verify]",[verify],

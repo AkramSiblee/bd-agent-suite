@@ -1,0 +1,16 @@
+# Python 3.10 or later. Install once with:  python -m pip install -r requirements.txt
+# The knowledge base and most calculators need nothing beyond the standard library.
+
+# Annual company computation (tools/calc_company_annual.py) and its tests
+openpyxl>=3.1.0
+python-docx>=1.1.0
+pytest>=8.0.0
+
+# Deliverables in docx/xlsx/pdf/pptx (tools/io/build_output.py)
+python-pptx>=1.0.0
+matplotlib>=3.8.0
+reportlab>=4.0.0
+
+# Optional input readers (tools/io/extract_input.py):
+#   pytesseract (needs the Tesseract program and the Bangla language pack "ben") for scanned PDFs and images
+#   openai-whisper (needs ffmpeg) for audio

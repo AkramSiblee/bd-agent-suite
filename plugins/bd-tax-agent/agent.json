@@ -1,0 +1,172 @@
+{
+  "plugin": "bd-tax-agent",
+  "display": "BD Tax Agent",
+  "description": "Bangladesh tax for audit and advisory firms: income tax, VAT and SD, customs, excise, land and company law knowledge base with dated NBR rates, tested calculators, the annual company tax computation and client-ready reports.",
+  "state_dir": ".bd-tax-agent",
+  "data": [
+    "^input/",
+    "^output/",
+    "^inbox/",
+    "^clients/"
+  ],
+  "firm_files": [],
+  "protected": [],
+  "outputs": [
+    "output/**/*"
+  ],
+  "stamped": [
+    "CLAUDE.md",
+    "tools/calc_common.py"
+  ],
+  "requirements": "python3 -m pip install --user -r requirements.txt",
+  "examples": [
+    "Process input",
+    "Annual tax position for the company intake in input/",
+    "Minimum tax vs regular tax for a private limited company, income year 2025-26",
+    "VAT and VDS on imported software services"
+  ],
+  "app": {
+    "summary": "Bangladesh tax questions, the annual company computation and client reports.",
+    "checks": [
+      {
+        "label": "Python libraries installed",
+        "python_import": "openpyxl,docx"
+      }
+    ],
+    "stats": [
+      {
+        "label": "Files waiting in input/",
+        "count_glob": "input/*.*",
+        "exclude": [
+          "README.md",
+          "_request_template.md"
+        ]
+      },
+      {
+        "label": "Reports in output/",
+        "count_glob": "output/**/*.*",
+        "exclude": [
+          "README.md",
+          "_sample"
+        ]
+      }
+    ],
+    "uploads": [
+      {
+        "label": "Client documents (PDF, Word, Excel, images, Mushak forms)",
+        "dir": "input"
+      }
+    ],
+    "actions": [
+      {
+        "id": "new_company",
+        "group": "Annual company computation",
+        "label": "New company intake file",
+        "type": "copy",
+        "help": "Copies the company intake template into input/ and opens it for you to fill in.",
+        "from": "templates/company_intake_example.json",
+        "to": "input/{name}_company_intake.json",
+        "open": true,
+        "params": [
+          {
+            "name": "name",
+            "label": "Company (short name)",
+            "type": "name"
+          }
+        ]
+      },
+      {
+        "id": "company_run",
+        "group": "Annual company computation",
+        "label": "Compute the annual tax position",
+        "help": "Rate category, bank-transfer test, regular tax vs minimum/turnover tax, source and advance tax credits. It checks the intake first and names anything missing. Results go to output/<file>/.",
+        "cmd": [
+          "{python}",
+          "tools/calc_company_annual.py",
+          "{file}"
+        ],
+        "params": [
+          {
+            "name": "file",
+            "label": "Company intake file",
+            "type": "file",
+            "glob": "input/*.json"
+          }
+        ],
+        "claude_next": "Write the recommendations and the client report for the company computation of {file}."
+      },
+      {
+        "id": "extract",
+        "group": "Client documents",
+        "label": "Read the documents in input/",
+        "help": "Extracts the text of every PDF, Word, Excel and PowerPoint file in input/ so Claude can use it.",
+        "cmd": [
+          "{python}",
+          "tools/io/extract_input.py",
+          "input/"
+        ]
+      },
+      {
+        "id": "selftest",
+        "group": "Maintenance",
+        "label": "Run the agent's self-test",
+        "help": "Checks every calculator against its worked examples.",
+        "cmd": [
+          "{python}",
+          "tests/run_all.py"
+        ]
+      },
+      {
+        "id": "install",
+        "group": "Maintenance",
+        "label": "Install or repair the Python libraries",
+        "cmd": [
+          "{python}",
+          "-m",
+          "pip",
+          "install",
+          "--user",
+          "-r",
+          "requirements.txt"
+        ]
+      }
+    ],
+    "prompts": [
+      "Process input",
+      "Minimum tax vs regular tax for a private limited company, income year 2025-26",
+      "Tax on salary of BDT 1,800,000 for a resident individual, assessment year 2026-27",
+      "Write a client memo on VAT and VDS for imported software services"
+    ],
+    "about": {
+      "intro": "A Bangladesh tax research and planning assistant for the firm. It answers from a dated knowledge base built on the Income Tax Act 2023, the VAT and SD Act 2012, the Customs Act 2023 and the Finance Act, computes a company's annual income-tax position with a tested engine, and writes client-ready reports. Every figure states the income year and the assessment year.",
+      "capabilities": [
+        {
+          "title": "Tax questions and planning",
+          "text": "51 topic files: individual and corporate income tax, withholding (TDS/TCS), VAT, VDS and supplementary duty, customs, excise, land and stamp duty, EPZ/economic zones, FDI and foreign exchange, foreign workers, disputes and appeals, company law and RJSC. Each answer cites the Act, SRO or NBR source and flags anything still to confirm.",
+          "use": "Ask Claude"
+        },
+        {
+          "title": "Calculators",
+          "text": "Tested calculators for individual and salary tax, corporate rates, minimum tax, withholding, VAT, customs duty, capital gains, gift, land, closure, licences and more, with rates kept by assessment year.",
+          "use": "Ask Claude"
+        },
+        {
+          "title": "Annual company computation",
+          "text": "From one intake file: rate category, the bank-transfer test, regular tax vs minimum or turnover tax, credits for source and advance tax, and ranked recommendations.",
+          "use": "Tasks: New company intake file, Compute"
+        },
+        {
+          "title": "Client reports",
+          "text": "Planning memos and client letters in Word, Excel, PDF or PowerPoint, built from the knowledge base and worked scenarios. English with Bangla terms where they matter.",
+          "use": "Ask Claude"
+        }
+      ],
+      "start": [
+        "Ask a question in Claude in this folder, for example the tax on a salary or a company's minimum tax.",
+        "For a company's annual position: Tasks, New company intake file, fill it in, then Compute the annual tax position.",
+        "Put client documents (returns, e-TDS certificates, Mushak forms, audited accounts) in input/ and ask Claude to 'Process input'."
+      ],
+      "note": "Decision support for qualified professionals. Items tagged [verify] are not yet confirmed against the gazette and must be checked before relying on them."
+    }
+  }
+}

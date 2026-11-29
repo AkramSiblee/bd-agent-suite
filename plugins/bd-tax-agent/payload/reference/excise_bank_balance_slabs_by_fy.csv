@@ -1,0 +1,10 @@
+financial_year,balance_up_to_bdt,duty_bdt,tag,source,notes
+2025-26,100000,0,[S-press],Financial Express / press,exemption BDT 300000 from 1 Jul 2025 per Finance Ordinance 2025
+2026-27,400000,0,[V],SRO 126-Law/2026/331-Excise (amending SRO 136/2024),exemption raised from 300000 to 400000 from 1 Jul 2026
+2026-27,500000,150,[S],PwC Worldwide Tax Summaries Other taxes,
+2026-27,1000000,500,[S],PwC Worldwide Tax Summaries Other taxes,
+2026-27,5000000,3000,[S],PwC Worldwide Tax Summaries Other taxes,
+2026-27,10000000,5000,[S-press],Prothom Alo 23 Oct 2025,
+2026-27,20000000,10000,[S-press],Prothom Alo 23 Oct 2025,
+2026-27,50000000,20000,[S-press],Prothom Alo 23 Oct 2025,
+2026-27,above_50000000,50000,[V],Finance Act 2022 s.4 (Excises and Salt Act First Schedule Part II E032.00),top rate 40000 -> 50000

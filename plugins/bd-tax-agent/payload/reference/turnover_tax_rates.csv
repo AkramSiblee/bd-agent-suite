@@ -1,0 +1,12 @@
+item,rate,applies_from,tag,source,notes
+turnover_tax_tobacco_manufacturer,0.03,2026-07-01,[V],ITA s.163(6) as substituted by Finance Act 2026 s.91 (Gazette 30 Jun 2026 pp.20371-20373),gross receipts excl. VAT/SD; payable if higher than tax on income
+turnover_tax_carbonated_sweetened_beverage,0.025,2026-07-01,[V],ITA s.163(6) as substituted by Finance Act 2026 s.91 (Gazette 30 Jun 2026 pp.20371-20373),
+turnover_tax_mobile_operator_nttn,0.015,2026-07-01,[V],ITA s.163(6) as substituted by Finance Act 2026 s.91 (Gazette 30 Jun 2026 pp.20371-20373),
+turnover_tax_all_others,0.01,2026-07-01,[V],ITA s.163(6) as substituted by Finance Act 2026 s.91 (Gazette 30 Jun 2026 pp.20371-20373),"applies to every person with business/profession income, no receipts threshold in the substituted s.163; exempt: govt essentials importers/distributors, commission, delivery-order, money exchange, gold/jewellery trading"
+turnover_tax_industrial_first_3_years,0.002,2026-07-01,[V],ITA s.163(6) as substituted by Finance Act 2026 s.91 (Gazette 30 Jun 2026 pp.20371-20373),"industrial undertaking, first 3 years of commercial production"
+minimum_tax_gross_receipts_general_fa2024_text,0.006,2024-07-01,[V],ITA s.163(5) Authentic English Text (current to FA 2024),company/trust/firm/AOP receipts >= 50 lakh; individuals >= 3 crore at 0.25%; superseded
+minimum_tax_individual_fa2024_text,0.0025,2024-07-01,[V],ITA s.163(5) Authentic English Text (current to FA 2024),individual gross receipts >= Tk 3 crore; superseded
+company_minimum_turnover_tax_fy2025_26,0.01,2025-07-01,[S-press],TBS June 2025 (Finance Ordinance 2025),press report of the FY2025-26 change; not yet read in Ordinance 28 of 2025
+vat_turnover_tax_band_3m_to_5m,0.04,2026-07-01,[S],PwC Worldwide Tax Summaries Other taxes,"VAT-side turnover tax, not income tax"
+turnover_tax_others_up_to_2_crore,0.0,2026-07-01,[V],SRO 324-Law/Income Tax-05/2026 via NBR Paripatra 2026-27,applies from tax year 2026-27
+turnover_tax_others_2_to_4_crore,0.005,2026-07-01,[V],SRO 324-Law/Income Tax-05/2026 via NBR Paripatra 2026-27,rate on whole receipts

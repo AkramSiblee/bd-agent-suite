@@ -1,0 +1,14 @@
+country,dividend_qualifying,dividend_qualifying_test,dividend_other,interest,interest_banks,royalties,technical_fees,tag,source
+India,0.10,company holding 10%+ of capital,0.15,0.10,,0.10,,[V],1991 convention
+United Kingdom,0.10,company controlling 10%+ of voting power,0.15,0.10,0.075,0.10,,[V],treaty text
+United States,0.10,company owning 10%+ of voting stock,0.15,0.10,,0.10,,[V],treaty (gazette 14 May 2007)
+Netherlands,0.10,company holding 10%+ for 365 days or recognised pension fund,0.15,0.10,,0.10,0.10,[V],new treaty (gazette 9 Jul 2024)
+Hong Kong,0.10,company holding 10%+,0.15,0.10,,0.10,0.10,[V],treaty text
+United Arab Emirates,0.05,company holding 3%+,0.10,0.10,,0.10,,[V],treaty text
+Japan,0.10,company owning 25%+ of voting shares for 6 months before accounting period end,0.15,0.10,,0.10,,[V],signed 28 Feb 1991 (OCR of NBR scan)
+Korea,0.10,company (not partnership) holding 10%+ of capital,0.15,0.10,,0.10,,[V],signed 10 May 1983 (OCR)
+Malaysia,,,0.15,0.15,,0.15,,[V],signed 1983 (OCR); Bangladesh-source dividends 15%
+Indonesia,0.10,company holding 10%+ directly,0.15,0.10,,0.10,,[V],signed 19 Jun 2003 (OCR)
+Italy,0.10,company holding 10%+ directly or indirectly,0.15,0.15,0.10,0.10,,[V],signed 20 Mar 1990 (OCR)
+Belgium,,,0.15,0.15,,0.10,,[V],signed 18 Oct 1990 (OCR)
+Denmark,0.10,company (not partnership) holding 10%+ directly,0.15,0.10,,0.10,,[V],signed 16 Jul 1996 (OCR)

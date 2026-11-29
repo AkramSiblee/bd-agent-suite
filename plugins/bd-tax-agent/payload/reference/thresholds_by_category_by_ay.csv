@@ -1,0 +1,25 @@
+assessment_year,income_year,category,threshold_bdt,tag,source,notes
+2025-26,2024-25,general,350000,[V],Finance Act 2024 Sch.3 Part 1 (Gazette 30 Jun 2024),
+2025-26,2024-25,woman_or_age65,400000,[V],Finance Act 2024 Sch.3 Part 1 (Gazette 30 Jun 2024),
+2025-26,2024-25,disabled_or_third_gender,475000,[V],Finance Act 2024 Sch.3 Part 1 (Gazette 30 Jun 2024),
+2025-26,2024-25,war_wounded_ff,500000,[V],Finance Act 2024 Sch.3 Part 1 (Gazette 30 Jun 2024),
+2026-27,2025-26,general,400000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),Bill proposed 375000
+2026-27,2025-26,woman_or_age65,450000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2026-27,2025-26,disabled_or_third_gender,525000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2026-27,2025-26,war_wounded_ff,550000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),includes gazetted July 2024 fighters
+2027-28,2026-27,general,400000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2027-28,2026-27,woman_or_age65,450000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2027-28,2026-27,disabled_or_third_gender,525000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2027-28,2026-27,war_wounded_ff,550000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),includes gazetted July 2024 fighters
+2028-29,2027-28,general,450000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2028-29,2027-28,woman_or_age65,500000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2028-29,2027-28,disabled_or_third_gender,575000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2028-29,2027-28,war_wounded_ff,600000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),includes gazetted July 2024 fighters
+2029-30,2028-29,general,450000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2029-30,2028-29,woman_or_age65,500000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2029-30,2028-29,disabled_or_third_gender,575000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2029-30,2028-29,war_wounded_ff,600000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),includes gazetted July 2024 fighters
+2030-31,2029-30,general,500000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2030-31,2029-30,woman_or_age65,550000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2030-31,2029-30,disabled_or_third_gender,625000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),
+2030-31,2029-30,war_wounded_ff,650000,[V],Finance Act 2026 Sch.2 Part 1 (Gazette 30 Jun 2026),includes gazetted July 2024 fighters

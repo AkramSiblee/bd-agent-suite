@@ -1,0 +1,568 @@
+{
+  "_meta": {
+    "country": "Bangladesh",
+    "currency": "BDT",
+    "built": "2026-11-07",
+    "note": "Seeded from a Phase 1 research report (Nov 2026) built on post-Act Big 4 summaries, press and the NBR site map. Individual rates/thresholds, surcharge, environmental surcharge and corporate rates for AY2026-27 to AY2030-31 were read from the Finance Act 2026 gazette on 2026-11-06 [V]; other blocks remain as tagged. Every block carries a tag; promote [S] to [V] only after reading the Act/SRO. Years are ASSESSMENT years (tax year); income year = assessment year minus one (AY 2026-27 = income year 2025-26, 1 Jul 2025-30 Jun 2026 for most taxpayers).",
+    "governing_law": {
+      "AY2026-27": "Finance Act 2026 (Act 96 of 2026), assented 30 Jun 2026, effective 1 Jul 2026 [V: NBR Finance Acts page row dated 06-07-2026; bdlaws act-details-1725]",
+      "AY2025-26": "Rates: Finance Act 2024 (Act V of 2024) Schedule 3 (tax year starting 1 Jul 2025) [V]. Substantive amendments for FY 2025-26: Finance Ordinance 2025 (Ord. 28 of 2025) as amended, replaced by Finance (FY2025-26) Act 2026 (Act 89 of 2026, 10 Apr 2026) [V: bdlaws act-print-1718]. Ord. 28 / Act 89 Schedules 2-3 set AY 2026-27 / 2027-28 rates, superseded by Finance Act 2026."
+    }
+  },
+  "individual": {
+    "AY2025-26": {
+      "tag": "[V]",
+      "source": "Finance Act 2024 (Act V of 2024) Schedule 3 (tafsil-3, s.88), rates for the tax year starting 1 Jul 2025, Gazette Extraordinary 30 Jun 2024 pp.20573-20574, read from https://nbr.gov.bd/uploads/acts/Finance_Act-2024.pdf on 2026-11-08",
+      "thresholds": {
+        "general": 350000,
+        "woman_or_age65": 400000,
+        "disabled_or_third_gender": 475000,
+        "war_wounded_ff": 500000
+      },
+      "slabs": [
+        [
+          100000,
+          0.05
+        ],
+        [
+          400000,
+          0.1
+        ],
+        [
+          500000,
+          0.15
+        ],
+        [
+          500000,
+          0.2
+        ],
+        [
+          2000000,
+          0.25
+        ],
+        [
+          null,
+          0.3
+        ]
+      ],
+      "parent_of_disabled_child_addon": 50000,
+      "minimum_tax": {
+        "dhaka_ctg_city_corp": 5000,
+        "other_city_corp": 4000,
+        "elsewhere": 3000
+      },
+      "rebate": {
+        "pct_taxable_income": 0.03,
+        "pct_investment": 0.15,
+        "cap": 1000000
+      },
+      "non_resident_non_nrb_rate": 0.3,
+      "note": "Slab table also applies to partnership firms in AY 2025-26 (Anuchhed-ka covers individuals, HUFs and partnership firms). Minimum tax by location of the taxpayer; no separate new-taxpayer minimum in this schedule. Rebate: ITA s.78 as in the FA 2024 text (3% / 15% / BDT 10 lakh). Earlier KB bands (100k 5%, 300k 10%) were wrong and are corrected here.",
+      "tag_note": "rates/thresholds/minimum tax [V] FA 2024 Sch.3; rebate [V] ITA s.78 FA 2024 text"
+    },
+    "AY2026-27": {
+      "tag": "[V]",
+      "source": "Finance Act 2026 (Act 96 of 2026), Schedule 2 (tafsil-2, see s.160 ITA 2023), Part 1, Bangladesh Gazette Extraordinary 30 Jun 2026 pp. 20424-20429, read from https://nbr.gov.bd/uploads/acts/Finance_Act_2026.pdf on 2026-11-06 (Anuchhed-ka)",
+      "thresholds": {
+        "general": 400000,
+        "woman_or_age65": 450000,
+        "disabled_or_third_gender": 525000,
+        "war_wounded_ff": 550000
+      },
+      "slabs": [
+        [
+          300000,
+          0.1
+        ],
+        [
+          400000,
+          0.15
+        ],
+        [
+          500000,
+          0.2
+        ],
+        [
+          2000000,
+          0.25
+        ],
+        [
+          null,
+          0.3
+        ]
+      ],
+      "parent_of_disabled_child_addon": 50000,
+      "minimum_tax": {
+        "standard": 5000,
+        "new_taxpayer": 1000
+      },
+      "rebate": {
+        "pct_taxable_income": 0.03,
+        "pct_investment": 0.1,
+        "cap": 750000
+      },
+      "non_resident_non_nrb_rate": 0.3,
+      "note": "Slab table applies to individuals (incl. non-resident Bangladeshis) and HUFs; not to other non-residents, who pay 30% flat (Part 1 Anuchhed-gha para 2). 'war_wounded_ff' = gazetted war-wounded freedom fighter or gazetted July fighter injured in the July 2024 uprising. Parent/guardian of a disabled person: +50,000 per child/ward, one parent only. Minimum tax applies once total income exceeds the tax-free threshold. Rebate parameters (s.78 / Sixth Schedule Part 3) not yet read in the Act: [S].",
+      "tag_note": "rates, thresholds, minimum tax [V] (FA 2026 Sch.2); rebate [V] (ITA s.78 as amended by FA 2026 s.61)"
+    },
+    "AY2027-28": {
+      "tag": "[V]",
+      "source": "Finance Act 2026 (Act 96 of 2026), Schedule 2 (tafsil-2, see s.160 ITA 2023), Part 1, Bangladesh Gazette Extraordinary 30 Jun 2026 pp. 20424-20429, read from https://nbr.gov.bd/uploads/acts/Finance_Act_2026.pdf on 2026-11-06 (Anuchhed-ka)",
+      "thresholds": {
+        "general": 400000,
+        "woman_or_age65": 450000,
+        "disabled_or_third_gender": 525000,
+        "war_wounded_ff": 550000
+      },
+      "slabs": [
+        [
+          300000,
+          0.1
+        ],
+        [
+          400000,
+          0.15
+        ],
+        [
+          500000,
+          0.2
+        ],
+        [
+          2000000,
+          0.25
+        ],
+        [
+          null,
+          0.3
+        ]
+      ],
+      "parent_of_disabled_child_addon": 50000,
+      "minimum_tax": {
+        "standard": 5000,
+        "new_taxpayer": 1000
+      },
+      "rebate": {
+        "pct_taxable_income": 0.03,
+        "pct_investment": 0.1,
+        "cap": 750000
+      },
+      "non_resident_non_nrb_rate": 0.3,
+      "note": "Slab table applies to individuals (incl. non-resident Bangladeshis) and HUFs; not to other non-residents, who pay 30% flat (Part 1 Anuchhed-gha para 2). 'war_wounded_ff' = gazetted war-wounded freedom fighter or gazetted July fighter injured in the July 2024 uprising. Parent/guardian of a disabled person: +50,000 per child/ward, one parent only. Minimum tax applies once total income exceeds the tax-free threshold. Rebate parameters (s.78 / Sixth Schedule Part 3) not yet read in the Act: [S].",
+      "tag_note": "rates, thresholds, minimum tax [V] (FA 2026 Sch.2); rebate [V] (ITA s.78 as amended by FA 2026 s.61)"
+    },
+    "AY2028-29": {
+      "tag": "[V]",
+      "source": "Finance Act 2026 (Act 96 of 2026), Schedule 2 (tafsil-2, see s.160 ITA 2023), Part 1, Bangladesh Gazette Extraordinary 30 Jun 2026 pp. 20424-20429, read from https://nbr.gov.bd/uploads/acts/Finance_Act_2026.pdf on 2026-11-06 (Anuchhed-kha)",
+      "thresholds": {
+        "general": 450000,
+        "woman_or_age65": 500000,
+        "disabled_or_third_gender": 575000,
+        "war_wounded_ff": 600000
+      },
+      "slabs": [
+        [
+          300000,
+          0.1
+        ],
+        [
+          400000,
+          0.15
+        ],
+        [
+          500000,
+          0.2
+        ],
+        [
+          2000000,
+          0.25
+        ],
+        [
+          26350000,
+          0.3
+        ],
+        [
+          null,
+          0.35
+        ]
+      ],
+      "parent_of_disabled_child_addon": 50000,
+      "minimum_tax": {
+        "standard": 5000,
+        "new_taxpayer": 1000
+      },
+      "rebate": {
+        "pct_taxable_income": 0.03,
+        "pct_investment": 0.1,
+        "cap": 750000
+      },
+      "non_resident_non_nrb_rate": 0.3,
+      "note": "Five-year schedule enacted by the Finance Act 2026; same conditions as AY2026-27 (category thresholds, one-parent rule, NR non-NRB excluded, minimum tax 5,000 / 1,000 new taxpayer).",
+      "tag_note": "rates, thresholds, minimum tax [V] (FA 2026 Sch.2); rebate [V] (ITA s.78 as amended by FA 2026 s.61)"
+    },
+    "AY2029-30": {
+      "tag": "[V]",
+      "source": "Finance Act 2026 (Act 96 of 2026), Schedule 2 (tafsil-2, see s.160 ITA 2023), Part 1, Bangladesh Gazette Extraordinary 30 Jun 2026 pp. 20424-20429, read from https://nbr.gov.bd/uploads/acts/Finance_Act_2026.pdf on 2026-11-06 (Anuchhed-kha)",
+      "thresholds": {
+        "general": 450000,
+        "woman_or_age65": 500000,
+        "disabled_or_third_gender": 575000,
+        "war_wounded_ff": 600000
+      },
+      "slabs": [
+        [
+          300000,
+          0.1
+        ],
+        [
+          400000,
+          0.15
+        ],
+        [
+          500000,
+          0.2
+        ],
+        [
+          2000000,
+          0.25
+        ],
+        [
+          26350000,
+          0.3
+        ],
+        [
+          null,
+          0.35
+        ]
+      ],
+      "parent_of_disabled_child_addon": 50000,
+      "minimum_tax": {
+        "standard": 5000,
+        "new_taxpayer": 1000
+      },
+      "rebate": {
+        "pct_taxable_income": 0.03,
+        "pct_investment": 0.1,
+        "cap": 750000
+      },
+      "non_resident_non_nrb_rate": 0.3,
+      "note": "Five-year schedule enacted by the Finance Act 2026; same conditions as AY2026-27 (category thresholds, one-parent rule, NR non-NRB excluded, minimum tax 5,000 / 1,000 new taxpayer).",
+      "tag_note": "rates, thresholds, minimum tax [V] (FA 2026 Sch.2); rebate [V] (ITA s.78 as amended by FA 2026 s.61)"
+    },
+    "AY2030-31": {
+      "tag": "[V]",
+      "source": "Finance Act 2026 (Act 96 of 2026), Schedule 2 (tafsil-2, see s.160 ITA 2023), Part 1, Bangladesh Gazette Extraordinary 30 Jun 2026 pp. 20424-20429, read from https://nbr.gov.bd/uploads/acts/Finance_Act_2026.pdf on 2026-11-06 (Anuchhed-ga)",
+      "thresholds": {
+        "general": 500000,
+        "woman_or_age65": 550000,
+        "disabled_or_third_gender": 625000,
+        "war_wounded_ff": 650000
+      },
+      "slabs": [
+        [
+          300000,
+          0.1
+        ],
+        [
+          400000,
+          0.15
+        ],
+        [
+          500000,
+          0.2
+        ],
+        [
+          2000000,
+          0.25
+        ],
+        [
+          26300000,
+          0.3
+        ],
+        [
+          null,
+          0.35
+        ]
+      ],
+      "parent_of_disabled_child_addon": 50000,
+      "minimum_tax": {
+        "standard": 5000,
+        "new_taxpayer": 1000
+      },
+      "rebate": {
+        "pct_taxable_income": 0.03,
+        "pct_investment": 0.1,
+        "cap": 750000
+      },
+      "non_resident_non_nrb_rate": 0.3,
+      "note": "Five-year schedule enacted by the Finance Act 2026; same conditions as AY2026-27 (category thresholds, one-parent rule, NR non-NRB excluded, minimum tax 5,000 / 1,000 new taxpayer).",
+      "tag_note": "rates, thresholds, minimum tax [V] (FA 2026 Sch.2); rebate [V] (ITA s.78 as amended by FA 2026 s.61)"
+    }
+  },
+  "filing_windows_individual": {
+    "tag": "[V]",
+    "source": "ITA s.170(1) as substituted by Finance Act 2026 s.97 (Gazette 30 Jun 2026 pp.20375-20377); base = tax payable under s.173(2); early rebate = lower of 5% or 25,000; late = higher of 2%/3,000 or 5%/5,000",
+    "windows": [
+      {
+        "from": "07-01",
+        "to": "09-30",
+        "type": "rebate",
+        "pct": 0.05,
+        "cap": 25000
+      },
+      {
+        "from": "10-01",
+        "to": "12-31",
+        "type": "neutral",
+        "pct": 0.0
+      },
+      {
+        "from": "01-01",
+        "to": "03-31",
+        "type": "additional",
+        "pct": 0.02,
+        "min": 3000
+      },
+      {
+        "from": "04-01",
+        "to": "06-30",
+        "type": "additional",
+        "pct": 0.05,
+        "min": 5000
+      }
+    ],
+    "note": "Windows run from 1 July of the tax year. NBR's power to extend return dates was replaced by a narrow pandemic/disaster/war power (s.334 as substituted by FA 2026) [V].",
+    "non_individual": {
+      "due_date_rule": "15th day of the 9th month after income-year end, or 15 September if earlier",
+      "early_2_months_before": {
+        "type": "rebate",
+        "pct": 0.05,
+        "cap": 25000
+      },
+      "after_due_date_within_tax_year": {
+        "type": "additional",
+        "pct": 0.02,
+        "min": 25000
+      },
+      "tag": "[V]"
+    },
+    "late_return_s174": {
+      "voluntary_after_deadline": {
+        "pct": 0.1,
+        "min": 5000
+      },
+      "after_tax_year_on_notice": {
+        "pct": 0.15,
+        "min": 10000
+      },
+      "tag": "[V]"
+    }
+  },
+  "surcharge_net_wealth": {
+    "tag": "[V]",
+    "source": "Finance Act 2026 Schedule 2 Part 2 Anuchhed-ka (AY2026-27 to AY2030-31), Gazette 30 Jun 2026 p. 20430; base = net assets in the statement of assets and liabilities under ITA s.167; surcharge is on the tax computed at the Schedule 2 slab rates",
+    "slabs": [
+      {
+        "over": 40000000,
+        "up_to": 100000000,
+        "rate_on_tax": 0.1
+      },
+      {
+        "over": 100000000,
+        "up_to": 200000000,
+        "rate_on_tax": 0.2
+      },
+      {
+        "over": 200000000,
+        "up_to": 500000000,
+        "rate_on_tax": 0.3
+      },
+      {
+        "over": 500000000,
+        "up_to": null,
+        "rate_on_tax": 0.35
+      }
+    ],
+    "other_triggers_rate": 0.1,
+    "other_triggers": [
+      "more than one motor car in own name",
+      "house property with total area over 8,000 sq ft"
+    ],
+    "other_surcharges": {
+      "tobacco_manufacturer_income": 0.025,
+      "educational_institution_without_disability_access": 0.025,
+      "note": "2.5% of income (Part 2 Anuchhed-kha); applies to income from that business / of that institution"
+    }
+  },
+  "corporate": {
+    "AY2026-27_to_AY2030-31": {
+      "tag": "[V]",
+      "source": "Finance Act 2026 Schedule 2 Part 1 Anuchhed-gha, Gazette 30 Jun 2026 pp. 20427-20429",
+      "see": "corporate_rates_by_ay.csv"
+    },
+    "AY2025-26": {
+      "tag": "[V]",
+      "source": "Finance Act 2024 Sch.3 Part 1 Anuchhed-kha, Gazette 30 Jun 2024 pp.20575-20578",
+      "see": "corporate_rates_by_ay.csv"
+    }
+  },
+  "turnover_and_minimum": {
+    "tag": "[V]",
+    "source": "ITA s.163(6) as substituted by Finance Act 2026 s.91 (Gazette 30 Jun 2026 pp.20371-20373)",
+    "rates": {
+      "tobacco": 0.03,
+      "beverage": 0.025,
+      "mobile_operator_nttn": 0.015,
+      "other": 0.01,
+      "industrial_first_3_years": 0.002,
+      "other_bands": {
+        "up_to_2_crore": 0.0,
+        "over_2_to_4_crore": 0.005,
+        "over_4_crore": 0.01,
+        "source": "SRO 324-Law/Income Tax-05/2026 (31 Aug 2026), via NBR Paripatra 2026-27 p.71",
+        "tag": "[V]"
+      }
+    },
+    "exempt": [
+      "government/state bodies importing, distributing or selling fertiliser, seed or essentials",
+      "commission business",
+      "delivery-order business",
+      "money exchange",
+      "gold, silver, jewellery, gems, platinum trading"
+    ],
+    "carry_forward": "excess of turnover tax over tax payable carried forward and adjusted against the next tax year's tax",
+    "source_tax": "tax deducted/collected under Part 7 is advance tax, refundable if in excess (s.163(1)-(2)); final only for ss.138-139 (commercial vehicles, inland ships) and for persons exempt from filing (s.166(2))",
+    "application_note": "Substituted s.163 applies from tax year 2026-27 (NBR Paripatra 2026-27 p.72) [V]; tax year 2025-26 used the Act 89 minimum-tax s.163 (1%, individuals from 4 crore receipts)."
+  },
+  "vat": {
+    "standard_rate": 0.15,
+    "tag": "[V]",
+    "turnover_tax_rate": 0.04,
+    "registration_threshold": 5000000,
+    "enlistment_threshold": 3000000,
+    "note": "Thresholds: VAT & SD Act 2012 s.2(48) enlistment BDT 30 lakh and s.2(57) registration BDT 50 lakh, as amended by the VAT & SD (Amendment) Act 2026 (Act 77 of 2026, 10 Apr 2026, deemed effective 9 Jan 2025, replacing Ordinance 1 of 2025) [V]; before 9 Jan 2025: 50 lakh / 3 crore. Turnover tax 4% between the two. Trader-stage reduced VAT: 7.5% (medicines 3%, diesel/kerosene/octane/petrol/furnace oil 2%) under Third Schedule para 3 as amended by Act 77 [V].",
+    "trader_stage_rate": 0.075
+  },
+  "customs_stack": {
+    "tag": "[S]",
+    "source": "PwC Worldwide Tax Summaries, Bangladesh, Other taxes (reviewed 31 Jul 2026)",
+    "vat": 0.15,
+    "ait": 0.05,
+    "at": 0.075,
+    "cd_tiers_note": "CD tiers 0/1/3/5/10/15/25 [verify]; a 3% tier was added from FY2025-26 [S-press]",
+    "landing_charge": 0.01,
+    "ait_tag": "[V] Withholding Tax Rules 2026 rule 8(2): 5% default from 1 Jul 2026; lists at 0/1/2/3/20% and BDT 600/t"
+  },
+  "excise": {
+    "bank_balance": {
+      "tag": "[V] exemption 400,000 (SRO 126/2026) and top slab 50,000 (Finance Act 2022 s.4); [S]/[S-press] intermediate slabs",
+      "source": "SRO 126-Law/2026/331-Excise (exemption 400,000 from 1 Jul 2026); Finance Act 2022 s.4 (E032.00 top rate BDT 50,000); PwC WWTS (slabs to 50 lakh); Prothom Alo 23 Oct 2025 (slabs above 50 lakh)",
+      "exempt_up_to": 400000,
+      "slabs": [
+        [
+          500000,
+          150
+        ],
+        [
+          1000000,
+          500
+        ],
+        [
+          5000000,
+          3000
+        ],
+        [
+          10000000,
+          5000
+        ],
+        [
+          20000000,
+          10000
+        ],
+        [
+          50000000,
+          20000
+        ],
+        [
+          null,
+          50000
+        ]
+      ],
+      "note": "Annual, once per account, on the highest balance at any time in the calendar year; each account charged separately."
+    },
+    "air_tickets": {
+      "domestic": 700,
+      "saarc": 1000,
+      "other_asia": 2500,
+      "europe_us_rest": 4000,
+      "tag": "[V] increase (Act 76 of 2026: E033.00 para (a) 300->700, para (b) 3000->4000, deemed from 9 Jan 2025); route split [S-press: Prothom Alo 14 Jan 2025]"
+    }
+  },
+  "appeal_pre_deposit": {
+    "tag": "[V]",
+    "source": "ITA s.286(5) (1%), s.291(2) (3%, was 10%), s.293(1)(kha) (10%) as amended by FA 2026 ss.140,143,145; base = difference between tax assessed and tax admitted by the taxpayer",
+    "income_tax": {
+      "commissioner_appeals": 0.01,
+      "tribunal": 0.03,
+      "high_court": 0.1
+    },
+    "vat": {
+      "first": 0.01,
+      "second": 0.01,
+      "high_court": 0.02,
+      "tag_vat": "[S]"
+    }
+  },
+  "environmental_surcharge_cars": {
+    "tag": "[V]",
+    "source": "Finance Act 2026 Schedule 2 Part 3, Gazette 30 Jun 2026 pp. 20430-20431; AY2026-27 to AY2030-31",
+    "rule": "Individual with more than one motor car: payable for every car except the one carrying the lowest rate; collected at source at registration/fitness renewal; not refundable or adjustable. 'Motor car' excludes bus, minibus, coaster, prime mover, truck, lorry, tank lorry, pickup van, human hauler, auto-rickshaw and motorcycle.",
+    "bdt_per_car": [
+      {
+        "cc_up_to": 1500,
+        "bdt": 25000
+      },
+      {
+        "cc_up_to": 2000,
+        "bdt": 50000
+      },
+      {
+        "cc_up_to": 2500,
+        "bdt": 75000
+      },
+      {
+        "cc_up_to": 3000,
+        "bdt": 150000
+      },
+      {
+        "cc_up_to": 3500,
+        "bdt": 200000
+      },
+      {
+        "cc_up_to": null,
+        "bdt": 350000
+      }
+    ]
+  },
+  "employer_tax_rebate_inclusive_hiring": {
+    "tag": "[V]",
+    "source": "Finance Act 2026 Schedule 2 Part 4, Gazette 30 Jun 2026 p. 20432",
+    "rule": "Employer with at least 10% of workforce or more than 25 employees who are persons with disabilities (or, separately, third-gender persons): rebate = lower of 5% of tax payable or 75% of total salary paid to those employees."
+  },
+  "travel_tax": {
+    "tag": "[V]",
+    "source": "Travel Tax Act 2003 s.3 as substituted by Finance Act 2023 (Act of 2023, bdlaws act-print-1431) s.12",
+    "bdt_per_passenger": {
+      "air_americas_europe_africa_oceania_east_asia": 6000,
+      "air_saarc": 2000,
+      "air_other_countries": 4000,
+      "air_domestic": 200,
+      "land": 1000,
+      "water": 1000
+    },
+    "far_list": "North and South America, Europe, Africa, Australia, New Zealand, China, Japan, Hong Kong, North Korea, Vietnam, Laos, Cambodia, Taiwan",
+    "child_half_up_to_age": 12,
+    "exempt_up_to_age": 5,
+    "exempt": "children 5 and under; Hajj pilgrims to Saudi Arabia; blind persons, cancer patients, stretcher-bound disabled persons; UN officials and families; diplomatic members of missions; other s.4 categories",
+    "late_deposit_penalty": "2% per month on undeposited travel tax (s.3(4)); review by NBR within 30 days, decided in 60"
+  }
+}

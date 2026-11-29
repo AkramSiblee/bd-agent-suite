@@ -1,0 +1,137 @@
+{
+ "title": "Personal Income Tax Plan – AY 2026-27 (draft for review by a qualified professional)",
+ "meta": {
+  "client": "Sample client (salaried manager)",
+  "assessment_year": "2026-27",
+  "income_year": "2025-26",
+  "prepared": "2026-11-08"
+ },
+ "kpis": [
+  {
+   "label": "Tax payable (current plan)",
+   "value": "BDT 1,377,000"
+  },
+  {
+   "label": "Saving with full rebate (from AY 2027-28)",
+   "value": "BDT 104,200 a year"
+  },
+  {
+   "label": "Balance due after TDS",
+   "value": "BDT 477,000"
+  },
+  {
+   "label": "Early-filing rebate secured",
+   "value": "BDT 25,000"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "1 Executive summary",
+   "callout": "The return filed on 20 September 2026 secured the BDT 25,000 early-filing rebate; BDT 477,000 remains payable for AY 2026-27. For income year 2026-27 onwards, raise eligible investment to about BDT 1,542,000 a year: at today's income that cuts tax by BDT 104,200 a year.",
+   "paragraphs": [
+    "Income year 2025-26 (assessment year 2026-27) has ended, so this year's investment is fixed at BDT 500,000 and the rebate is BDT 50,000 (the 10% limit binds). The rebate is the lowest of 3% of slab income, 10% of eligible investment and BDT 7.5 lakh (ITA s.78; Finance Act 2026 Sch.2). Investing about BDT 1,542,000 in income year 2026-27 would lift it to the 3% cap of BDT 154,200, assuming similar income."
+   ]
+  },
+  {
+   "heading": "2 Facts",
+   "bullets": [
+    "Salary: basic BDT 3,600,000, allowances BDT 1,200,000, bonus BDT 600,000; employer car 1,800 cc for 12 months.",
+    "Listed-share capital gain BDT 7,000,000 (not sponsor shares).",
+    "Net wealth BDT 2 crore; one car.",
+    "Tax deducted from salary BDT 900,000.",
+    "Return filed on 20 September 2026 (within the 1 July-30 September early window)."
+   ]
+  },
+  {
+   "heading": "3 Computation (calc_individual)",
+   "table": {
+    "columns": [
+     "Item",
+     "AY 2026-27 – actual (BDT)",
+     "Same income, full investment (BDT)"
+    ],
+    "rows": [
+     [
+      "Taxable employment income (after BDT 500,000 exemption; car benefit BDT 240,000)",
+      5140000,
+      5140000
+     ],
+     [
+      "Tax at slab rates",
+      1152000,
+      1152000
+     ],
+     [
+      "Investment rebate",
+      -50000,
+      -154200
+     ],
+     [
+      "Early-filing rebate (5%, capped)",
+      -25000,
+      -25000
+     ],
+     [
+      "Capital gains tax: 15% on BDT 2,000,000 above the BDT 50 lakh exemption",
+      300000,
+      300000
+     ],
+     [
+      "Net-wealth surcharge (net wealth below BDT 4 crore)",
+      0,
+      0
+     ],
+     [
+      "Total tax",
+      1377000,
+      1272800
+     ]
+    ],
+    "total_row": true
+   },
+   "chart": {
+    "type": "grouped",
+    "categories": [
+     "AY 2026-27 actual",
+     "Full investment"
+    ],
+    "series": {
+     "Total tax": [
+      1377000,
+      1272800
+     ],
+     "Balance after TDS": [
+      477000,
+      372800
+     ]
+    },
+    "unit": "BDT"
+   }
+  },
+  {
+   "heading": "4 Law and NBR position",
+   "bullets": [
+    "Slab rates, rebate formula and minimum tax: Finance Act 2026 Sch.2 Part 1 [V]; reproduced against NBR Aykor Nirdeshika 2026-27 worked examples.",
+    "Salary exemption: lower of one-third or BDT 500,000 (Sixth Schedule Part 1 para 27 as amended by Act 89 of 2026) [V].",
+    "Listed-share gains: first BDT 50 lakh exempt (para 36), excess at 15% (Seventh Schedule) [V].",
+    "Filing window: 5% rebate up to BDT 25,000 if filed 1 July-30 September (ITA s.170 as substituted by FA 2026) [V]."
+   ]
+  },
+  {
+   "heading": "5 Recommendation and steps",
+   "bullets": [
+    "Pay the AY 2026-27 balance of BDT 477,000 now if it was not paid with the return; late payment attracts interest.",
+    "From 1 July 2026 (income year 2026-27), plan eligible investments of about BDT 1,542,000 (government securities up to limits, listed shares, DPS, life-insurance premium) and keep evidence.",
+    "Re-run the computation when 2026-27 income is known."
+   ]
+  },
+  {
+   "heading": "6 Assumptions and [verify] items",
+   "bullets": [
+    "Applying the filing-window rebate to slab tax only (not to the capital-gains tax) [verify].",
+    "Salary figures and TDS as supplied by the client.",
+    "The AY 2026-27 investment (BDT 500,000) is taken as final because income year 2025-26 ended on 30 June 2026."
+   ]
+  }
+ ]
+}

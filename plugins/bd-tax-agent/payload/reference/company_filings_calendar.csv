@@ -1,0 +1,28 @@
+event,form,time_limit,trigger,section,applies_to,fee_bdt,fine_in_act,tag,source,notes
+name_clearance_validity,name clearance,30 days,clearance issued,s.11 (RJSC practice),all companies,500 per name,-,[V-office],roc.gov.bd name clearance page,societies 180 days
+registered_office,Form VI,28 days,incorporation or change,s.77(2),all,200 per document,up to 200 per day (s.77(4)),[V],Companies Act 1994,
+director_consent,Form IX,30 days,appointment,s.93(2),all,200,cannot act until filed,[V],Companies Act 1994,
+director_particulars,Form XII,14 days,appointment or change,s.115(2),all,200,s.115(4),[V],Companies Act 1994,RJSC page says 15 days [verify]
+qualification_shares,-,60 days (or shorter per articles),appointment,s.97(1),where articles require,-,up to 200 per day (s.97(2)),[V],Companies Act 1994,
+special_resolution,Form VIII,15 days,resolution passed,s.88(1),all,200,up to 100 per day (s.88(4)),[V],Companies Act 1994,name change; objects; articles; conversion
+authorised_capital_increase,Form IV,15 days,resolution,s.56(1),companies with share capital,200 + capital fee on increase [verify],up to 200 per day (s.56(3)),[V],Companies Act 1994,
+consolidation_subdivision,Form III,15 days,resolution,s.54,companies with share capital,200,-,[V-office],RJSC return filing page,
+return_of_allotment,Form XV,60 days,allotment,s.151(1),companies with share capital,200,s.151,[V],Companies Act 1994,stamped contract for non-cash consideration
+share_certificates,-,90 days,allotment or registration of transfer,s.158(1),all,-,up to 500 per day (s.158(2)),[V],Companies Act 1994,
+refusal_of_transfer_notice,-,30 days,lodging of transfer,s.38(4),all,-,up to 100 per day (s.38(5)),[V],Companies Act 1994,
+share_transfer,Form 117,with RJSC verification,transfer,s.38(3)-(3A),all (OPC: to one natural person),200,-,[V],Companies Act 1994; RJSC page,transferor re-signs in person or embassy attestation
+charge_creation,Form XVIII,21 days,creation of charge,s.159(1),all,250 up to 5 lakh + slabs,charge void vs liquidator/creditors,[V],Companies Act 1994; RJSC fee page,
+charge_modification,Form XIX,21 days,modification,s.167(3),all,per charge slabs [verify],-,[V-office],RJSC return filing page,
+charge_satisfaction,Form XXVIII,21 days,satisfaction,[verify],all,200,-,[V-office],RJSC return filing page,
+first_agm,-,18 months,incorporation,s.81(1),all except OPC [verify OPC],-,up to 10000 + 250 per day (s.82),[V],Companies Act 1994,no Registrar extension for first AGM
+agm,-,each calendar year; max 15 months after last AGM,previous AGM,s.81(1),all except OPC [verify OPC],-,up to 10000 + 250 per day (s.82),[V],Companies Act 1994,Registrar may extend up to 90 days but not past 31 Dec
+accounts_period,-,period end not more than 9 months before AGM (12 if business abroad),AGM,s.183(2),all,-,-,[V],Companies Act 1994,Registrar may extend 3 months
+annual_return,Schedule X,21 days,AGM,s.36(3),companies with share capital,200,up to 200 per day (s.36(5)),[V],Companies Act 1994,first within 18 months of incorporation
+audited_accounts,balance sheet + P&L (3 copies),30 days,AGM (or last date it should have been held),s.190(1),all,200 per document,s.190,[V],Companies Act 1994,PIEs: FRC standards (s.190(1A))
+auditor_acceptance,Form 23B,30 days,notice of appointment,s.210(2),all,200,-,[V],Companies Act 1994,filed by the auditor
+opc_financial_statements,financial statements,180 days,financial year-end,s.392I(1),OPC,200,-,[V],Companies Act 1994,signed by sole shareholder-director
+opc_board_meeting,-,at least one per half calendar year,-,s.392F,OPC,-,-,[V],Companies Act 1994,
+statutory_meeting,Form VII,30-180 days after entitlement to commence business,commencement,s.83,public companies,200,up to 5000 (s.83(11)),[V],Companies Act 1994,report to members 21 days before
+foreign_company_documents,Forms XXXVI-XLII,30 days,establishing place of business,s.379(1),foreign companies,500 per document,s.384,[V],Companies Act 1994,BIDA permission + encashment certificate
+foreign_company_accounts,balance sheet + P&L (3 copies),every calendar year,-,s.380,foreign companies,500 per document,s.384,[V],Companies Act 1994,
+late_filing,any document,-,after due date,s.350,companies,500 per year or part (<=3 years); 700 per year (>3 years),late fee does not waive the fine,[V-office],RJSC return filing fee page,reading for >3 years [verify]

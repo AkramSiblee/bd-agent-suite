@@ -1,0 +1,28 @@
+{
+  "owner": "AkramSiblee",
+  "agents": {
+    "bd-tax-agent": {
+      "source": "../bd_tax_agent",
+      "exclude": [
+        "^\\.vscode/", "^\\.gitattributes$", "^\\.gitignore$",
+        "^tools/update/", "^tests/test_update_check\\.py$",
+        "^inbox/(?!README\\.md$)",
+        "^docs/phase\\d_research", "^docs/test_report_",
+        "__pycache__/", "\\.pyc$"
+      ],
+      "replace": {
+        "*": [["[OWNER]", "AkramSiblee"]],
+        "README.md": [["**Clients:** see `UPDATING.md` for how to download the agent and keep it up to date (`git pull` weekly).",
+                       "**Clients:** updates arrive automatically through the BD Agent Suite plugin; see `UPDATING.md`."]],
+        "inbox/README.md": [["Staged source documents for the knowledge base (from `tools/update/update_check.py` or added by hand).",
+                             "Put guides, circulars or SROs here that you want added to the knowledge base."]]
+      },
+      "strip_sections": {
+        "AGENT.md": ["## Automated source monitoring"]
+      },
+      "append": {
+        "AGENT.md": "\n## Updates (installed through the BD Agent Suite plugin)\nThe publisher monitors NBR, bdlaws, Bangladesh Bank and the Big 4 sources and releases knowledge-base updates through the plugin; they install automatically when a conversation starts in this folder. Do not run git commands here and do not try to fetch updates yourself. Material the firm adds through \"process inbox\" is kept, but a later release may replace an agent file the firm edited (the old copy is saved in `.bd-tax-agent/backup/`); permanent firm instructions belong in `CLAUDE.local.md`.\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 120,
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/agent_sync.py\" --hook 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/agent_sync.py\" --hook"
+          }
+        ]
+      }
+    ]
+  }
+}
