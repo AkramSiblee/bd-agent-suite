@@ -27,8 +27,8 @@ which is the reference for every design choice.
   shipped from `overrides/data/`; `data-paths.json` defaults to the local `data/` folder and SAMPLE-Client). Its tests stay
   in the source (`developer/test-cases/*/check_case.py`, desktop Excel); installed check: `scripts/verify_setup.py`,
   `profile_inputs.py`, `model5y/run_all.py` on the sample. `build.py` replace/append now match CRLF working copies.
-  Hub 0.1.2 lists all three agents. Source issue to raise with the user: `developer/test-cases/tb-import/check_case.py`
-  rewrites `sample-data/tb-import-samples/` (restored from git).
+  Hub 0.1.2 lists all three agents. The source's tb-import test now writes to `developer/_scratch/` (fixed in source
+  commit after fc36c72; `--refresh-samples` regenerates the shipped samples).
 - All three BD agents are packaged.
 - Done 2026-11-29: `bd-tax-agent` 0.2.0 (Canadian-agent parity: engine v2, RJSC documents, communications, reports,
   10 new domains); the build inserts the licence check into every file in the agent's `licence_check` globs
