@@ -1,0 +1,105 @@
+{
+  "contract_id": "EQ-014",
+  "file_name": "EQ-014_Manufacturing_Equipment_Lease_Germany.pdf",
+  "base_contract_id": null,
+  "counterparty": "Rheinmetall Leasing GmbH",
+  "asset_description": {
+    "value": null,
+    "confidence": "not_found",
+    "source_ref": null
+  },
+  "legal_entity": "Solstice Industrial Group GmbH",
+  "functional_currency": "EUR",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2024-03-01",
+  "expiry_date": "2030-02-28",
+  "base_term_months": 72,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 11200.0,
+    "currency": "EUR",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": {
+    "guaranteed_amount": {
+      "amount": 180000.0,
+      "currency": "EUR",
+      "is_thousands": false
+    },
+    "probable_amount_owed": {
+      "amount": 65000.0,
+      "currency": "EUR",
+      "is_thousands": false
+    }
+  },
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit; default to IBR."
+  },
+  "fx": {
+    "is_foreign_currency": true,
+    "functional_currency": "EUR",
+    "commencement_fx_rate_to_group_currency": 1.085,
+    "period_end_fx_rates": {
+      "2024-12-31": 1.039,
+      "2025-12-31": 1.052,
+      "2026-06-30": 1.0705
+    }
+  },
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": "EUR IBR table only covers 0-3yr; this is a 6-year lease -- Tier 2 (IBR) cannot be resolved from the supplied table. Flagged structurally rather than extrapolated."
+}

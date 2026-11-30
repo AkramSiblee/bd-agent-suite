@@ -1,0 +1,95 @@
+{
+  "contract_id": "RE-007-SUBLEASE",
+  "file_name": "RE-007-SUBLEASE_Sublease_Agreement_Toronto_Half_Floor.pdf",
+  "base_contract_id": "RE-007",
+  "counterparty": "Brightline Analytics Corp. (subtenant)",
+  "asset_description": {
+    "value": "East half of the 14th floor (approx. 9,000 sq ft), 200 Yonge Street, Toronto",
+    "confidence": "extracted",
+    "source_ref": "RE-007-SUBLEASE, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2024-09-01",
+  "expiry_date": "2030-02-28",
+  "base_term_months": 66,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": true,
+    "head_lease_contract_id": "RE-007",
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": "finance"
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 27500.0,
+    "currency": "CAD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "fixed",
+    "fixed_rate": 0.03,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease is stated or derivable (no fair value, residual value or lessor IDC disclosed); IBR applies (tier 2)."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [
+    {
+      "code": "SUBLEASE_CLASSIFICATION",
+      "description": "RE-007-SUBLEASE: coterminous with the head lease (Section 1) for half the floor -> finance sublease under IFRS 16.B58 (by reference to the ROU asset); operating under ASC 842 (by reference to the underlying building). sublease_classification records the IFRS 16 view."
+    },
+    {
+      "code": "SUBLEASE_ESCALATION_TO_CONFIRM",
+      "description": "RE-007-SUBLEASE: rent escalates 'on the same terms as the Head Lease' (Section 2). Whether the head lease's 3% step from March 2026 applies to the sublease from that date or from the sublease's own fourth year is ambiguous; confirm with the sublease administrator."
+    }
+  ],
+  "exclude_from_amortization": true,
+  "exclusion_reason": "Solstice is the sublessor here (lessor accounting). This product recalculates lessee liabilities only; the sublease's effect is recorded against the head lease RE-007.",
+  "extraction_notes": "Sublease rent CAD 27,500/month for half the floor against head-lease rent of CAD 26,000 for the same half -- subleased at a premium, so no impairment indicator on the subleased portion."
+}

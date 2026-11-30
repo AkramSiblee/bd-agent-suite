@@ -1,0 +1,17 @@
+Record Reference,Currency,Response Received Date,Response Channel,Sender Email,Confirmed Balance,Legal Response Type,Negative Reply — Disagrees?,Response File,Notes
+First National Bank / 004-88214,USD,2025-12-29,Email,ap.banking@fnb-corp.com,88900,,,,
+Continental Trust Bank / TL-55290,USD,2026-01-05,Email,term.confirmations@ctbank.com,2468500,,,,Bank balance includes accrued interest not in GL (same pattern as FY2024)
+Continental Trust Bank / MM-30215,USD,2026-01-07,Email,confirmations@ctbank-verify.com,340000,,,,Reply arrived from a different domain than the request was sent to
+HSBC UK / GB77-HBUK-4012-5555-0021-44,GBP,2026-01-06,Platform,,610000,,,https://platform.example/files/9931827.pdf,
+Barclays Bank UK / GB29-NWBK-6016-1331-9268-19,GBP,2025-12-29,Platform,,340200,,,https://platform.example/files/9931850.pdf,
+Royal Bank of Canada / 04812-556-9,CAD,2026-01-08,Email,commercial.confirm@rbc.com,187300,,,,
+TransCanada Fastener Supply Inc.,USD,2026-01-09,Email,ap@transcanadafastener.ca,184300,,,,
+Harborview Industrial Parts LLC,USD,2026-01-12,Email,accounts@harborviewparts.com,94200,,,,
+Coastal Machine Works,USD,2026-01-13,Email,billing@coastalmachineworks.com,0,,,,Customer disputes the full 55000 citing the Q3 pricing disagreement (recurs from FY2024)
+Thames Retail Group,GBP,2026-01-10,Email,finance@thamesretail.co.uk,78300,,,,
+Caledonian Hardware Ltd.,GBP,2026-01-09,Email,accounts@caledonianhw.co.uk,112400,,,,
+Redwood Fabrication Group,USD,2026-01-14,Email,ap@redwoodfab.com,38600,,Y,,Customer states a 3500 credit note is not reflected
+"Hargrove & Whitfield LLP / Product liability claim - forklift attachment failure, plaintiff injury (Case No. 24-CV-3391)",,2026-01-20,Email,litigation@hargrovewhitfield.com,,Limited,,,Counsel declined to comment on likelihood of outcome
+Ashcombe Legal Partners / Employment tribunal claim - redundancy consultation dispute,,2026-01-15,Email,corporate@ashcombelegal.co.uk,,No Comment,,,No comment per firm policy (same as FY2024)
+Whitmore Grayson LLP / Breach of contract claim - former regional distributor termination dispute,,2026-01-16,Email,litigation@whitmoregrayson.ca,,Full,,,
+Pinnacle Commerce Bank / 55-0192,USD,2026-01-09,Email,confirm@pinnaclecb.com,75000,,,,No request on file for this counterparty

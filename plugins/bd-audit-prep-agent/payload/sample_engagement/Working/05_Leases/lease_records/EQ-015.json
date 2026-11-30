@@ -1,0 +1,100 @@
+{
+  "contract_id": "EQ-015",
+  "file_name": "EQ-015_Specialized_Manufacturing_Equipment_Lease.pdf",
+  "base_contract_id": null,
+  "counterparty": "Precision Capital Leasing Corp.",
+  "asset_description": {
+    "value": null,
+    "confidence": "not_found",
+    "source_ref": null
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2024-02-01",
+  "expiry_date": "2029-01-31",
+  "base_term_months": 60,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 27800.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": {
+    "guaranteed_amount": {
+      "amount": 95000.0,
+      "currency": "USD",
+      "is_thousands": false
+    },
+    "probable_amount_owed": {
+      "amount": 95000.0,
+      "currency": "USD",
+      "is_thousands": false
+    }
+  },
+  "initial_direct_costs": {
+    "amount": 12000.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "implicit",
+    "rate": 0.0784,
+    "implicit_rate_determinable": true,
+    "reasoning": "Solved via IRR: the rate at which PV(60 monthly payments of $27,800 + $95,000 guaranteed residual) equals the contract's stated $1,450,000 fair value is approximately 7.84%. Fair value, guaranteed residual value, and IDC are all stated in the contract, so the implicit rate is determinable without undue cost or effort per ASC 842-10-20 / IFRS 16 Appendix A."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": true,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": null
+}

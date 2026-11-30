@@ -1,0 +1,9 @@
+# Engagement-specific JE settings for the audit-prep sample engagement
+# (Meridian Industrial Group plc). These replace values the audit-prep JE
+# module used to hard-code, so they are now visible and reviewable.
+related_party_accounts: ["P1600", "P1610", "I930"]   # intercompany / director-loan accounts
+related_party_keywords: ["intercompany", "related party", "related-party"]
+restricted_account_categories: ["Contra-Asset"]       # controller-only accounts (audit-prep Rule 1)
+authorised_role_keywords: ["controller", "chief financial officer", "cfo", "accountant"]
+round_dollar_floor: 10000
+round_dollar_zero_count: 3

@@ -1,0 +1,23 @@
+YOUR FIRM'S METHODOLOGY
+
+Two files here are read by the product directly. Edit them first:
+  - Firm_Profile.xlsx       your firm's name, address, logo and sign-off titles (the memo letterhead)
+  - Risk_Rating_Scale.xlsx  your likelihood and magnitude levels, rating grid and significant-risk criteria
+Both ship with sample values ('Sample CPA LLP' and a default ISA 315-based scale).
+
+Put your firm's own audit methodology documents in this folder (Word, PDF or Excel), for example:
+
+  - materiality method (benchmarks and percentages)
+  - sample-size tables (attribute and monetary-unit sampling)
+  - risk rating scale (what High, Medium and Low mean)
+  - journal entry testing programme
+  - confirmation policy
+  - standard audit programs, memo templates and sign-off levels
+
+Then list each document in knowledge/REGISTER.md (section 3) with its version and date.
+
+Claude reads these before every judgment step and follows them ahead of its general knowledge.
+Nothing here is ever changed by the automatic update; only your firm updates it.
+
+Note: this folder is part of the product. If the product's repository is shared outside the
+firm, keep proprietary methodology out of it, or ask for this folder to be excluded from git.

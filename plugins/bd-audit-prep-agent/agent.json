@@ -1,0 +1,286 @@
+{
+  "plugin": "bd-audit-prep-agent",
+  "display": "BD Audit Prep Agent",
+  "description": "External audit preparation for Bangladesh audit firms in eight modules: ISA 315 risk memo, ISA 240 fraud brainstorming, PBC list and client chase, confirmations, IFRS 16 leases, IFRS 15 revenue contracts, journal-entry testing and the indexed audit binder, with Bangladesh holidays, BDT and the 30 June year-end.",
+  "state_dir": ".bd-audit-prep-agent",
+  "data": [
+    "^engagements/"
+  ],
+  "firm_files": [
+    "^knowledge/firm/"
+  ],
+  "protected": [
+    "^clients/",
+    "^secrets/"
+  ],
+  "outputs": [
+    "engagements/*/Output/**/*"
+  ],
+  "stamped": [
+    "CLAUDE.md",
+    "src/audit_suite/__init__.py"
+  ],
+  "requirements": "python3 -m pip install --user -e \".[all]\"",
+  "examples": [
+    "Start a new engagement for Client ABC FY2026",
+    "Generate the risk memo",
+    "Run the PBC chase",
+    "Build the audit binder"
+  ],
+  "app": {
+    "summary": "External audit preparation: risk memo, fraud brainstorming, PBC, confirmations, leases, revenue, JE testing and the binder.",
+    "env": {
+      "PYTHONPATH": "src"
+    },
+    "checks": [
+      {
+        "label": "Audit suite installed",
+        "python_import": "audit_suite.cli",
+        "fix": "Click 'Install or repair' below."
+      },
+      {
+        "label": "Firm profile filled in",
+        "path": "knowledge/firm/Firm_Profile.xlsx"
+      }
+    ],
+    "stats": [
+      {
+        "label": "Engagements",
+        "count_glob": "engagements/*/suite.yaml",
+        "exclude_dirs": [
+          "_TEMPLATE_Client_Name_FY2026"
+        ]
+      },
+      {
+        "label": "Output files",
+        "count_glob": "engagements/*/Output/**/*.*"
+      }
+    ],
+    "uploads": [
+      {
+        "label": "Client documents, into the module's Input folder",
+        "dir": "{dest}",
+        "params": [
+          {
+            "name": "dest",
+            "label": "Engagement / module folder",
+            "type": "folder",
+            "glob": "engagements/*/Input/*",
+            "full": true,
+            "exclude": [
+              "_TEMPLATE_"
+            ]
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "init",
+        "group": "Engagements",
+        "label": "New engagement",
+        "help": "Creates engagements/<name>/ with an Input folder per module and a Folder_Guide.txt.",
+        "cmd": [
+          "{python}",
+          "-m",
+          "audit_suite.cli",
+          "init",
+          "{name}"
+        ],
+        "params": [
+          {
+            "name": "name",
+            "label": "Engagement (e.g. Client_ABC_FY2026)",
+            "type": "name"
+          }
+        ]
+      },
+      {
+        "id": "demo_bd",
+        "group": "Engagements",
+        "label": "Practice engagement - Bangladesh sample",
+        "help": "A fictional Bangladesh knitwear company (BDT, 30 June year-end): audit binder and journal-entry screen.",
+        "cmd": [
+          "{python}",
+          "-m",
+          "audit_suite.cli",
+          "init",
+          "demo_bd",
+          "--sample",
+          "bd"
+        ]
+      },
+      {
+        "id": "demo",
+        "group": "Engagements",
+        "label": "Practice engagement - all eight modules",
+        "help": "The original fictional sample with files for every module (not Bangladesh-specific).",
+        "cmd": [
+          "{python}",
+          "-m",
+          "audit_suite.cli",
+          "init",
+          "demo",
+          "--with-samples"
+        ]
+      },
+      {
+        "id": "status",
+        "group": "Run",
+        "label": "What will run (status)",
+        "help": "Which modules have their inputs and what is waiting on whom.",
+        "cmd": [
+          "{python}",
+          "-m",
+          "audit_suite.cli",
+          "status",
+          "--home",
+          "{engagement}"
+        ],
+        "params": [
+          {
+            "name": "engagement",
+            "label": "Engagement",
+            "type": "folder",
+            "glob": "engagements/*/suite.yaml",
+            "parent": true,
+            "exclude": [
+              "_TEMPLATE_"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "run_all",
+        "group": "Run",
+        "label": "Run all modules",
+        "help": "Runs every module that has its inputs, in audit order. Results in engagements/<name>/Output/.",
+        "cmd": [
+          "{python}",
+          "-m",
+          "audit_suite.cli",
+          "run",
+          "--home",
+          "{engagement}"
+        ],
+        "params": [
+          {
+            "name": "engagement",
+            "label": "Engagement",
+            "type": "folder",
+            "glob": "engagements/*/suite.yaml",
+            "parent": true,
+            "exclude": [
+              "_TEMPLATE_"
+            ]
+          }
+        ],
+        "claude_next": "Review the results of {engagement} and list the open items."
+      },
+      {
+        "id": "run_one",
+        "group": "Run",
+        "label": "Run one module",
+        "cmd": [
+          "{python}",
+          "-m",
+          "audit_suite.cli",
+          "run",
+          "--home",
+          "{engagement}",
+          "--modules",
+          "{module}"
+        ],
+        "params": [
+          {
+            "name": "engagement",
+            "label": "Engagement",
+            "type": "folder",
+            "glob": "engagements/*/suite.yaml",
+            "parent": true,
+            "exclude": [
+              "_TEMPLATE_"
+            ]
+          },
+          {
+            "name": "module",
+            "label": "Module",
+            "type": "choice",
+            "options": [
+              "risk_memo",
+              "fraud_risk",
+              "pbc",
+              "confirmations",
+              "leases",
+              "revenue",
+              "je_testing",
+              "audit_prep"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "install",
+        "group": "Maintenance",
+        "label": "Install or repair",
+        "cmd": [
+          "{python}",
+          "-m",
+          "pip",
+          "install",
+          "--user",
+          "-e",
+          ".[all]"
+        ]
+      }
+    ],
+    "prompts": [
+      "Generate the risk memo for the demo engagement",
+      "Run the PBC chase and draft the client follow-up emails",
+      "Build the audit binder and list the open items"
+    ],
+    "about": {
+      "intro": "External audit support from planning to the evidence binder, for audits in Bangladesh under ISA as adopted by ICAB and IFRS as adopted in Bangladesh: Friday-Saturday weekend, Bangladesh public holidays, BDT in lakh and crore, the 30 June year-end. Python does every calculation the same way each time; judgment steps are done with you in Claude and the engagement team decides.",
+      "capabilities": [
+        {
+          "title": "Risk assessment memo",
+          "text": "ISA 315 risk memo (Word) and risk matrix (Excel) from the prior-year file, the current-year questionnaire and the team discussion.",
+          "use": "Run all modules, then Ask Claude"
+        },
+        {
+          "title": "Fraud risk brainstorming",
+          "text": "ISA 240 brainstorming memo, fraud risk register, escalation log and pre-session checklists, with hard-gate flags that keep the memo in draft until resolved.",
+          "use": "Run all modules, then Ask Claude"
+        },
+        {
+          "title": "PBC list and client chase",
+          "text": "Request list built from the audit programs, with Bangladesh statutory and regulatory items (NBR, VAT, RJSC, Bangladesh Bank); received files matched to requests; follow-up emails drafted for you (never sent).",
+          "use": "Run all modules"
+        },
+        {
+          "title": "Confirmations",
+          "text": "Receivables, legal and intercompany letters, dispatch log, response tracking and reconciliation to the ledger. Bank confirmations stop and ask for the firm's own format.",
+          "use": "Run all modules"
+        },
+        {
+          "title": "Leases and revenue contracts",
+          "text": "IFRS 16 lease abstraction and independent recalculation; IFRS 15 revenue contract review citing the contract clause and the standard.",
+          "use": "Ask Claude: /run-engagement"
+        },
+        {
+          "title": "Journal entries and the binder",
+          "text": "A 15-rule journal-entry screen with reasons for every flag (Bangladesh weekends and holidays); trial balance tie-out that stops on a break; lead schedules, reconciliations, sampling, analytics and an indexed evidence binder.",
+          "use": "Run all modules"
+        }
+      ],
+      "start": [
+        "See it first: Tasks, Practice engagement - Bangladesh sample, then Run all modules on it, and open the results.",
+        "For a real client: Tasks, New engagement (name it like Client_ABC_FY2026).",
+        "Upload the client's documents in Client files, choosing the module each file is for.",
+        "Tasks: Run all modules does every calculation. Then Ask Claude '/run-engagement Client_ABC_FY2026' for the judgment steps. It stops and asks at every decision.",
+        "Open Output/00_Suite_Index/Suite_Index.xlsx: each module's status, next action and links to every output."
+      ],
+      "note": "Draft-only: nothing is ever sent to the client. Every flag gives its reason, and engagement decisions stay with the team."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+# Prepared-By-Client (PBC) Request List
+**Client:** Bonolota Knit Composite Ltd (fictional sample)
+**Engagement:** Statutory audit under the Companies Act 1994 — year ended 30 June 2025
+**Requested by:** Engagement team, [Audit Firm], per the ISAs as adopted in Bangladesh
+**Fieldwork start date:** 2025-08-17
+
+Please provide the items below via the shared portal by the due date shown. Item numbers correspond to our workpaper index. Amounts in Bangladesh Taka (BDT).
+
+---
+
+**General**
+1. Signed trial balance as at 30 June 2025, with comparative 30 June 2024 — due 2025-07-24
+2. General ledger detail (all accounts) for FY2024-25, in exportable format — due 2025-07-24
+3. Prior-year audit file schedules and the FY2023-24 audited financial statements (DVS reference) — due 2025-07-24
+4. Board and AGM minutes for FY2024-25 and to date, including the dividend resolution of 18 December 2024 — due 2025-07-31
+5. RJSC filings: latest annual return (Schedule X) and Form XII for any director changes — due 2025-07-31
+6. TIN, BIN (VAT registration), trade licence, IRC/ERC and Bonded Warehouse licence — due 2025-07-31
+
+**A — Cash and bank**
+7. Bank statements for all accounts (BDT, ERQ and FC) as at 30 June 2025 — due 2025-07-24
+8. Bank confirmation authorisation letters (we will send confirmations directly) — due 2025-07-17
+9. Bank reconciliations for all accounts as at 30 June 2025, with the outstanding cheque list — due 2025-07-31
+10. bKash merchant wallet statement for the year and the agreement with the MFS provider — due 2025-07-31
+
+**B — Receivables**
+11. Export receivables ageing by buyer and LC/contract, with proceeds realised after year-end — due 2025-07-24
+12. Export documents for June 2025 shipments (EXP forms, bills of lading, commercial invoices) — due 2025-07-31
+13. Expected credit loss provision matrix and calculation — due 2025-07-31
+14. Customer confirmation authorisation letters — due 2025-07-17
+
+**C — Inventory**
+15. Inventory listing by store and category as at 30 June 2025, and the bond register reconciliation — due 2025-07-24
+16. Stock count instructions and count sheets (we attended the count on 2025-06-30) — due 2025-07-17
+17. Slow-moving and obsolete inventory analysis supporting the provision — due 2025-07-31
+
+**D — Tax and VAT**
+18. Income tax return for the income year 2023-24 (acknowledgement slip) and assessment orders — due 2025-07-31
+19. Advance income tax schedule: AIT deducted on export proceeds, with certificates — due 2025-07-31
+20. VAT returns (Mushak 9.1) for July 2024 to June 2025 and the VAT current account reconciliation — due 2025-07-31
+21. TDS and VDS deposit challans for the year, with the withholding tax return — due 2025-07-31
+
+**E — Fixed assets**
+22. Fixed asset register and roll-forward for the year, by category — due 2025-07-24
+23. Capital expenditure approvals over BDT 50,00,000 (compactor and stenter upgrade) — due 2025-07-31
+
+**G/H — Payables, accruals and payroll**
+24. Local supplier ageing and the import (back-to-back LC) liability schedule with LC numbers — due 2025-07-24
+25. Payroll registers for June 2025, festival bonus calculations (Eid-ul-Fitr and Eid-ul-Adha) — due 2025-07-31
+26. WPPF calculation, trust deed and evidence of payment to the trustee for FY2023-24 — due 2025-07-31
+27. Provident fund trust reconciliation and remittance evidence — due 2025-07-31
+
+**I — Borrowings and leases**
+28. Term loan and EDF loan sanction letters, repayment schedules and the bank's CIB report — due 2025-07-31
+29. Lease agreements and the IFRS 16 lease liability calculation — due 2025-07-31
+
+**P — Related parties**
+30. Schedule of transactions and balances with Bonolota Washing Ltd and the directors, with board approvals — due 2025-07-31

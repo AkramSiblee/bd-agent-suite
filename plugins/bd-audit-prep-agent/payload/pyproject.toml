@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audit-prep-agent"
+version = "0.1.0"
+description = "Audit Prep Agent: ISA 315 risk memo, ISA 240 fraud brainstorming, PBC tracking, confirmations, IFRS 16 leases, IFRS 15 revenue contracts, JE testing and an indexed audit binder."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "Mhd Siblee" }]
+# Core: everything the audit-prep pipeline and the shared CLI need.
+dependencies = [
+    "openpyxl>=3.1",
+    "PyYAML>=6.0",
+    "pandas>=2.1",
+    "python-dateutil>=2.9",
+]
+
+[project.optional-dependencies]
+# Install only the modules a client buys:  pip install "audit-prep-agent[leases,pbc]"
+confirmations = [
+    "google-api-python-client>=2.140.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.0",
+    "python-dotenv>=1.0.0",
+]
+pbc = ["pdfplumber>=0.11"]                       # also needs pandoc on PATH for .docx audit programs
+leases = ["pydantic>=2.6", "pdfplumber>=0.11", "pypdf>=4.0", "pytesseract>=0.3.10", "pdf2image>=1.17"]  # OCR needs Tesseract + Poppler on PATH
+risk_memo = ["python-docx>=1.1"]
+fraud_risk = ["python-docx>=1.1"]
+revenue = ["python-docx>=1.1", "reportlab>=4.0"]
+je_testing = ["numpy>=1.26", "scipy>=1.11", "python-docx>=1.1"]   # narrative layer: add the llm extra
+reports = ["python-docx>=1.1", "reportlab>=4.0"]
+llm = ["openai>=1.0", "python-dotenv>=1.0"]
+all = [
+    "audit-prep-agent[confirmations,pbc,leases,risk_memo,fraud_risk,revenue,je_testing,reports]",
+]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+audit-suite = "audit_suite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"audit_suite.confirmations" = ["templates/**/*.txt", "CLAUDE.md"]
+"audit_suite.revenue" = ["schemas/*.json", "CLAUDE.md"]
+"audit_suite" = ["*/CLAUDE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+# Module test folders reuse file names (e.g. test_intake.py); importlib mode keeps them apart.
+addopts = "--import-mode=importlib"

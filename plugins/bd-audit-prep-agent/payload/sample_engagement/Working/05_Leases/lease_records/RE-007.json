@@ -1,0 +1,107 @@
+{
+  "contract_id": "RE-007",
+  "file_name": "RE-007_Toronto_Office_Floor_Head_Lease.pdf",
+  "base_contract_id": null,
+  "counterparty": "Yonge Corporate Centre LP",
+  "asset_description": {
+    "value": "Entire 14th floor (approx. 18,000 sq ft), 200 Yonge Street, Toronto",
+    "confidence": "extracted",
+    "source_ref": "RE-007, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2022-03-01",
+  "expiry_date": "2030-02-28",
+  "base_term_months": 96,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": true,
+    "sublease_contract_id": "RE-007-SUBLEASE",
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 52000.0,
+    "currency": "CAD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "fixed",
+    "fixed_rate": 0.03,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": 48
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease is stated or derivable (no fair value, residual value or lessor IDC disclosed); IBR applies (tier 2)."
+  },
+  "fx": {
+    "is_foreign_currency": true,
+    "functional_currency": "USD",
+    "commencement_fx_rate_to_group_currency": null,
+    "period_end_fx_rates": {
+      "2026-06-30": 0.729
+    }
+  },
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [
+    {
+      "code": "IBR_BAND_MISSING",
+      "description": "RE-007: no CAD IBR band covers an 8-year term (Discount Rate Inputs has CAD 0-3 and 3-5 years only)."
+    },
+    {
+      "code": "FX_RATE_AT_COMMENCEMENT_MISSING",
+      "description": "RE-007: no CAD/USD rate at 2022-03-01 is supplied for the initial ROU asset; the FX tab has 2023-07-01 and 2026-06-30 only."
+    }
+  ],
+  "judgment_flags": [
+    {
+      "code": "SUBLEASE_OUT",
+      "description": "RE-007: the east half of the floor is subleased to Brightline Analytics from 1 Sep 2024 to 28 Feb 2030 (RE-007-SUBLEASE); Solstice remains primarily liable (RE-007 Section 3), so the head-lease liability is not reduced. Under IFRS 16 the sublease is classified by reference to the ROU asset (B58): it runs for the whole remaining head-lease term on the subleased half, so it is a finance sublease and that half of the ROU asset is derecognised in favour of a net investment. Under ASC 842 it is classified by reference to the building, so it is an operating sublease. The team to confirm and record the IFRS derecognition at 1 Sep 2024."
+    }
+  ],
+  "exclude_from_amortization": true,
+  "exclusion_reason": "Rent is payable in CAD by the US parent (USD functional currency). Measuring it needs a CAD incremental borrowing rate for an 8-year term (the IBR table has CAD bands to 5 years only) and the CAD/USD rate at commencement on 1 Mar 2022 (not supplied). Held out of the schedule until the team supplies both; no rate is assumed.",
+  "extraction_notes": "Rent CAD 52,000/month fixed for the first four years, then +3% a year (Section 2): modelled as a fixed 3% escalation with the first increase at month 48 (1 Mar 2026)."
+}

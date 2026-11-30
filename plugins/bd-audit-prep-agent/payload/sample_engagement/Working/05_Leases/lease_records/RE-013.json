@@ -1,0 +1,91 @@
+{
+  "contract_id": "RE-013",
+  "file_name": "RE-013_Regional_Branch_Lease_Bundled_IT_Services.pdf",
+  "base_contract_id": null,
+  "counterparty": "Cascade Business Park LLC",
+  "asset_description": {
+    "value": "Suite 220, Cascade Business Park (approx. 8,200 sq ft), Portland",
+    "confidence": "extracted",
+    "source_ref": "RE-013, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2023-12-01",
+  "expiry_date": "2028-11-30",
+  "base_term_months": 60,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": true,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": false
+  },
+  "base_payment": {
+    "amount": 31000.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease is stated or derivable (no fair value, residual value or lessor IDC disclosed); IBR applies (tier 2)."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [
+    {
+      "code": "SSP_DATA_MISSING",
+      "description": "RE-013: no standalone selling price data for either component; the client has not valued the IT-services component as of the processing date."
+    }
+  ],
+  "judgment_flags": [],
+  "exclude_from_amortization": true,
+  "exclusion_reason": "Bundled USD 31,000 fee for premises plus managed IT services, no election to combine (Section 2), and no standalone selling price data (SSP Allocation Data tab). The lease component cannot be measured, and the whole fee is not treated as lease. Held out until the client supplies SSPs or estimates (IFRS 16.14 / ASC 842-10-15-33).",
+  "extraction_notes": null
+}

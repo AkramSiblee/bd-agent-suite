@@ -63,9 +63,9 @@
         "group": "Annual company computation",
         "label": "New company intake file",
         "type": "copy",
-        "help": "Copies the company intake template into input/ and opens it for you to fill in.",
-        "from": "templates/company_intake_example.json",
-        "to": "input/{name}_company_intake.json",
+        "help": "Copies the Company Intake Workbook into input/ and opens it for you to fill in (yellow cells; the Dashboard tab shows the computation live).",
+        "from": "templates/Company_Intake_Workbook.xlsx",
+        "to": "input/{name}_company_intake.xlsx",
         "open": true,
         "params": [
           {
@@ -79,7 +79,7 @@
         "id": "company_run",
         "group": "Annual company computation",
         "label": "Compute the annual tax position",
-        "help": "Rate category, bank-transfer test, regular tax vs minimum/turnover tax, source and advance tax credits. It checks the intake first and names anything missing. Results go to output/<file>/.",
+        "help": "Depreciation, s.55 limits, losses, the company rate and bank-transfer test vs turnover tax, surcharge, credits, the filing rebate or charge and next year's advance tax. It checks the intake first and names anything missing. Results go to output/<file>/.",
         "cmd": [
           "{python}",
           "tools/calc_company_annual.py",
@@ -90,7 +90,7 @@
             "name": "file",
             "label": "Company intake file",
             "type": "file",
-            "glob": "input/*.json"
+            "glob": "input/*_intake.*"
           }
         ],
         "claude_next": "Write the recommendations and the client report for the company computation of {file}."
@@ -142,28 +142,29 @@
       "capabilities": [
         {
           "title": "Tax questions and planning",
-          "text": "51 topic files: individual and corporate income tax, withholding (TDS/TCS), VAT, VDS and supplementary duty, customs, excise, land and stamp duty, EPZ/economic zones, FDI and foreign exchange, foreign workers, disputes and appeals, company law and RJSC. Each answer cites the Act, SRO or NBR source and flags anything still to confirm.",
+          "text": "61 topic files: individual and corporate income tax, withholding (TDS/TCS), VAT, VDS and supplementary duty, customs, excise, land and stamp duty, EPZ/economic zones, FDI and foreign exchange, foreign workers, payroll, firms and trusts, NGOs, owner-manager planning, reorganisations, disputes and appeals, company law and RJSC. Each answer cites the Act, SRO or NBR source and flags anything still to confirm.",
           "use": "Ask Claude"
         },
         {
           "title": "Calculators",
-          "text": "Tested calculators for individual and salary tax, corporate rates, minimum tax, withholding, VAT, customs duty, capital gains, gift, land, closure, licences and more, with rates kept by assessment year.",
+          "text": "Tested calculators for individual and salary tax, payroll, corporate rates, turnover tax, withholding, VAT, customs duty, capital gains, gift, land, salary vs dividend, firms and trusts, key dates, closure, licences and more, with rates kept by assessment year.",
           "use": "Ask Claude"
         },
         {
           "title": "Annual company computation",
-          "text": "From one intake file: rate category, the bank-transfer test, regular tax vs minimum or turnover tax, credits for source and advance tax, and ranked recommendations.",
+          "text": "From the Excel intake: Third Schedule depreciation, s.55 limits, losses, the bank-transfer test, company tax vs turnover tax, surcharge, dividend taxes for listed companies, credits, the filing rebate or charge, next year's advance tax, and ranked recommendations in a Word report.",
           "use": "Tasks: New company intake file, Compute"
         },
         {
-          "title": "Client reports",
-          "text": "Planning memos and client letters in Word, Excel, PDF or PowerPoint, built from the knowledge base and worked scenarios. English with Bangla terms where they matter.",
+          "title": "Company documents and client reports",
+          "text": "Draft RJSC documents (resolutions, Forms IX, XII, XV, 117, AGM papers, Schedule X, registers) from the corporate intake; engagement letters, questionnaires and client emails; planning memos and reports in Word, Excel, PDF or PowerPoint with cover, contents and charts.",
           "use": "Ask Claude"
         }
       ],
       "start": [
         "Ask a question in Claude in this folder, for example the tax on a salary or a company's minimum tax.",
         "For a company's annual position: Tasks, New company intake file, fill it in, then Compute the annual tax position.",
+        "For company secretarial work: fill templates/Corporate_Intake_Workbook.xlsx, put it in input/ and ask Claude to 'process corporate input'.",
         "Put client documents (returns, e-TDS certificates, Mushak forms, audited accounts) in input/ and ask Claude to 'Process input'."
       ],
       "note": "Decision support for qualified professionals. Items tagged [verify] are not yet confirmed against the gazette and must be checked before relying on them."

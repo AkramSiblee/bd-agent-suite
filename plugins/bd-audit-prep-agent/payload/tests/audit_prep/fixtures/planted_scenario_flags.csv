@@ -1,0 +1,38 @@
+file,sheet,column,key,timestamp,flag
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0406,,RULE1-UNUSUAL-ACCT-USER
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0424,,RULE5-GENERIC-DESCRIPTION
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0812,,SOD03-SELF-APPROVAL
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0432,,RULE7-HOLIDAY-POSTING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0418,,RULE4-ROUND-DOLLAR
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0410,,RULE2-OUT-OF-ROLE
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0434,,RULE8-LARGE-NO-DOC
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0428,,RULE6-RELATED-PARTY
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0414,,RULE3-TOPSIDE-EQUITY
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0430,,RULE7-WEEKEND-POSTING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0422,,RULE5-NO-DESCRIPTION
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0436,,RULE8-LARGE-NO-DOC
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0412,,RULE2-OUT-OF-ROLE
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0420,,RULE4-ROUND-DOLLAR+RULE8-NO-DOC
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0439,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0440,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0441,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0442,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0443,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0444,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0445,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0446,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0447,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0448,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0449,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0450,,ALLOW-LISTED-RECURRING
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0416,,RULE3-POST-CLOSE-BACKDATED
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0408,,RULE1-UNUSUAL-DESC
+A1_A2_TrialBalance_and_GLDetail.xlsx,A2_GL_Detail,test_flag,JE-2025-0426,,RULE6-INTERCOMPANY
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,U04,2025-03-11 09:22,SOD-01
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,U04,2025-03-14 14:05,SOD-01
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,U02,2025-12-30 16:40,SOD-02
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,U02,2025-12-30 17:10,SOD-02
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,U02,2026-01-05 10:15,SOD-02
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,U06,2025-09-19 11:02,SOD-03
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,U06,2025-09-19 11:04,SOD-03
+A7_Access_Activity_Log.xlsx,A7_Access_Activity_Log,sod_flag,N/A,2025-03-16 07:40,GENERAL-CONTROL

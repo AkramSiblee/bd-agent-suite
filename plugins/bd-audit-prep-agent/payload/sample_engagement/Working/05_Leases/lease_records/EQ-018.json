@@ -1,0 +1,99 @@
+{
+  "contract_id": "EQ-018",
+  "file_name": "EQ-018_Office_Printer_Fleet_Lease.pdf",
+  "base_contract_id": null,
+  "counterparty": "OfficeTech Leasing Corp.",
+  "asset_description": {
+    "value": "Four Konica Minolta C4080 multifunction copier/printers",
+    "confidence": "extracted",
+    "source_ref": "EQ-018, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2024-07-01",
+  "expiry_date": "2027-06-30",
+  "base_term_months": 36,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 1050.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease is stated or derivable (no fair value, residual value or lessor IDC disclosed); IBR applies (tier 2)."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": null,
+    "pv_substantially_all_fair_value": true,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": {
+    "amount": 8200.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [
+    {
+      "code": "LOW_VALUE_NOT_AVAILABLE",
+      "description": "EQ-018: each copier is worth USD 8,200 when new (Section 1), above the USD 5,000 reference in IFRS 16.BC100, so the IFRS 16 low-value exemption is not applied; ASC 842 has no low-value exemption. Recognised as a lease under both frameworks."
+    },
+    {
+      "code": "PV_EXCEEDS_FAIR_VALUE",
+      "description": "EQ-018: fixed rent of USD 1,050 x 36 = USD 37,800 (Section 3) exceeds the stated new fair value of 4 x USD 8,200 = USD 32,800 (Section 1), so the present value of payments is substantially all of the fair value (ASC 842-10-25-2(d)) -- finance lease under ASC 842. Economic life is not stated; the major-part test is left unassessed rather than assumed."
+    }
+  ],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": null
+}

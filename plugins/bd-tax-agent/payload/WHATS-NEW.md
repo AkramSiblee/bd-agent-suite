@@ -1,5 +1,11 @@
 # What's new in the BD Tax Agent
 
+## 0.2.2
+- Dashboard: "New company intake file" now gives you the Excel intake workbook (with its live Dashboard tab) instead of
+  the old JSON file; the task list and descriptions now cover company documents, payroll, firms and trusts and the other
+  new topics.
+- The agent now stops and asks for a licence key if the licence is not valid, as the other suite agents do.
+
 ## 0.2.1
 - Annual company tax: when credits exceed the tax, a late-filing charge (or early-filing rebate) is now netted against
   the refund; the report's key figures show the refund; overdue advance-tax instalments are flagged; the workbook

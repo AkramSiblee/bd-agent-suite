@@ -1,0 +1,85 @@
+{
+  "contract_id": "SVC-004",
+  "file_name": "SVC-004_Dedicated_Fleet_Transportation_Services_Agreement.pdf",
+  "base_contract_id": null,
+  "counterparty": "Continental Carrier Solutions",
+  "asset_description": {
+    "value": null,
+    "confidence": "not_found",
+    "source_ref": null
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": null,
+  "expiry_date": null,
+  "base_term_months": null,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": true,
+  "embedded_lease_screen": {
+    "applicable": true,
+    "identified_asset": false,
+    "identified_asset_reasoning": "Carrier may substitute any trailer at its sole discretion, at any time, without consent, from a system-wide fleet of 400+ trailers, and decides day-to-day which specific trailers serve Customer's routes. This is a substantive substitution right (Carrier has both the practical ability to substitute and would benefit economically from doing so) -- no specific trailer is identified.",
+    "substantially_all_economic_benefits": null,
+    "economic_benefits_reasoning": null,
+    "right_to_direct_use": null,
+    "direct_use_reasoning": null,
+    "conclusion": "embedded_lease_absent"
+  },
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": null,
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": null,
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": null,
+    "purchase_option_reasonably_certain": null,
+    "lease_term_major_part_of_economic_life": null,
+    "pv_substantially_all_fair_value": null,
+    "asset_specialized_no_alternative_use": null
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [],
+  "exclude_from_amortization": true,
+  "exclusion_reason": "Embedded-lease screen concluded absent (substantive substitution right defeats identified asset) -- this is a services contract, not a lease.",
+  "extraction_notes": null
+}

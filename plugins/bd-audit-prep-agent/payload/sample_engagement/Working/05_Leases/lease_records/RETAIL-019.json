@@ -1,0 +1,120 @@
+{
+  "contract_id": "RETAIL-019",
+  "file_name": "RETAIL-019_Flagship_Store_Lease.pdf",
+  "base_contract_id": null,
+  "counterparty": "Fifth & Main Retail Holdings LLC",
+  "asset_description": {
+    "value": "Ground-floor flagship retail space, 88 Fifth Avenue",
+    "confidence": "extracted",
+    "source_ref": "RETAIL-019, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2021-07-01",
+  "expiry_date": "2026-06-30",
+  "base_term_months": 60,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 95000.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null
+  },
+  "variable_payment_basis": null,
+  "options": [
+    {
+      "option_type": "renewal",
+      "stated_terms": {
+        "value": "Renewal subject to Landlord's reasonable consent; no 'reasonably certain' language used",
+        "confidence": "extracted",
+        "source_ref": "RETAIL-019, Section 3"
+      },
+      "term_months": 60,
+      "price": null,
+      "analysis": {
+        "sunk_cost": {
+          "amount": 4100000.0,
+          "currency": "USD",
+          "is_thousands": false
+        },
+        "relocation_or_disruption_cost": {
+          "amount": 4100000.0,
+          "currency": "USD",
+          "is_thousands": false
+        },
+        "contractual_penalty": null,
+        "remaining_payments_if_not_exercised": null,
+        "penalty_to_remaining_payments_ratio": null,
+        "reasoning": "Approximately $4.1M of flagship-format leasehold improvements are substantially unrecoverable on vacating, and relocating the concept would require a comparable buildout plus an estimated 9-12 months of lost flagship-format sales. The economic penalty of not renewing is severe relative to the incremental cost of renewing, despite the contract's own non-committal renewal language -- reasonably certain to renew.",
+        "conclusion": "reasonably_certain"
+      }
+    }
+  ],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit; IBR. Lease term used for the rate-band lookup includes the reasonably-certain renewal (10 years total), landing in the 5-10yr USD band."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": true
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [
+    {
+      "trigger_date": "2025-10-28",
+      "description": "Public Q3 2025 earnings-call announcement (28 Oct 2025) of a 10-year flagship commitment to this location, including a disclosed intention to renew at the June 2026 expiry (recorded in the VP Real Estate memo dated 4 Nov 2025).",
+      "source_ref": "RETAIL-019-EVENT_Subsequent_Event_Memo.pdf",
+      "changes_conclusion": "Reinforces the reasonably-certain renewal conclusion already reached via the economic-penalty analysis -- no change in direction, additional corroborating evidence."
+    }
+  ],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": null
+}

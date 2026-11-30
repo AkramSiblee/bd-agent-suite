@@ -1,0 +1,112 @@
+{
+  "contract_id": "RE-002",
+  "file_name": "RE-002_Distribution_Warehouse_Lease_Ohio.pdf",
+  "base_contract_id": null,
+  "counterparty": "Heartland Logistics Realty LLC",
+  "asset_description": {
+    "value": "185,000 sq ft distribution facility, Columbus, OH",
+    "confidence": "extracted",
+    "source_ref": "RE-002, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2022-01-01",
+  "expiry_date": "2028-12-31",
+  "base_term_months": 84,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 42000.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "index_linked",
+    "fixed_rate": null,
+    "index_name": "CPI-U",
+    "index_floor": 0.02,
+    "index_cap": 0.05
+  },
+  "variable_payment_basis": null,
+  "options": [
+    {
+      "option_type": "purchase",
+      "stated_terms": {
+        "value": "Right of first refusal at FMV if Lessor elects to sell",
+        "confidence": "extracted",
+        "source_ref": "RE-002, Section 3"
+      },
+      "term_months": null,
+      "price": null,
+      "analysis": {
+        "sunk_cost": null,
+        "relocation_or_disruption_cost": null,
+        "contractual_penalty": null,
+        "remaining_payments_if_not_exercised": null,
+        "penalty_to_remaining_payments_ratio": null,
+        "reasoning": "A right of first refusal at fair market value, contingent on the Lessor's own election to sell, is not a bargain purchase option and creates no economic incentive to exercise -- it is not exercisable at Lessee's discretion at all.",
+        "conclusion": "not_reasonably_certain"
+      }
+    }
+  ],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease stated; default to IBR."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [
+    {
+      "reset_date": "2025-01-01",
+      "unadjusted_index_change": 0.061,
+      "applied_rate_after_floor_cap": 0.05,
+      "source_ref": "RE-002-CPI-NOTICE_Annual_Rent_Adjustment_Notice_Year3.pdf"
+    }
+  ],
+  "structural_flags": [],
+  "judgment_flags": [],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": "Initial measurement treats the CPI floor (2%) as in-substance-fixed escalation per amortization.py's generate_monthly_payments. The Dec 2024 notice capped the actual reset at 5% -- see RE-002-AM1 for how the modification splice picks up the post-2024 rent level; a full production build would also apply a standalone index-reset remeasurement at the 2025 anniversary independent of the amendment."
+}

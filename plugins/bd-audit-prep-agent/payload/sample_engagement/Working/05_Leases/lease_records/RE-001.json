@@ -1,0 +1,110 @@
+{
+  "contract_id": "RE-001",
+  "file_name": "RE-001_HQ_Office_Lease_Calgary.pdf",
+  "base_contract_id": null,
+  "counterparty": "Bowview Properties Ltd.",
+  "asset_description": {
+    "value": "22,400 sq ft, 6th floor, 700 Centre Street SE, Calgary",
+    "confidence": "extracted",
+    "source_ref": "RE-001, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group (Canada) Inc.",
+  "functional_currency": "CAD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2023-07-01",
+  "expiry_date": "2028-06-30",
+  "base_term_months": 60,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 18500.0,
+    "currency": "CAD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "fixed",
+    "fixed_rate": 0.025,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null
+  },
+  "variable_payment_basis": null,
+  "options": [
+    {
+      "option_type": "renewal",
+      "stated_terms": {
+        "value": "One 5-year renewal option, 9 months' notice",
+        "confidence": "extracted",
+        "source_ref": "RE-001, Section 3"
+      },
+      "term_months": 60,
+      "price": null,
+      "analysis": {
+        "sunk_cost": null,
+        "relocation_or_disruption_cost": null,
+        "contractual_penalty": null,
+        "remaining_payments_if_not_exercised": null,
+        "penalty_to_remaining_payments_ratio": null,
+        "reasoning": "No leasehold-improvement sunk cost was disclosed for this office space beyond ordinary fit-out, and renewal rent resets to fair market value (no below-market incentive to renew). No economic penalty evidence supports a reasonably-certain conclusion on the information available.",
+        "conclusion": "not_reasonably_certain"
+      }
+    }
+  ],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": "Restore to base building condition; no cost estimate agreed as of execution.",
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease stated; default to IBR."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [
+    {
+      "code": "ARO_NO_COST_ESTIMATE",
+      "description": "RE-001: restoration obligation exists but no cost estimate is agreed -- cannot accrue an ARO amount."
+    }
+  ],
+  "judgment_flags": [],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": "CAD 5-10yr IBR band is not in the rate table even accounting for the renewal option (which is concluded not reasonably certain, so base term of 5 years applies) -- 5yr falls at the boundary of the 3-5yr CAD band, which IS available (0.054); resolves fine."
+}

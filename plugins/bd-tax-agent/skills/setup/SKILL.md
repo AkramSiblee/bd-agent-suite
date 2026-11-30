@@ -22,7 +22,9 @@ Speak plainly: the user is an accountant, not a programmer. One step at a time; 
 6. **Dashboard shortcut.** Run `bd-tax-agent-sync --shortcut`. It puts a "BD Agent Suite Dashboard" shortcut on the desktop: the firm's control panel in the web browser, on this computer only. It runs each agent's everyday tasks with one click, uploads client files into the right folder, shows setup checks, key figures and new output files, and hands questions to Claude. Show the user where the shortcut is.
 7. **First steps for this agent.** Walk the user through these:
    - Ask a question here, for example "Tax on a salary of BDT 1,800,000 for a resident individual, assessment year 2026-27". Answers give the conclusion, the law, the NBR position and practical steps, and always state the income year and the assessment year.
-   - Annual company computation: copy `templates/company_intake_example.json` into `input/` (or use the dashboard's "New company intake file"), fill it in, and ask "Annual tax position for input/<file>.json".
+   - Annual company computation: copy `templates/Company_Intake_Workbook.xlsx` into `input/` (or use the dashboard's "New company intake file"), fill in the yellow cells, and ask "Annual tax position for input/<file>.xlsx".
+   - Company secretarial documents: fill `templates/Corporate_Intake_Workbook.xlsx`, put it in `input/` and say "Process corporate input".
+   - Client letters: `templates/communications/` has the engagement letter, intake questionnaire, document request lists and email templates.
    - Client documents (returns, e-TDS certificates, Mushak forms, audited accounts) go in `input/`; then say "Process input".
    - Items tagged `[verify]` are not yet confirmed against the gazette: check them before relying on them.
 8. **Automatic updates (important, do not skip).** Updates bring new Finance Act rates, SROs, fixes and new features,

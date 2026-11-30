@@ -19,7 +19,7 @@ Speak plainly: the user is an accountant, not a programmer. One step at a time; 
    copies each agent into its folder and installs its Python libraries. Agents not in the licence are not installed.
    Explain anything listed under "To finish" in plain words.
 5. **Dashboard.** Run `bd-suite shortcut`: a "BD Agent Suite Dashboard" shortcut appears on the desktop.
-6. **Automatic updates (important, do not skip).** Updates bring new NBR rates, Finance Act changes, fixes and new
+6. **Automatic updates (important, do not skip).** Updates bring new NBR rates, Finance Act changes, audit rules, fixes and new
    features, and they only arrive by themselves when automatic updates are on. Run `bd-suite updates`.
    - If it shows "Automatic updates: ON", tell the user it is already set and go on.
    - If it shows OFF, **offer to turn it on for them**: ask "Automatic updates are off. Shall I turn them on for you?"

@@ -1,0 +1,5 @@
+{
+  "FL-009": "Master vehicle lease: each tranche starts its own five-year term on delivery (Sections 1-2), so it is abstracted as three records, FL-009-T1 (10 vans, Dec 2023), FL-009-T2 (10 vans, Jun 2024) and FL-009-T3 (5 vans, Feb 2025).",
+  "RE-002-CPI-NOTICE": "Index reset folded into RE-002.index_reset_events: notice dated 15 Dec 2024, CPI-U +6.1% capped at 5.0% from the 1 Jan 2025 anniversary (RE-002 Section 2).",
+  "RETAIL-019-EVENT": "Internal memo, not a lease. Folded into RETAIL-019.reassessment_events: the 28 Oct 2025 public commitment to the flagship and stated intention to renew corroborates the reasonably-certain renewal already concluded on economic-penalty grounds."
+}

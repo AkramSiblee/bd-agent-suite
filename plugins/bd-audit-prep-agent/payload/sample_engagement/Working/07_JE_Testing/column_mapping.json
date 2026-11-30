@@ -1,0 +1,38 @@
+{
+  "client_id": "meridian-industrial-supply-group",
+  "erp_system": "Other",
+  "field_mapping": {
+    "je_id": "Document Number",
+    "line_id": "Line Item",
+    "posting_date": "Posting Date",
+    "posting_time": "Entry Time",
+    "preparer_id": "Created By",
+    "approver_id": "Approved By",
+    "account_code": "GL Account",
+    "debit_amount": "Debit Amt",
+    "credit_amount": "Credit Amt",
+    "currency": "Currency Code",
+    "description": "Text",
+    "entry_type": "Doc Type",
+    "source_module": "Module",
+    "period": "Fiscal Period",
+    "entity_id": "Company Code"
+  },
+  "entry_type_value_map": {
+    "manual": ["JE"],
+    "system": ["SYS"],
+    "recurring": ["REC"],
+    "intercompany": ["IC"]
+  },
+  "date_format": "%Y-%m-%d",
+  "time_format": "%H:%M:%S",
+  "timezone": "America/Edmonton",
+  "reference_data": {
+    "entity_structure_sheet": "Entity_Structure",
+    "chart_of_accounts_sheet": "Chart_of_Accounts",
+    "approval_limits_sheet": "Approval_Limits",
+    "preparer_roster_sheet": "Preparer_Roster",
+    "fiscal_calendar_sheet": "Fiscal_Calendar",
+    "holiday_calendar_sheet": "Holiday_Calendar"
+  }
+}

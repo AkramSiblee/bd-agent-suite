@@ -1,0 +1,60 @@
+# Prepared-By-Client (PBC) Request List
+**Client:** Meridian Industrial Group plc
+**Engagement:** Statutory audit — year ended 31 December 2025
+**Requested by:** Engagement team, [Audit Firm], per ISA (UK)
+**Fieldwork start date:** 2026-02-16
+
+Please provide the items below via the shared portal by the due date shown. Item numbers correspond to our workpaper index. Contact the audit senior with any questions on scope or format.
+
+---
+
+**General**
+1. Signed trial balance as at 31 December 2025, with comparative 31 December 2024, tied to the statutory accounts — due 2026-01-30
+2. General ledger detail (all accounts) for the full FY2025 period, in exportable format — due 2026-01-30
+3. Prior-year audit file schedules and any brought-forward workpapers still relevant — due 2026-01-30
+4. Board minutes for all meetings held during FY2025 and to date in 2026 — due 2026-02-06
+5. Organization chart and a description of any changes to accounting personnel or system during the year — due 2026-02-06
+
+**A — Cash**
+6. Bank statements for all accounts as at 31 December 2025 — due 2026-01-30
+7. Bank confirmation authorization letters (we will send confirmations directly) — due 2026-01-23
+8. Bank reconciliations for all accounts as at 31 December 2025 — due 2026-02-06
+
+**B — Accounts Receivable**
+9. AR aged trial balance as at 31 December 2025, by customer — due 2026-01-30
+10. Basis/calculation for the allowance for doubtful accounts — due 2026-02-06
+11. List of any customers in dispute, litigation, or subject to a specific reserve — due 2026-02-06
+12. Customer confirmation authorization letters — due 2026-01-23
+
+**C — Inventory**
+13. Inventory listing by location/category as at 31 December 2025 — due 2026-01-30
+14. Standard cost build-up / basis for inventory valuation — due 2026-02-06
+15. Inventory count instructions and count sheets (we attended the count on 2025-12-31) — due 2026-01-23
+16. Basis for the inventory provision, including slow-moving/obsolete analysis — due 2026-02-06
+
+**E/F — Fixed Assets & Intangibles**
+17. Fixed asset register/roll-forward for the year, by category — due 2026-01-30
+18. Capital expenditure approvals for additions over GBP 50,000 (see FA-2025-014 re: CNC line) — due 2026-02-06
+19. Impairment assessment for goodwill and the customer relationships intangible — due 2026-02-13
+
+**G/H — Payables, Accruals & Payroll**
+20. AP aged trial balance as at 31 December 2025, by vendor — due 2026-01-30
+21. Vendor confirmation authorization letters — due 2026-01-23
+22. Basis for all significant accruals (utilities, professional fees, bonus) — due 2026-02-06
+23. Payroll summary for the year and basis for the December accrual, including the bonus scheme rules — due 2026-02-06
+
+**I — Debt & Leases**
+24. Loan agreements and covenant compliance calculations for the term facility and RCF — due 2026-02-06
+25. Lease schedules supporting the right-of-use asset and lease liability — due 2026-02-13
+
+**K/L/M — Revenue & Expenses**
+26. Revenue recognition policy memo and a breakdown of revenue by product line and region — due 2026-02-06
+27. Support for the five largest sales transactions in December 2025 and January 2026 (cut-off testing) — due 2026-02-13
+
+**Controls & General**
+28. List of all users with GL posting, approval, or vendor/customer master-file access, and their authorized limits (DOA matrix) — due 2026-02-06
+29. Full journal entry listing for the year, including preparer and approver — due 2026-01-30 *(covered by item 2 if GL export includes this detail)*
+30. Any known related-party transactions or balances, including with the parent company and directors — due 2026-02-06
+
+**Subsequent Events**
+31. Update on any subsequent events, commitments, or contingencies through the date of this request — due at fieldwork completion

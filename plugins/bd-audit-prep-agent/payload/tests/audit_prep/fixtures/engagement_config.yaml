@@ -1,0 +1,49 @@
+# Engagement Configuration (machine-readable companion to Engagement_Configuration.md)
+# Every module in the pipeline loads this file. See Engagement_Configuration.md for
+# the human-readable / narrative version of the same record.
+
+engagement_id: ENG-2025-MIG-001
+client_name: "Meridian Industrial Group plc"
+jurisdiction_country: GB
+fiscal_period_start: "2025-01-01"
+fiscal_period_end: "2025-12-31"
+comparative_period: PriorYear
+
+standards_framework: ISA-National-Variant
+local_standards_variant: "ISA (UK)"
+accounting_framework: IFRS
+
+materiality:
+  overall: 145000
+  performance: 100000
+  clearly_trivial: 7250
+
+sampling:
+  confidence_level: 0.95
+  expected_error_rate: 0.01
+
+confirmations:
+  individually_significant_threshold: 60000
+
+functional_currency: GBP
+workpaper_index_scheme: Standard
+amount_sign_convention: DebitCreditPair
+entity_id: MERIDIAN-UK-01
+
+# JE Testing (Module 5) thresholds -- all configurable, none hard-coded
+je_testing:
+  round_dollar_threshold: 1000        # amounts that are an exact multiple of this are flagged
+  large_entry_no_doc_threshold: 25000 # large entries above this with no supporting_doc_ref are flagged
+  manual_je_approval_threshold: 15000 # entries above this require an approver on file
+  allow_listed_preparers: ["SYSTEM-BATCH"]   # recurring auto-postings from these preparers are exempted
+  allow_listed_descriptions_contains: ["recurring monthly accrual"]
+
+# Sampling (Module 6) defaults
+sampling_defaults:
+  tolerable_misstatement_pct_of_performance_materiality: 1.0
+  random_seed: 20260916
+
+# Variance narrative (Module 9) threshold
+variance_narrative:
+  flag_if_abs_variance_gte: 50000
+  flag_if_pct_variance_gte: 0.15

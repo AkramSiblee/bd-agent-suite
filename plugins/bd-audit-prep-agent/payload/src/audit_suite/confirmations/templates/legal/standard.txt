@@ -1,0 +1,42 @@
+[DRAFT — LETTER OF AUDIT INQUIRY TO LEGAL COUNSEL]
+
+Date: $confirmation_date
+
+$law_firm_name
+
+Re: $client_name ($entity_name) — Audit Inquiry Regarding Litigation,
+Claims, and Assessments as of $period_end_date
+
+Dear Counsel,
+
+In connection with an audit of the financial statements of $client_name,
+management has identified the following matter on which your firm has
+been engaged on behalf of $entity_name:
+
+  Matter: $matter_description
+  Classification: $assertion_status
+  Management's assessment of outcome: $managements_assessment
+  Estimated exposure: $exposure
+
+Please furnish our auditors directly with the following information about
+the above matter: (a) a description of the nature of the matter, its
+progress to date and the action $entity_name intends to take; (b) your
+evaluation of the likelihood of an unfavourable outcome and, where it can
+be made, an estimate of the amount or range of potential loss; and (c)
+any respect in which you disagree with management's description or
+assessment above.
+
+Please also identify any other pending or threatened litigation, claims
+or assessments on which your firm has been engaged and which is not
+listed above, or state that there are none.
+$unasserted_paragraph
+$counsel_policy
+
+Please also confirm unbilled and unpaid fees for services rendered on
+behalf of $entity_name through $period_end_date: $currency $unbilled_fees.
+
+Please state the effective date of your response. Kindly send your
+response in writing directly to our independent auditors, at the reply
+details below.
+
+$auditor_signoff

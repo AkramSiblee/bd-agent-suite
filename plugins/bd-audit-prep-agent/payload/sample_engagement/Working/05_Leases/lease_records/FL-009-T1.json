@@ -1,0 +1,100 @@
+{
+  "contract_id": "FL-009-T1",
+  "file_name": "FL-009_Corporate_Fleet_Master_Lease_Agreement.pdf",
+  "base_contract_id": "FL-009",
+  "counterparty": "Apex Fleet Leasing Inc.",
+  "asset_description": {
+    "value": "Tranche 1: 10 vans delivered and accepted December 2023 (light-duty delivery vans)",
+    "confidence": "extracted",
+    "source_ref": "FL-009, Sections 1-2"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2023-12-01",
+  "expiry_date": "2028-11-30",
+  "base_term_months": 60,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 6400.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease is stated or derivable (no fair value, residual value or lessor IDC disclosed); IBR applies (tier 2)."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": null,
+    "pv_substantially_all_fair_value": null,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [
+    {
+      "code": "DELIVERY_DAY_NOT_STATED",
+      "description": "FL-009-T1: the master agreement gives the delivery month only (Section 2); commencement taken as the 1st of that month. Confirm the acceptance certificates' dates."
+    }
+  ],
+  "judgment_flags": [
+    {
+      "code": "MASTER_LEASE_TRANCHE",
+      "description": "FL-009-T1: each vehicle's term runs five years from its own delivery and acceptance (FL-009 Section 1), so each tranche is a separate lease component with its own commencement date (ASC 842-10-15-28 / IFRS 16.12, B32) -- not one lease from the October 2023 execution date."
+    },
+    {
+      "code": "FAIR_VALUE_NOT_PROVIDED",
+      "description": "FL-009-T1: vehicle fair value and economic life are not in the contract, so the ASC 842 present-value and major-part tests are unassessed (classification defaults to operating). Obtain the vans' fair value to complete classification."
+    }
+  ],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": "Rent USD 640 per vehicle per month, fixed for each vehicle's five-year term (Section 3) x 10 vehicles. No purchase or renewal option (Section 4)."
+}

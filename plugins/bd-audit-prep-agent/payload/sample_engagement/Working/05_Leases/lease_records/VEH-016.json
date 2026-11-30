@@ -1,0 +1,95 @@
+{
+  "contract_id": "VEH-016",
+  "file_name": "VEH-016_Nonpublic_Subsidiary_Vehicle_Lease.pdf",
+  "base_contract_id": null,
+  "counterparty": "Regional Auto Leasing Co.",
+  "asset_description": {
+    "value": "Six service vans leased together",
+    "confidence": "extracted",
+    "source_ref": "VEH-016, Section 2"
+  },
+  "legal_entity": "Solstice Field Services LLC",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2024-04-01",
+  "expiry_date": "2028-03-31",
+  "base_term_months": 48,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 4320.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "risk_free",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "The lessee is a nonpublic business entity that has elected, for this class of underlying asset, to use a risk-free rate instead of its IBR (Section 4; ASC 842-20-30-3 as amended by ASU 2021-09). No implicit rate is determinable."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": null,
+    "pv_substantially_all_fair_value": null,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [
+    {
+      "code": "RISK_FREE_US_GAAP_ONLY",
+      "description": "VEH-016: the risk-free rate election exists only under ASC 842 for nonpublic entities. For the group's IFRS 16 reporting (framework selector: both) the subsidiary's liability must be remeasured at an IBR; the IFRS figures for this lease are not produced here."
+    },
+    {
+      "code": "FAIR_VALUE_NOT_PROVIDED",
+      "description": "VEH-016: vehicle fair value and economic life are not in the contract; the ASC 842 present-value and major-part tests are unassessed (classification defaults to operating)."
+    }
+  ],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": "USD 720 per vehicle per month x 6 vehicles = USD 4,320 per month (Section 3)."
+}

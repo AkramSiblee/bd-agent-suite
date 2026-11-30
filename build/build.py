@@ -39,6 +39,15 @@ exec python "$HERE/agent_sync.py" "$@"
 """
 
 
+def L(path):
+    """Windows extended-length path, so payload files deeper than 260 characters can be written and removed."""
+    import os
+    s = str(pathlib.Path(path).absolute())
+    if os.name != "nt" or s.startswith("\\\\?\\"):
+        return s
+    return "\\\\?\\UNC\\" + s[2:] if s.startswith("\\\\") else "\\\\?\\" + s
+
+
 def git_files(src):
     out = subprocess.run(["git", "-C", str(src), "ls-files", "-z"], capture_output=True, check=True).stdout
     return [f for f in out.decode("utf-8").split("\0") if f]
@@ -165,12 +174,12 @@ def build(name, check=False, allow_dirty=False):
         return
     payload = plugin / "payload"
     if payload.exists():
-        shutil.rmtree(payload)
+        shutil.rmtree(L(payload))
     manifest = {}
     for rel, data in sorted(content.items()):
         t = payload / rel
-        t.parent.mkdir(parents=True, exist_ok=True)
-        t.write_bytes(data)
+        pathlib.Path(L(t.parent)).mkdir(parents=True, exist_ok=True)
+        pathlib.Path(L(t)).write_bytes(data)
         manifest[rel] = hashlib.sha256(data).hexdigest()
     (plugin / "payload-manifest.json").write_text(json.dumps(manifest, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     for f in ["agent_sync.py", "bd_licence.py"]:

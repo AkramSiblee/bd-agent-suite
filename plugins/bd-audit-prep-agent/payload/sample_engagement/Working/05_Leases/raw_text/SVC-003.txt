@@ -1,0 +1,21 @@
+MANAGED SERVICES AGREEMENT (DATA CENTER COLOCATION
+AND HOSTING)
+Vendor: Meridian Colocation Services Inc.
+Client: Solstice Industrial Group Inc.
+Execution Date: February 1, 2023
+1. Term
+This Agreement has a term of five (5) years from the Service Commencement Date of March 1, 2023.
+2. Dedicated Space (Section 4.1)
+Vendor shall provide Client with dedicated use of Cabinet Nos. 14 through 17 in Suite B of Vendor's Denver,
+Colorado facility for the Term, for the sole purpose of housing Client's servers and networking equipment.
+3. Relocation Right (Section 4.3)
+Vendor retains the right to relocate Client's equipment to a comparable or superior cabinet location within the
+same facility upon not less than fifteen (15) days' written notice, for operational, maintenance, or
+capacity-management reasons. Vendor shall bear all costs of any such relocation, and any replacement
+cabinets shall be of equal or greater specification.
+4. Client Control (Section 6.2)
+Client shall determine, at its sole discretion, the equipment installed within the dedicated cabinets, the
+configuration thereof, and the timing of any changes, subject only to Vendor's facility safety standards. Vendor
+shall have no right to access or utilize the dedicated cabinets for any other customer during the Term.
+5. Fees
+Client shall pay a fixed monthly fee of $9,400.00 USD for the Term.

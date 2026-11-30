@@ -5,6 +5,11 @@
       "plugin": "bd-tax-agent",
       "display": "BD Tax Agent",
       "requirements": "python3 -m pip install --user -r requirements.txt"
+    },
+    {
+      "plugin": "bd-audit-prep-agent",
+      "display": "BD Audit Prep Agent",
+      "requirements": "python3 -m pip install --user -e \".[all]\""
     }
   ]
 }

@@ -1,0 +1,24 @@
+[DRAFT — CONFIRMATION REMINDER ($reminder_label)]
+
+Date: $chase_date
+
+$counterparty
+
+Re: $subject_line — $entity_name
+
+Dear Sir or Madam,
+
+On $sent_date our independent auditors sent you a request, on behalf of
+$client_name ($entity_name), to confirm the item below directly to them.
+We have not yet received your reply.
+
+  Item: $item_description
+
+Please return your response directly to our auditors, at the address
+this request was sent from, at your earliest convenience. If you have
+already responded, thank you — please disregard this reminder.
+
+Please do not send your response to $client_name or to any other
+address; only a reply sent directly to our auditors can be accepted.
+
+$auditor_signoff

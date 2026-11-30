@@ -1,0 +1,43 @@
+# Audit Prep Agent - engagement settings.
+#
+# Put each module's client documents in its folder under Input/ (see the README in
+# each folder); deliverables appear in the matching folder under Output/.
+#   Input/01_Risk_Assessment  02_Fraud_Brainstorming  03_PBC_Requests  04_Confirmations
+#         05_Leases  06_Revenue_Contracts  07_JE_Testing  08_Audit_Prep_Binder
+# File names below are relative to that module's Input folder.
+engagement:
+  name: Client Name FY2026
+  # Status date for chase cadences and workpapers (YYYY-MM-DD). Leave blank for today.
+  # Set it explicitly to make a re-run reproducible.
+  as_of:
+
+modules:
+  risk_memo:            # 01 Planning - ISA 315 memo + risk matrix (drafted with Claude: /generate-risk-memo)
+    enabled: true
+  fraud_risk:           # 02 Planning - ISA 240 brainstorming memo + register (judgment step with Claude)
+    enabled: true
+  pbc:                  # 03 Requests - PBC list, receipt matching, chase drafts
+    enabled: true
+  confirmations:        # 04 Evidence - bank / AR / legal / intercompany confirmations (draft-only)
+    enabled: true
+    input: confirmation-management-input-package.xlsx
+    responses:          # optional Response Log file name (csv/xlsx)
+    adapter:            # optional intake adapter for non-standard client workbooks
+    stop_after: workpaper
+  leases:               # 05 Evidence - IFRS 16 / ASC 842 (contract reading with Claude, then recalculation)
+    enabled: true
+  revenue:              # 06 Evidence - IFRS 15 / ASC 606; one sub-folder per contract package
+    enabled: true
+  je_testing:           # 07 Fieldwork - 15-rule JE screen (the binder's JE testing stays the record)
+    enabled: true
+    source: file              # file = the GL export in Input/07; audit_prep_gl = screen the binder's GL
+    input:                    # GL export file name (blank = the only .xlsx/.csv in the folder)
+    sheet:                    # GL sheet name if the workbook has several
+    # column_mapping.json and engagement_config.yaml in Input/07 are picked up automatically
+    narrative: false          # true = opt-in LLM explanations (needs OPENAI_API_KEY; not reproducible)
+  audit_prep:           # 08 Fieldwork + binder - tie-out, leads, recs, JE testing, sampling, SoD, variances
+    enabled: true
+    # Per-account approvals of tie-out breaks (account, accepted difference, reason, authoriser),
+    # e.g. tie_out_overrides.yaml in Input/08. Preferred over the blanket switch below.
+    tie_out_overrides:
+    continue_on_tie_out_failure: false   # blanket: proceed past ANY break (logged); avoid for real files

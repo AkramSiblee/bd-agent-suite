@@ -1,0 +1,90 @@
+{
+  "contract_id": "SLB-005",
+  "file_name": "SLB-005_Sale_and_Leaseback_Manufacturing_Facility_TX.pdf",
+  "base_contract_id": null,
+  "counterparty": "Prairie Capital Real Estate Fund IV, LP",
+  "asset_description": {
+    "value": "Manufacturing facility, 1180 Industrial Parkway, Waco, TX",
+    "confidence": "extracted",
+    "source_ref": "SLB-005, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2024-09-12",
+  "expiry_date": "2039-09-11",
+  "base_term_months": 180,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": {
+    "is_sale_leaseback": true,
+    "control_transferred": true,
+    "reasoning": "Sale price is independently appraised fair value; title and all risks/rewards of ownership transfer at closing; no repurchase option or obligation of any kind -- control transfers per ASC 606 / IFRS 15, so the sale qualifies and the leaseback is accounted for as a new lease.",
+    "conclusion": "qualifies_as_sale"
+  },
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 115000.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit; IBR, 10-15yr USD band."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": null
+}

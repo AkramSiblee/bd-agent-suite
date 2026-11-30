@@ -1,0 +1,7 @@
+# JE testing settings for this engagement, merged over src/audit_suite/je_testing/default_config.yaml.
+# Only values that differ from the product defaults belong here.
+
+# Apex Fasteners LLC (ENT-03) has a single-person accounting function: L. Bianchi prepares and approves every
+# entry. The limitation is documented and risk-assessed, so R07 still fires but is tagged as a known,
+# cross-referenced limitation rather than a new finding.
+known_sod_limitation_entities: ["ENT-03"]

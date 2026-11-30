@@ -1,0 +1,27 @@
+# Bangladesh public holidays (2024-2026; a July-June income year spans two calendar years). INCOMPLETE: only the fixed-date general holidays are listed.
+# Not yet listed: the lunar-calendar holidays (Shab-e-Barat, Shab-e-Qadr, Eid-ul-Fitr, Eid-ul-Adha,
+# Ashura, Eid-e-Miladunnabi, Buddha Purnima, Janmashtami, Durga Puja / Bijoya Dashami) and the
+# executive holidays the Government adds around the two Eids. Their dates change every year and are
+# set by the Government's annual holiday notification (Ministry of Public Administration). Add them
+# from that notification for each year under audit, then set Status to Verified with the source.
+# Status Unverified = from general knowledge, not yet checked against the notification.
+# National days dropped from the list in October 2024 (7 March, 15 August) are intentionally absent.
+Date,Holiday_Name,Status
+2024-02-21,Shaheed Day and International Mother Language Day,Unverified
+2024-03-26,Independence and National Day,Unverified
+2024-04-14,Pohela Boishakh (Bengali New Year),Unverified
+2024-05-01,May Day,Unverified
+2024-12-16,Victory Day,Unverified
+2024-12-25,Christmas Day,Unverified
+2025-02-21,Shaheed Day and International Mother Language Day,Unverified
+2025-03-26,Independence and National Day,Unverified
+2025-04-14,Pohela Boishakh (Bengali New Year),Unverified
+2025-05-01,May Day,Unverified
+2025-12-16,Victory Day,Unverified
+2025-12-25,Christmas Day,Unverified
+2026-02-21,Shaheed Day and International Mother Language Day,Unverified
+2026-03-26,Independence and National Day,Unverified
+2026-04-14,Pohela Boishakh (Bengali New Year),Unverified
+2026-05-01,May Day,Unverified
+2026-12-16,Victory Day,Unverified
+2026-12-25,Christmas Day,Unverified

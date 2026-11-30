@@ -1,0 +1,150 @@
+# JE Testing & Anomaly Screener -- Default Configuration
+# Every parameter here is defined in docs/IO-Spec.md Section 5.
+# Override per engagement by copying this file and passing --config.
+
+# ---- R01 / R02: Benford's Law ----
+benford_significance_level: 0.05
+benford_min_population: 300
+# Also run Benford segmented by (preparer_id, debit_account) to catch
+# structuring that doesn't show up at the full-population level.
+# See Skill Spec Section 6, R01/R02, and the Delgado cluster scenario
+# in the QA answer key (tests/je_testing/fixtures/JE_Testing_Answer_Key.xlsx) for why this matters.
+# Segment-level testing runs across many (preparer, account) groups in one
+# population, so a lenient significance level produces false positives by
+# chance alone (the multiple-comparisons problem). 0.01 is deliberately
+# conservative for this reason -- loosen only if you also add a correction
+# (e.g. Bonferroni) for the number of segments actually tested.
+# 20 is still a small sample for a chi-square goodness-of-fit test -- below
+# this, don't trust the test at all, regardless of how low the p-value
+# looks. See skills/r01_r02_benford.py's module docstring for the honest
+# tradeoff this implies for low-volume structuring patterns.
+benford_segment_min_population: 20
+benford_segment_significance_level: 0.01
+
+# ---- R03: Round-Dollar Entries ----
+round_dollar_floor: 10000
+round_dollar_zero_count: 3
+# Optional materiality linkage. If performance_materiality is set, an
+# entry also triggers when amount >= materiality_linkage_pct * that value,
+# even if below round_dollar_floor.
+performance_materiality: null
+materiality_linkage_pct: 0.05
+
+# ---- R04: Weekend / After-Hours Posting ----
+business_hours_start: "07:00"
+business_hours_end: "19:00"
+# R04 is scoped to manual/JE entries by default -- system-generated batch
+# jobs routinely run outside business hours and are not a control-override
+# signal. See the weekend-payroll-batch trap case in the Answer_Key.
+r04_applies_to_entry_types: ["manual"]
+
+# ---- R05: Period-End Clustering ----
+period_end_window_days: 3
+# Fiscal period-end dates for the engagement under test. Populate from the
+# client's actual fiscal calendar -- do NOT assume calendar month-end.
+period_end_dates:
+  - "2025-09-30"
+  - "2025-12-31"
+  - "2026-03-31"
+  - "2026-06-30"
+# R05 alone is low-severity; it should compound with another flag before
+# being treated as notable. See the recurring-rent-on-quarter-end trap case.
+r05_standalone_weight_multiplier: 1.0
+r05_combined_bonus: 2
+
+# ---- R06: Unusual Account Pair ----
+account_pair_lookback_months: 12
+account_pair_min_occurrences: 3
+# Entities acquired/onboarded within this many months of the run date get a
+# grace period on R06 -- their pairings are new because the entity is new,
+# not because the pairing is suspicious. See Skill Spec Section 9 and the
+# Apex acquisition scenario in the Answer_Key.
+new_entity_grace_period_months: 12
+
+# ---- Routine intercompany funding (R03 / R06 false-positive driver, Skill Spec Section 6) ----
+# Entries touching an account whose chart-of-accounts name contains one of these words are not tested by the
+# rules listed: a once-a-period, round-sum funding leg between group entities is routine, and the in-file
+# baseline (no persisted 12-month history yet) would otherwise call the pairing novel. Intercompany and
+# related-party scrutiny is R13's job once related_party_accounts is configured. Set either list to [] to
+# switch the exemption off.
+routine_intercompany_keywords: ["intercompany"]
+routine_intercompany_exempt_rules: ["R03", "R06"]
+
+# ---- R07: Segregation of Duties ----
+# Entities with a documented, risk-assessed SoD limitation (e.g. a single-
+# person accounting function at a small subsidiary) still trigger R07
+# technically, but should be tagged as a known/cross-referenced limitation
+# rather than a new finding. List entity_id values in the ENGAGEMENT's settings
+# (Working/07_JE_Testing/engagement_config.yaml), never here: a product default
+# would silently soften R07 for any client that happens to use the same code.
+known_sod_limitation_entities: []
+
+# ---- R08: Just-Under-Threshold Amount ----
+just_under_threshold_pct: 0.05
+
+# ---- R09: Reversal Pattern ----
+reversal_window_days: 5
+
+# ---- R10: Description Quality ----
+description_generic_terms:
+  - "adjustment"
+  - "correction"
+  - "misc"
+  - "n/a"
+  - "reclass"
+  - "reclass entry"
+description_repeat_threshold: 10
+# Recurring AND system-generated entries repeat templated descriptions by
+# design -- don't penalize either for that.
+r10_excludes_entry_types: ["recurring", "system"]
+
+# ---- R11: Preparer Concentration / Outside Role ----
+preparer_zscore_threshold: 2.5
+
+# ---- R12: Manual Entry in Automated Account ----
+manual_in_automated_account_pct: 0.95
+
+# ---- R13: Related-Party / Intercompany Entry (ported from audit_prep Rule 6) ----
+# Engagement-specific and OFF until configured: list the related-party /
+# intercompany account codes and the parties on the engagement's ISA 550
+# related-party list. Keyword matching (e.g. ["intercompany", "related party"])
+# is available but not defaulted: routine intercompany funding legs are an
+# expected pairing for many groups (see the validation file's SEED_IC traps),
+# so whether to surface them is the engagement team's call, not a default.
+related_party_accounts: []
+related_party_names: []
+related_party_keywords: []
+
+# ---- R14: Large Entry Without Document Reference (ported from audit_prep Rule 8) ----
+# Absolute JE amount at/above which a blank supporting-document reference is flagged.
+# Needs a document-reference column in the GL export; otherwise R14 reports NOT PERFORMED.
+large_entry_no_doc_threshold: 50000
+
+# ---- R15: Restricted Account Posted by Unauthorised Role (ported from audit_prep Rule 1) ----
+# Accounts (or Chart_of_Accounts categories) only authorised roles may post to.
+restricted_accounts: []
+restricted_account_categories: ["Contra-Asset", "Equity"]
+authorised_role_keywords: ["controller", "chief financial officer", "cfo", "accountant"]
+
+# ---- Stage 4: Scoring ----
+review_population_pct: 0.05
+severity_high_score_floor: 8
+severity_medium_score_floor: 4
+
+# ---- Rule weights (Skill Spec Section 6) ----
+rule_weights:
+  R01: 3
+  R02: 3
+  R03: 2
+  R04: 3
+  R05: 2
+  R06: 3
+  R07: 5
+  R08: 4
+  R09: 2
+  R10: 2
+  R11: 4
+  R12: 3
+  R13: 3
+  R14: 3
+  R15: 4

@@ -13,7 +13,12 @@
     {
       "name": "bd-tax-agent",
       "source": "./plugins/bd-tax-agent",
-      "description": "Bangladesh tax for audit and advisory firms: income tax, VAT and SD, customs, excise, land and company law knowledge base with dated NBR rates, tested calculators, the annual company tax computation and client-ready reports."
+      "description": "Bangladesh tax for audit and advisory firms: income tax, VAT and SD, customs, excise, land and company law knowledge base with dated NBR rates, tested calculators, the annual company tax computation (Excel intake), RJSC company documents, client letters and client-ready reports."
+    },
+    {
+      "name": "bd-audit-prep-agent",
+      "source": "./plugins/bd-audit-prep-agent",
+      "description": "External audit preparation for Bangladesh audit firms in eight modules: ISA 315 risk memo, ISA 240 fraud brainstorming, PBC list and client chase, confirmations, IFRS 16 leases, IFRS 15 revenue contracts, journal-entry testing and the indexed audit binder, with Bangladesh holidays, BDT and the 30 June year-end."
     }
   ]
 }

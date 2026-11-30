@@ -130,7 +130,8 @@ class Content:
         self.manifest, self.mark, self.cache = manifest, mark, {}
 
     def data(self, rel):
-        raw = (PAYLOAD / rel).read_bytes()
+        with open(L(PAYLOAD / rel), "rb") as f:  # long-path safe: deep payload files exceed 260 characters
+            raw = f.read()
         if not self.mark or rel not in STAMPED:
             return raw
         nl = b"\r\n" if b"\r\n" in raw else b"\n"

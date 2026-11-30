@@ -1,0 +1,119 @@
+{
+  "contract_id": "RE-012",
+  "file_name": "RE-012_Corporate_Campus_Lease_Bundled_FM_Services.pdf",
+  "base_contract_id": null,
+  "counterparty": "Meridian Campus Partners LLC",
+  "asset_description": {
+    "value": "Building C, Meridian Corporate Campus (approx. 65,000 sq ft), Denver",
+    "confidence": "extracted",
+    "source_ref": "RE-012, Section 1"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2022-07-01",
+  "expiry_date": "2032-06-30",
+  "base_term_months": 120,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": true,
+    "combine_election_made": false,
+    "lease_component_ssp": {
+      "amount": 121000.0,
+      "currency": "USD",
+      "is_thousands": false
+    },
+    "nonlease_component_ssp": {
+      "amount": 31000.0,
+      "currency": "USD",
+      "is_thousands": false
+    },
+    "allocation_basis": "Relative standalone selling price (ASC 842-10-15-33 / IFRS 16.13): occupancy USD 121,000 (independent appraisal, April 2022) and FM services USD 31,000 (provider's published rate card), SSP Allocation Data tab. The engine allocates the USD 148,000 bundled fee in that ratio.",
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 148000.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": null
+  },
+  "variable_payment_basis": null,
+  "options": [
+    {
+      "option_type": "renewal",
+      "stated_terms": {
+        "value": "One 5-year renewal at fair market rent, 12 months' notice",
+        "confidence": "extracted",
+        "source_ref": "RE-012, Section 3"
+      },
+      "term_months": 60,
+      "price": null,
+      "analysis": {
+        "sunk_cost": null,
+        "relocation_or_disruption_cost": null,
+        "contractual_penalty": null,
+        "remaining_payments_if_not_exercised": null,
+        "penalty_to_remaining_payments_ratio": null,
+        "reasoning": "Renewal is at fair market rent (no bargain), and the contract discloses no significant leasehold improvements or relocation cost that would make not renewing a significant penalty. Not reasonably certain on the evidence available; revisit if fit-out costs are identified.",
+        "conclusion": "not_reasonably_certain"
+      }
+    }
+  ],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease is stated or derivable (no fair value, residual value or lessor IDC disclosed); IBR applies (tier 2)."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [
+    {
+      "code": "NO_COMBINE_ELECTION",
+      "description": "RE-012: the parties have not elected to combine lease and non-lease components (Section 2), so only the allocated lease component enters the liability; the FM services component is expensed as incurred."
+    }
+  ],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": null
+}

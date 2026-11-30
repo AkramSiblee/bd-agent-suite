@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RevenueContractReviewOutput",
+  "oneOf": [
+    { "$ref": "#/$defs/ContractMemo" },
+    { "$ref": "#/$defs/PortfolioRollup" }
+  ],
+  "$defs": {
+    "Confidence": { "type": "string", "enum": ["High", "Medium", "Low"] },
+
+    "Judgment": {
+      "type": "object",
+      "properties": {
+        "rationale": { "type": "string" },
+        "standard_ref": { "type": "string" },
+        "clause_ref": { "type": "string" },
+        "confidence": { "$ref": "#/$defs/Confidence" }
+      }
+    },
+
+    "PerformanceObligation": {
+      "type": "object",
+      "required": ["po_id", "description", "distinct", "confidence"],
+      "properties": {
+        "po_id": { "type": "string" },
+        "description": { "type": "string" },
+        "distinct": { "type": "boolean" },
+        "material_right": { "type": "boolean" },
+        "series_treatment": { "type": "boolean" },
+        "rationale": { "type": "string" },
+        "standard_ref": { "type": "string" },
+        "clause_ref": { "type": "string" },
+        "confidence": { "$ref": "#/$defs/Confidence" }
+      }
+    },
+
+    "RedFlag": {
+      "type": "object",
+      "required": ["category", "severity", "clause_ref", "standard_ref"],
+      "properties": {
+        "category": { "type": "string" },
+        "severity": { "type": "string", "enum": ["Significant", "Material", "Informational"] },
+        "clause_ref": { "type": "string" },
+        "excerpt": { "type": "string" },
+        "standard_ref": { "type": "string" },
+        "suggested_response": { "type": "string" },
+        "memo_section_affected": { "type": "string" }
+      }
+    },
+
+    "ContractMemo": {
+      "type": "object",
+      "required": [
+        "contract_id", "documents", "performance_obligations",
+        "transaction_price", "allocation", "recognition", "red_flags"
+      ],
+      "properties": {
+        "contract_id": { "type": "string" },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "file": { "type": "string" },
+              "role": { "type": "string" },
+              "structural_function": {
+                "type": "string",
+                "enum": ["primary", "modifying", "standalone", "unclassified"]
+              },
+              "pages": { "type": "integer" }
+            }
+          }
+        },
+        "open_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": { "type": "string" },
+              "referenced_in": { "type": "string" }
+            }
+          }
+        },
+        "parties": {
+          "type": "object",
+          "properties": {
+            "customer": { "type": "string" },
+            "entity": { "type": "string" }
+          }
+        },
+        "term": {
+          "type": "object",
+          "properties": {
+            "start": { "type": "string", "format": "date" },
+            "end": { "type": "string", "format": "date" },
+            "renewal_terms": { "type": "string" }
+          }
+        },
+        "combination_assessment": { "$ref": "#/$defs/Judgment" },
+        "performance_obligations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/PerformanceObligation" }
+        },
+        "transaction_price": {
+          "type": "object",
+          "properties": {
+            "fixed": { "type": "number" },
+            "variable_components": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "type": { "type": "string" },
+                  "estimation_method": { "type": "string", "enum": ["expected_value", "most_likely_amount"] },
+                  "amount": { "type": "number" },
+                  "constraint_applied": { "type": "boolean" },
+                  "rationale": { "type": "string" },
+                  "standard_ref": { "type": "string" },
+                  "clause_ref": { "type": "string" },
+                  "confidence": { "$ref": "#/$defs/Confidence" }
+                }
+              }
+            },
+            "financing_component": {
+              "type": "object",
+              "properties": {
+                "present": { "type": "boolean" },
+                "rationale": { "type": "string" },
+                "confidence": { "$ref": "#/$defs/Confidence" }
+              }
+            },
+            "non_cash_consideration": {
+              "type": "object",
+              "properties": {
+                "present": { "type": "boolean" },
+                "fair_value": { "type": "number" }
+              }
+            },
+            "consideration_payable_to_customer": {
+              "type": "object",
+              "properties": {
+                "present": { "type": "boolean" },
+                "distinct_benefit_received": { "type": "boolean" },
+                "treatment": { "type": "string" }
+              }
+            }
+          }
+        },
+        "allocation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "po_id": { "type": "string" },
+              "ssp": { "type": "number" },
+              "ssp_method": { "type": "string" },
+              "allocated_price": { "type": "number" },
+              "confidence": { "$ref": "#/$defs/Confidence" }
+            }
+          }
+        },
+        "recognition": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "po_id": { "type": "string" },
+              "pattern": { "type": "string", "enum": ["point_in_time", "over_time"] },
+              "method": { "type": "string" },
+              "rationale": { "type": "string" },
+              "confidence": { "$ref": "#/$defs/Confidence" }
+            }
+          }
+        },
+        "modifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "amendment_ref": { "type": "string" },
+              "classification": {
+                "type": "string",
+                "enum": ["separate_contract", "prospective", "cumulative_catch_up"]
+              },
+              "rationale": { "type": "string" },
+              "confidence": { "$ref": "#/$defs/Confidence" }
+            }
+          }
+        },
+        "principal_agent": {
+          "type": "object",
+          "properties": {
+            "applicable": { "type": "boolean" },
+            "conclusion": { "type": "string", "enum": ["principal", "agent"] },
+            "indicators": { "type": "array", "items": { "type": "string" } },
+            "confidence": { "$ref": "#/$defs/Confidence" }
+          }
+        },
+        "management_comparison": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "topic": { "type": "string" },
+              "management_position": { "type": "string" },
+              "agent_conclusion": { "type": "string" },
+              "divergent": { "type": "boolean" }
+            }
+          }
+        },
+        "red_flags": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/RedFlag" }
+        },
+        "disclosure_support": {
+          "type": "object",
+          "properties": {
+            "disaggregation_categories": { "type": "array", "items": { "type": "string" } },
+            "contract_balance_inputs": { "type": "object" },
+            "remaining_po_schedule_inputs": { "type": "object" },
+            "significant_judgments_inputs": { "type": "object" }
+          }
+        }
+      }
+    },
+
+    "PortfolioRollup": {
+      "type": "object",
+      "required": ["contracts_reviewed", "red_flag_heatmap", "risk_stratified_list"],
+      "properties": {
+        "contracts_reviewed": { "type": "integer" },
+        "total_variable_consideration_exposure": { "type": "number" },
+        "red_flag_heatmap": { "type": "object", "additionalProperties": { "type": "integer" } },
+        "risk_stratified_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "contract_id": { "type": "string" },
+              "risk_score": { "type": "number" }
+            }
+          }
+        },
+        "high_severity_contracts": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

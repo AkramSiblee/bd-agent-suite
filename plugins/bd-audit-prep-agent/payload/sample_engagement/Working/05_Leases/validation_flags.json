@@ -1,0 +1,10 @@
+[
+  {
+    "code": "DUPLICATE_CONTRACT",
+    "description": "RE-002 and RE-002-DUP are 85% textually identical -- likely a duplicate upload of the same executed contract. Confirm with the engagement team which ID (if either) should carry through to the amortization schedule."
+  },
+  {
+    "code": "ORPHAN_AMENDMENT",
+    "description": "AMEND-ORPHAN: base_contract_id '(unclear \u2014 see file)' does not resolve to any contract in the population -- cannot process as a modification."
+  }
+]

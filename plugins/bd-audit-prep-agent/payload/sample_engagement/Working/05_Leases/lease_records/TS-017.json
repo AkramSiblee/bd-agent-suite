@@ -1,0 +1,100 @@
+{
+  "contract_id": "TS-017",
+  "file_name": "TS-017_Trade_Show_Booth_License_Agreement.pdf",
+  "base_contract_id": null,
+  "counterparty": "National Convention Center Authority",
+  "asset_description": {
+    "value": "Booth Pavilion Space P-22 (1,800 sq ft)",
+    "confidence": "extracted",
+    "source_ref": "TS-017, Section 2"
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": "2026-02-01",
+  "expiry_date": "2026-10-31",
+  "base_term_months": 9,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": true,
+  "embedded_lease_screen": {
+    "applicable": true,
+    "identified_asset": true,
+    "identified_asset_reasoning": "A specific, named space (Booth Pavilion Space P-22, 1,800 sq ft) is identified (Section 2); the licensor has no stated substitution right.",
+    "substantially_all_economic_benefits": true,
+    "economic_benefits_reasoning": "The licensee has exclusive use of the space for the whole term (Section 2).",
+    "right_to_direct_use": true,
+    "direct_use_reasoning": "With exclusive use of a specified booth, the licensee decides how the space is used for its exhibits; nothing in the agreement reserves those decisions to the licensor.",
+    "conclusion": "embedded_lease_present"
+  },
+  "modification_test": null,
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": {
+    "amount": 4200.0,
+    "currency": "USD",
+    "is_thousands": false
+  },
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null,
+    "first_increase_month": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "No rate implicit in the lease is stated or derivable (no fair value, residual value or lessor IDC disclosed); IBR applies (tier 2)."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": false,
+    "purchase_option_reasonably_certain": false,
+    "lease_term_major_part_of_economic_life": false,
+    "pv_substantially_all_fair_value": false,
+    "asset_specialized_no_alternative_use": false
+  },
+  "short_term_candidate": true,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [
+    {
+      "code": "SHORT_TERM_ELECTION_TO_CONFIRM",
+      "description": "TS-017: short-term exemption applied subject to the entity's policy election for exhibition space being confirmed by the team."
+    }
+  ],
+  "exclude_from_amortization": true,
+  "exclusion_reason": "Lease in substance despite the 'license' label, but a short-term lease: 9 months, no renewal or purchase option (Section 1). If the entity has elected the short-term exemption for this asset class (IFRS 16.5-8 / ASC 842-20-25-2), rent is expensed straight-line and no ROU asset or liability is recognised. Confirm the election.",
+  "extraction_notes": null
+}

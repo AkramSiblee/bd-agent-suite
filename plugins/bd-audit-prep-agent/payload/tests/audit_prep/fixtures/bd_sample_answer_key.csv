@@ -1,0 +1,26 @@
+scenario,kind,account_or_party,amount,posting_date,expected,what_it_shows
+BD-R7-FRIDAY,JE,L1220,186420.55,2024-11-15,Rule7,Friday posting: weekend in Bangladesh
+BD-R7-SATURDAY,JE,K1100,2413880.40,2025-03-08,Rule7,Saturday posting: weekend in Bangladesh
+BD-R7-VICTORY-DAY,JE,G700,312640.10,2024-12-16,Rule7,"Posted on Victory Day (16 December), a Monday"
+BD-R7-INDEPENDENCE-DAY,JE,M1340,48730.25,2025-03-26,Rule7,"Posted on Independence Day (26 March), a Wednesday"
+BD-R3A-JUNE-TOPSIDE,JE,J1010,1846275.50,2025-06-29,Rule3a,Top-side equity entry in the last days of a 30 June year (would be missed by a December-only rule)
+BD-R3B-BACKDATED,JE,G720,1128400.75,2025-07-08,Rule3b,"Posted 8 July 2025, backdated to 30 June 2025"
+BD-R4-ROUND,JE,M1320,5000000.00,2025-05-12,Rule4,"Exact multiple of Tk 1,00,000"
+BD-R5-GENERIC,JE,L1220,392118.60,2025-01-20,Rule5,Generic description
+BD-R5-EMPTY,JE,G730,214330.45,2025-04-21,Rule5,Empty description
+BD-R8-NO-DOC,JE,M1320,3750412.18,2025-06-18,Rule8,Above Tk 25 lakh with no supporting document
+BD-R2-MERCH-DIRECTOR,JE,H810,685240.35,2025-03-24,Rule2,"Prepared by the Merchandising Director, who has no JE permission"
+BD-R1-CONTRA-PRODUCTION,JE,C390,418760.30,2025-06-24,Rule1,Contra-asset adjusted by the Production Manager (also Rule2: no JE permission)
+BD-TRAP-SUNDAY,JE,L1200,274519.80,2025-02-02,none,"Sunday posting: an ordinary working day in Bangladesh, must not be flagged"
+BD-TRAP-SUNDAY-2,JE,B200,1964305.15,2024-09-08,none,"Sunday posting: an ordinary working day in Bangladesh, must not be flagged"
+BD-DIVIDEND-ROUND,JE,J1010,120000000.00,2024-12-18,Rule4,"A legitimate, board-approved round dividend: flagged for the reviewer to clear, not a variance"
+BD-ALLOW-LISTED-DEPRECIATION,JE,M1330/E590,,month-ends,none,"24 SYSTEM-BATCH depreciation postings, some on a Friday or Saturday: allow-listed, never flagged"
+BD-RECON-B210,Reconciliation,B210,432000.00,,difference,AR sub-ledger Tk 4.32 lakh below the GL: unrecorded credit note
+BD-SOD-U02,SoD,U02,,,flagged,JE approval + payment release + bank reconciliation
+BD-SOD-U04,SoD,U04,,,flagged,"Vendor bank-detail edit then invoice approval, same vendor"
+BD-SOD-U06,SoD,U06,,,flagged,Approved own invoice entry
+BD-CONF-NORDLICHT,Confirmation,Nordlicht Apparel GmbH,,,NoResponse-Positive,
+BD-CONF-ATLANTIC,Confirmation,Atlantic Basics Inc,1215600.00,,AmountDisagreement,
+BD-CONF-RUPKATHA,Confirmation,Rupkatha Fashions Ltd,,,NegativeConfirmationOnSignificantBalance,"Text names BDT, not GBP"
+BD-CONF-HANGZHOU,Confirmation,Hangzhou Fine Fabrics Co (via LC),,,NoResponse-Positive,
+BD-TIEOUT-CLEAN,Tie-out,all,,,PASS,Every account ties: the BD sample runs the full binder without an override

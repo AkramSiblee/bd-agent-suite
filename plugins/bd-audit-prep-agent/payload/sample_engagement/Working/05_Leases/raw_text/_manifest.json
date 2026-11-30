@@ -1,0 +1,236 @@
+[
+  {
+    "contract_id": "RE-001",
+    "file_name": "RE-001_HQ_Office_Lease_Calgary.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-002",
+    "file_name": "RE-002_Distribution_Warehouse_Lease_Ohio.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-002-AM1",
+    "file_name": "RE-002-AM1_First_Amendment_Warehouse_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-002-AM2",
+    "file_name": "RE-002-AM2_Second_Amendment_Warehouse_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-002-CPI-NOTICE",
+    "file_name": "RE-002-CPI-NOTICE_Annual_Rent_Adjustment_Notice_Year3.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-002-DUP",
+    "file_name": "RE-002-DUP_Warehouse_Lease_Ohio_v2_signed.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "SVC-003",
+    "file_name": "SVC-003_DataCenter_Colocation_Hosting_MSA.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "SVC-004",
+    "file_name": "SVC-004_Dedicated_Fleet_Transportation_Services_Agreement.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "SLB-005",
+    "file_name": "SLB-005_Sale_and_Leaseback_Manufacturing_Facility_TX.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "SLB-006",
+    "file_name": "SLB-006_Sale_and_Leaseback_Equipment.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-007",
+    "file_name": "RE-007_Toronto_Office_Floor_Head_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-007-SUBLEASE",
+    "file_name": "RE-007-SUBLEASE_Sublease_Agreement_Toronto_Half_Floor.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RP-008",
+    "file_name": "RP-008_Executive_Parking_Facility_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "FL-009",
+    "file_name": "FL-009_Corporate_Fleet_Master_Lease_Agreement.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "KIOSK-010",
+    "file_name": "KIOSK-010_Retail_Kiosk_Lease_Northgate_Mall_SCAN.pdf",
+    "page_count": 1,
+    "extraction_method": "failed",
+    "ocr_confidence": null,
+    "needs_manual_rekey": true,
+    "error": "Unable to get page count. Is poppler installed and in PATH?"
+  },
+  {
+    "contract_id": "KIOSK-011",
+    "file_name": "KIOSK-011_Retail_Kiosk_Lease_Southridge_Mall.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-012",
+    "file_name": "RE-012_Corporate_Campus_Lease_Bundled_FM_Services.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RE-013",
+    "file_name": "RE-013_Regional_Branch_Lease_Bundled_IT_Services.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "EQ-014",
+    "file_name": "EQ-014_Manufacturing_Equipment_Lease_Germany.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "EQ-015",
+    "file_name": "EQ-015_Specialized_Manufacturing_Equipment_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "VEH-016",
+    "file_name": "VEH-016_Nonpublic_Subsidiary_Vehicle_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "TS-017",
+    "file_name": "TS-017_Trade_Show_Booth_License_Agreement.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "EQ-018",
+    "file_name": "EQ-018_Office_Printer_Fleet_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RETAIL-019",
+    "file_name": "RETAIL-019_Flagship_Store_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "RETAIL-019-EVENT",
+    "file_name": "RETAIL-019-EVENT_Subsequent_Event_Memo.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  },
+  {
+    "contract_id": "AMEND-ORPHAN",
+    "file_name": "AMEND-ORPHAN_Amendment_to_Lease.pdf",
+    "page_count": 1,
+    "extraction_method": "text_layer",
+    "ocr_confidence": null,
+    "needs_manual_rekey": false,
+    "error": null
+  }
+]

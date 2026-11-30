@@ -1,0 +1,97 @@
+{
+  "contract_id": "RE-002-AM1",
+  "file_name": "RE-002-AM1_First_Amendment_Warehouse_Lease.pdf",
+  "base_contract_id": "RE-002",
+  "counterparty": "Heartland Logistics Realty LLC",
+  "asset_description": {
+    "value": null,
+    "confidence": "not_found",
+    "source_ref": null
+  },
+  "legal_entity": "Solstice Industrial Group Inc.",
+  "functional_currency": "USD",
+  "related_party": {
+    "is_related_party": false,
+    "relationship": null,
+    "priced_at_market": null
+  },
+  "commencement_date": null,
+  "expiry_date": null,
+  "base_term_months": null,
+  "status_as_filed": "active",
+  "status_conflict_flag": false,
+  "is_embedded_lease_candidate": false,
+  "embedded_lease_screen": null,
+  "modification_test": {
+    "is_amendment": true,
+    "base_contract_id": "RE-002",
+    "base_contract_resolved": true,
+    "effective_date": "2024-05-01",
+    "priced_at_standalone_price": false,
+    "grants_additional_right_of_use": true,
+    "reasoning": "The expansion space's negotiated rent ($6,600/mo) is materially below the parties' own stated standalone market rate for that space ($11,000/mo) -- priced below standalone selling price, so this is a modification of the existing lease, not a separate contract, per ASC 842-10-25-8.",
+    "conclusion": "modification",
+    "revised_expiry_date": "2030-12-31",
+    "revised_total_monthly_payment": {
+      "amount": 54000.0,
+      "currency": "USD",
+      "is_thousands": false
+    },
+    "new_discount_rate": null
+  },
+  "sale_leaseback": null,
+  "sublease": {
+    "is_sublease_of_head_lease": false,
+    "head_lease_contract_id": null,
+    "has_sublease_out": false,
+    "sublease_contract_id": null,
+    "sublease_classification": null
+  },
+  "component_allocation": {
+    "is_bundled": false,
+    "combine_election_made": false,
+    "lease_component_ssp": null,
+    "nonlease_component_ssp": null,
+    "allocation_basis": null,
+    "ssp_data_available": true
+  },
+  "base_payment": null,
+  "payment_frequency": "monthly",
+  "escalation": {
+    "kind": "none",
+    "fixed_rate": null,
+    "index_name": null,
+    "index_floor": null,
+    "index_cap": null
+  },
+  "variable_payment_basis": null,
+  "options": [],
+  "residual_value_guarantee": null,
+  "initial_direct_costs": null,
+  "incentives": null,
+  "restoration_obligation": null,
+  "discount_rate": {
+    "tier": "ibr",
+    "rate": null,
+    "implicit_rate_determinable": false,
+    "reasoning": "Reassessed at the modification's effective date; same IBR band applies (5-10yr USD)."
+  },
+  "fx": null,
+  "classification_inputs": {
+    "ownership_transfers": null,
+    "purchase_option_reasonably_certain": null,
+    "lease_term_major_part_of_economic_life": null,
+    "pv_substantially_all_fair_value": null,
+    "asset_specialized_no_alternative_use": null
+  },
+  "short_term_candidate": false,
+  "low_value_candidate": false,
+  "low_value_asset_value": null,
+  "reassessment_events": [],
+  "index_reset_events": [],
+  "structural_flags": [],
+  "judgment_flags": [],
+  "exclude_from_amortization": false,
+  "exclusion_reason": null,
+  "extraction_notes": "revised_total_monthly_payment is an approximation of the combined base+expansion rent at the modification date for this scaffold; a production pass should carry forward the exact escalated base rent plus the $6,600 expansion rent."
+}

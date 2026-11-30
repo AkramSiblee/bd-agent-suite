@@ -1,0 +1,79 @@
+# Official sources /update-knowledge checks on every run. Add your national standard setter and
+# regulator here (e.g. FRC for ISA (UK), CPA Canada AASB / PSAB for CAS and PSAS).
+# Bangladesh (country BD) is this edition's primary jurisdiction; its sources are listed first under national.
+# Only official or standard-setter sources count as verification; firm and press summaries can
+# point to a change but the register cites the official page.
+auditing:
+  - name: IAASB - news and final pronouncements
+    url: https://www.iaasb.org/news-events
+    covers: [ISA 315, ISA 240, ISA 570, ISA 500, ISA 505, ISA 530, ISA 550, ISA 600]
+  - name: IAASB - projects in progress
+    url: https://www.iaasb.org/latest-our-projects
+    covers: [ISA 500, ISA 505, ISA 501]
+  - name: PCAOB - standards and rulemaking
+    url: https://pcaobus.org/oversight/standards
+    covers: [AS 2401, AS 2310, QC 1000]
+  - name: PCAOB - inspection observations (themes to watch)
+    url: https://pcaobus.org/oversight/inspections
+    covers: [inspection themes]
+reporting:
+  - name: IFRS Foundation - news and work plan
+    url: https://www.ifrs.org/news-and-events/
+    covers: [IFRS 15, IFRS 16, IFRS 18, IFRS 9]
+  - name: FASB - issued Accounting Standards Updates
+    url: https://www.fasb.org/standards/accounting-standards-updates
+    covers: [ASC 606, ASC 842]
+  - name: FRAS Canada - PSAB (public sector)
+    url: https://www.frascanada.ca/en/public-sector
+    covers: [PS 1202, PS 3410, PS 3430, Conceptual Framework]
+# National variants. All are checked every run; each engagement chooses its own jurisdiction in
+# Engagement_Settings.xlsx (Country, Auditing standards, Local standards name, Accounting framework).
+national:
+  - name: Financial Reporting Council (FRC) Bangladesh - standards adoption, PIE rules, notices
+    country: BD
+    url: https://frc.gov.bd/
+    covers: [IFRS as adopted in Bangladesh, ISA as adopted in Bangladesh, Financial Reporting Act 2015]
+  - name: ICAB - Institute of Chartered Accountants of Bangladesh (standards, DVS)
+    country: BD
+    url: https://www.icab.org.bd/
+    covers: [ISA adoption, IFRS adoption, Document Verification System]
+  - name: BSEC - Bangladesh Securities and Exchange Commission
+    country: BD
+    url: https://sec.gov.bd/
+    covers: [Corporate Governance Code, listed-company financial reporting rules]
+  - name: Bangladesh Bank - circulars (BRPD, DFIM)
+    country: BD
+    url: https://www.bb.org.bd/
+    covers: [bank and finance company reporting formats, provisioning]
+  - name: National Board of Revenue (NBR)
+    country: BD
+    url: https://nbr.gov.bd/
+    covers: [Income Tax Act 2023, VAT and Supplementary Duty Act 2012, Finance Act changes]
+  - name: Laws of Bangladesh (Legislative and Parliamentary Affairs Division)
+    country: BD
+    url: http://bdlaws.minlaw.gov.bd/
+    covers: [Companies Act 1994, Financial Reporting Act 2015, Bangladesh Labour Act 2006]
+  - name: Ministry of Public Administration - annual public holiday notification
+    country: BD
+    url: https://mopa.gov.bd/
+    covers: [BD public holidays]
+  - name: FRAS Canada - AASB (Canadian Auditing Standards)
+    country: CA
+    url: https://www.frascanada.ca/en/aasb
+    covers: [CAS 240, CAS 315, CAS 570, CAS 505, CAS 500]
+  - name: FRAS Canada - AcSB (IFRS as adopted in Canada, ASPE)
+    country: CA
+    url: https://www.frascanada.ca/en/acsb
+    covers: [ASPE, IFRS in Canada]
+  - name: CPAB - Canadian Public Accountability Board (inspection themes)
+    country: CA
+    url: https://cpab-ccrc.ca/
+    covers: [inspection themes]
+  - name: FRC - ISAs (UK) and UK GAAP
+    country: GB
+    url: https://www.frc.org.uk/
+    covers: [ISA (UK) 240, ISA (UK) 315, ISA (UK) 570, FRS 102, Audit Quality Review themes]
+  - name: AICPA - Auditing Standards Board (US non-issuers)
+    country: US
+    url: https://www.aicpa-cima.com/resources/landing/auditing-standards-board-asb
+    covers: [AU-C 240, AU-C 315, AU-C 570, AU-C 505]

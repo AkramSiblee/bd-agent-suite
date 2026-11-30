@@ -1,0 +1,106 @@
+ENGAGEMENT FOLDER GUIDE
+==============================================================================
+
+Input   - put the client's documents here, in the folder for each area of work.
+          Excel, Word, PDF, PowerPoint, CSV and text files only.
+Output  - the finished workpapers and reports appear here after each run.
+          Don't edit them by hand; re-run instead, so the run record stays true.
+Working - files the suite and Claude exchange while working. Leave it alone.
+
+Every file in Input is recorded (with a fingerprint) in Output/00_Suite_Index/Suite_Index.xlsx
+on every run, so the audit file shows exactly which version of each document was used.
+
+==============================================================================
+01_Risk_Assessment  -  Risk Assessment Memo (ISA 315)
+==============================================================================
+Put in Input/01_Risk_Assessment:
+  the risk assessment input package (.xlsx), engagement team discussion minutes (mandatory), prior-year audit file extract, and where applicable SOC 1 / specialist reports (.docx/.pdf).
+  Send the client the blank input workbook: templates/01_Risk_Assessment/Risk_Assessment_Input_Package.xlsx (its Documents Checklist tab lists everything else to collect).
+How it is done:
+  Drafted with Claude: /generate-risk-memo (or /run-engagement).
+You get in Output/01_Risk_Assessment:
+  Risk Assessment Memo (.docx/.pdf) and Risk Matrix (.xlsx).
+
+==============================================================================
+02_Fraud_Brainstorming  -  Fraud Risk Brainstorming (ISA 240)
+==============================================================================
+Put in Input/02_Fraud_Brainstorming:
+  the fraud brainstorming input workbook (.xlsx: engagement metadata, team & components, session log, fraud / whistleblower logs, prior-year memo excerpt) and every session-notes / component .docx it lists.
+  Start from the blank workbook: templates/02_Fraud_Brainstorming/Fraud_Brainstorming_Input_Package.xlsx (the team completes most of it; the client supplies the fraud-incident and hotline logs).
+How it is done:
+  Topic-coverage judgment with Claude (fraud-risk-brainstorming-documenter skill), then the engine exports.
+You get in Output/02_Fraud_Brainstorming:
+  Fraud Brainstorming Memo (.docx), Fraud Risk Register and Escalation Log (.xlsx), pre-session checklists (.docx), handoff files for the JE and risk-memo modules.
+
+==============================================================================
+03_PBC_Requests  -  PBC List & Client Chase
+==============================================================================
+Put in Input/03_PBC_Requests:
+  audit_programs/ (.docx/.pdf audit programs), engagement_setup/Engagement_Setup_Package.xlsx, fieldwork/ (sample request workbooks), submissions/Submission_Log.xlsx (what the client sent).
+  Keep these sub-folders: audit_programs/ (your audit programs), engagement_setup/ (the setup workbook), fieldwork/ (sample requests), submissions/ (Submission_Log.xlsx: what the client sent and when). Blank templates for all three workbooks: templates/03_PBC_Requests/. Audit programs are your own (.docx/.xlsx/.pdf), named after the entity.
+How it is done:
+  The engine works out statuses and who to chase; Claude drafts the letters with /run-pbc-chase (drafts only - nothing is ever sent).
+You get in Output/03_PBC_Requests:
+  Master_Tracker.xlsx (every PBC item and its status, review queue, chase log), PBC_Dashboard.xlsx (progress, overdue by materiality, vendor and disputed lanes) and Chase_Letters_<date>.docx (draft letters for the team to send).
+
+==============================================================================
+04_Confirmations  -  External Confirmations
+==============================================================================
+Put in Input/04_Confirmations:
+  the confirmation input workbook (.xlsx: engagement setup, bank/AR/legal/intercompany populations, GL extract, related-party list, FX rates) and optionally the team's response log (.csv/.xlsx).
+  Blank templates: templates/04_Confirmations/ (the input package and the Response Log). Keep the Response Log here as replies arrive - any file with 'response' in its name is picked up.
+How it is done:
+  Fully run by the engine (draft-only; no email is ever sent).
+You get in Output/04_Confirmations:
+  <Engagement>_Confirmation_Workpaper.xlsx (trackers, reconciliation to GL, exception schedule, chase log), Confirmation_Letters_<date>.docx (every request drafted - print on the client's letterhead, sign, send) and Confirmation_Reminders_<date>.docx when reminders are due.
+
+==============================================================================
+05_Leases  -  Lease Abstraction (IFRS 16 / ASC 842)
+==============================================================================
+Put in Input/05_Leases:
+  contracts/ (every lease, amendment and notice as PDF) and the ancillary workbook (.xlsx: population listing, IBR table, FX rates, SSP data, related parties, materiality, optional client schedule).
+  Keep the PDFs in a contracts/ sub-folder; the ancillary .xlsx sits directly in this folder.
+How it is done:
+  Contracts are read with Claude first (lease-contract-abstraction skill), then the engine recalculates.
+You get in Output/05_Leases:
+  Lease_Findings_Report.docx (summary, lease-by-lease results, key judgments, items held back, comparison with the client's schedule, decisions needed, basis) and Lease_Abstraction_Output.xlsx (abstraction, discount rates, classification, amortisation schedules, reconciliation to the client's schedule).
+
+==============================================================================
+06_Revenue_Contracts  -  Revenue Contract Review (IFRS 15 / ASC 606)
+==============================================================================
+Put in Input/06_Revenue_Contracts:
+  one sub-folder per customer contract package (master agreement, order forms, amendments, side letters) as .docx/.pdf/.txt.
+  Make one sub-folder per customer contract package, e.g. 06_Revenue_Contracts/Acme_SaaS_2026/. Never put answer keys or QA notes here - everything in this folder is treated as contract evidence.
+How it is done:
+  Reviewed with Claude: /review-contract <package folder> or /review-portfolio.
+You get in Output/06_Revenue_Contracts:
+  Revenue_Findings_Summary.docx (all packages: summary, contract-by-contract results, red flags, items escalated, open items, basis); per contract package: <package>-memo.docx and .pdf, <package>-workbook.xlsx; portfolio roll-up (.xlsx/.pdf).
+
+==============================================================================
+07_JE_Testing  -  JE Testing & Anomaly Screener (15 rules)
+==============================================================================
+Put in Input/07_JE_Testing:
+  one GL journal export (.xlsx/.csv; reference sheets such as Chart_of_Accounts, Preparer_Roster, Approval_Limits in the same workbook).
+  Blank template: templates/07_JE_Testing/JE_Testing_Input_Template.xlsx (or save the client's own GL export here - headers are detected). Team settings for this area (column mapping, materiality, known SoD limitations, related-party list, restricted accounts) are kept in Working/07_JE_Testing/engagement_config.yaml, not here.
+How it is done:
+  Fully run by the engine (je-testing-screener skill explains and tunes it).
+You get in Output/07_JE_Testing:
+  JE_Testing_Summary_Report.docx (population, entries selected for review, results by rule, patterns, tests not performed, next steps, basis) and flagged_jes_workpaper.xlsx (flags, scores, review selection, population summary, rule configuration used).
+
+==============================================================================
+08_Audit_Prep_Binder  -  Audit Prep & Evidence Binder
+==============================================================================
+Put in Input/08_Audit_Prep_Binder:
+  Engagement_Settings.xlsx (blank template in templates/08_Audit_Prep_Binder/), A1/A2 trial balance + GL detail, A3 sub-ledgers, optional A5 prior-year, A6 confirmations, A7 access log, and the PBC request list.
+  Blank templates: templates/08_Audit_Prep_Binder/ (Engagement_Settings.xlsx and the A1-A7 data workbooks). The team's approvals of tie-out breaks are kept in Working/08_Audit_Prep_Binder, not here.
+How it is done:
+  Fully run by the engine; a tie-out break halts it until the team decides (approvals in Working/08).
+You get in Output/08_Audit_Prep_Binder:
+  Audit_Evidence_Binder.xlsx (indexed binder with Run Manifest) and the Findings Summary (.docx/.pdf); if the tie-out check halts the run, Binder_Halt_Report.docx explains the break and how to proceed.
+
+==============================================================================
+00_Suite_Index  -  Engagement index
+==============================================================================
+You get in Output/00_Suite_Index:
+  Suite_Index.xlsx: every area's status, what is waiting and on whom, links to the
+  outputs, the run log and the register of every input document.
