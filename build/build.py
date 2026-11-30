@@ -7,7 +7,8 @@
   python build/build.py bd-suite              refresh only the hub (also done after every agent build)
 
 For each agent it:
-  1. takes the files committed in the source repo (git ls-files), so local client files, caches and secrets never ship;
+  1. takes the files committed in the source repo, as committed at HEAD (git ls-files + git cat-file), so local client
+     files, caches, secrets and working-copy line-ending changes never ship;
   2. drops the agent's `exclude` patterns (publisher-only tools, internal research notes);
   3. applies `replace`, `strip_sections` and `append` edits, then copies the plugin's own `overrides/` on top;
   4. writes plugins/<agent>/payload/ and payload-manifest.json (sha256 per file);
@@ -51,6 +52,23 @@ def L(path):
 def git_files(src):
     out = subprocess.run(["git", "-C", str(src), "ls-files", "-z"], capture_output=True, check=True).stdout
     return [f for f in out.decode("utf-8").split("\0") if f]
+
+
+def committed(src, files):
+    """{path: bytes} of each file as committed at HEAD (one git cat-file process for all files)."""
+    proc = subprocess.run(["git", "-C", str(src), "cat-file", "--batch"], capture_output=True, check=True,
+                          input="".join(f"HEAD:{f}\n" for f in files).encode("utf-8"))
+    out, i, blobs = proc.stdout, 0, {}
+    for f in files:
+        end = out.index(b"\n", i)
+        header = out[i:end].split()
+        i = end + 1
+        if len(header) < 3 or header[1] != b"blob":      # missing, or a submodule / symlink entry: skip
+            continue
+        size = int(header[2])
+        blobs[f] = out[i:i + size]
+        i += size + 1                                     # the blob is followed by one newline
+    return blobs
 
 
 def dirty(src, files):
@@ -158,10 +176,10 @@ def build(name, check=False, allow_dirty=False):
     if d and not allow_dirty:
         raise SystemExit(f"{src.name} has uncommitted changes to shipped files: {', '.join(d[:8])}. Commit first (or --allow-dirty).")
     content = {}
+    blobs = committed(src, files)  # committed bytes, not the working copy (checkouts may rewrite line endings)
     for rel in files:
-        p = src / rel
-        if p.is_file():
-            content[rel] = transform(rel, p.read_bytes(), acfg)
+        if rel in blobs:
+            content[rel] = transform(rel, blobs[rel], acfg)
             if any(fnmatch.fnmatch(rel, g) for g in acfg.get("licence_check", [])):
                 content[rel] = inject_licence(content[rel].decode("utf-8"), name).encode("utf-8")
     over = plugin / "overrides"
