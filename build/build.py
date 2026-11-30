@@ -87,14 +87,18 @@ def transform(rel, data, acfg):
         text = data.decode("utf-8")
     except UnicodeDecodeError:
         return data
+    crlf = "\r\n" in text  # working copy checked out with Windows line endings: match rules in that form
     for a, b, required in rules:
+        if crlf and "\n" in a and a not in text:
+            a, b = a.replace("\n", "\r\n"), b.replace("\n", "\r\n")
         if required and a not in text:
             raise SystemExit(f"replace: text not found in {rel}: {a[:60]!r}")
         text = text.replace(a, b)
     for h in strips:
         text = strip_section(text, h)
     if extra:
-        text = text.rstrip("\n") + "\n" + extra
+        nl = "\r\n" if crlf else "\n"
+        text = text.rstrip("\r\n") + nl + extra.replace("\n", nl)
     return text.encode("utf-8")
 
 

@@ -1,0 +1,340 @@
+{
+ "id": "pharmaceuticals",
+ "name": "Pharmaceuticals",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh pharmaceuticals: market size, leaders, exports and policy",
+ "question": "How big is Bangladesh's pharmaceutical market, who leads it, and what are the export prospects and risks?",
+ "scope": {
+  "sector": "Pharmaceuticals",
+  "definition": "domestic finished-formulation market (IQVIA) and exports (EPB)",
+  "period": "FY2021-FY2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Export Promotion Bureau",
+   "title": "Export statistics FY2024-25 (annual: commodity groups FY2021-FY2025, destinations, targets vs actual)",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-epb/2026/6/ee66f3c3-4c91-403c-853e-9e68158df5a8.pdf",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "Square Pharmaceuticals PLC",
+   "title": "Annual Report 2024-25 (directors' report: pharmaceutical sector overview, IQVIA market data, market share)",
+   "url": "https://www.squarepharma.com.bd/PDF_for_Web_AR_25_SPL.pdf",
+   "date": "2025",
+   "accessed": "2026-11-23",
+   "quality": "filing",
+   "id": "S2"
+  },
+  {
+   "publisher": "BRAC EPL Stock Brokerage",
+   "title": "Square Pharmaceuticals equity note (IQVIA FY2025 market shares)",
+   "url": "https://www.bracepl.com/investments/public/assets/research-new/1779530184-squrpharma_equity_note-final.pdf",
+   "date": "2026",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "The domestic pharmaceutical market reached US$3.37 billion (IQVIA, moving annual total to Q2 2025), growing 12.4% year on year.",
+   "subject": "domestic pharma market",
+   "value": 3.37,
+   "unit": "USD billion",
+   "year": "2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "IQVIA put the market at about Tk 6,434 crore for Square's sales at a 17.4% share in FY2025 (BRAC EPL), implying a market of roughly Tk 37,000 crore (firm's arithmetic).",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "share",
+   "claim": "Square Pharmaceuticals had about 17.41% of the domestic market in FY2024-25 (its annual report), the leader.",
+   "subject": "Square market share",
+   "value": 17.41,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "share",
+   "claim": "Incepta held 12.8% and Beximco 9.6% (IQVIA FY2025, via BRAC EPL); the top three hold about 40%.",
+   "subject": "Incepta market share",
+   "value": 12.8,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "size",
+   "claim": "Local manufacturers meet about 98% of national medicine demand (BIDA, 2024, as cited by Square).",
+   "subject": "local share of medicine demand",
+   "value": 98,
+   "unit": "%",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "segments",
+   "claim": "Pharmaceutical exports were $213.16 million in FY2024-25, up 3.74% (FY2020-21: $169.02 million).",
+   "subject": "pharmaceutical exports",
+   "value": 213.16,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23",
+   "note": "EPB: goods exports, million US$, fiscal years July-June."
+  },
+  {
+   "id": "F7",
+   "dimension": "value_chain",
+   "claim": "The industry imports nearly 90% of its APIs and raw materials, mostly from India and China, exposing it to supply disruptions and the taka.",
+   "subject": "API import dependence",
+   "value": 90,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "regulation",
+   "claim": "As an LDC, Bangladesh benefits from the WTO TRIPS patent exemption for pharmaceuticals until 2033; LDC graduation (2026) will phase out some flexibilities.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "incentives",
+   "claim": "An API industrial park at Munshiganj is meant to reduce import dependence; the sector benefits from a 10-year tax holiday for export-oriented production (BRAC EPL).",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "challenges",
+   "claim": "Inflation and taka depreciation raise costs: Square's cost of goods rose from 48.6% to 52.1% of revenue (BRAC EPL).",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "demand",
+   "claim": "Rising incomes, health awareness and chronic disease (diabetes, cardiovascular) drive demand.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "prospects",
+   "claim": "The domestic market is projected to exceed Tk 1 trillion within this decade (Square's outlook).",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Pharmaceutical market shares, FY2025 (IQVIA)",
+   "metric": "sales",
+   "year": "FY2025",
+   "unit": "share of domestic market",
+   "rows": [
+    {
+     "company": "Square",
+     "share": 0.174,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Incepta",
+     "share": 0.128,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Beximco",
+     "share": 0.096,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Others (remainder, firm's arithmetic)",
+     "share": 0.602,
+     "sources": [
+      "S3"
+     ]
+    }
+   ]
+  }
+ ],
+ "regulations": [
+  {
+   "instrument": "WTO TRIPS pharmaceutical exemption for LDCs",
+   "issuer": "WTO",
+   "date": "to 2033",
+   "effect": "local firms may make patented generics; phases out after LDC graduation",
+   "applies_to": "pharmaceutical manufacturers",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "incentives": [
+  {
+   "incentive": "Tax holiday for export-oriented pharmaceuticals; API park",
+   "legal_basis": "reported by BRAC EPL and Square; ITA 2023 / SRO text not read",
+   "conditions": "not confirmed",
+   "value": "10-year tax holiday (reported)",
+   "sources": [
+    "S3",
+    "S2"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Domestic market growth towards Tk 1 trillion this decade.",
+   "findings": [
+    "F1",
+    "F12"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "API import dependence and costs; LDC graduation.",
+   "findings": [
+    "F7",
+    "F8",
+    "F10"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "API production and exports.",
+   "findings": [
+    "F6",
+    "F9"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "DGDA (Directorate General of Drug Administration) data on manufacturers, registered products and price controls were not read.",
+  "The legal basis of the tax holiday and API-park incentives (ITA 2023, SROs) was not read.",
+  "The Drugs and Cosmetics Act 2023 and essential-drug price controls were not read.",
+  "Opportunities: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "The domestic market is about $3.4 billion and growing about 12% a year; local firms meet about 98% of demand.",
+  "Square leads with about 17.4%, then Incepta (12.8%) and Beximco (9.6%).",
+  "Exports are small ($213 million, FY2025); about 90% of APIs are imported; the TRIPS waiver runs to 2033 but LDC graduation will tighten patent rules."
+ ],
+ "source_map": [
+  {
+   "name": "Export Promotion Bureau export statistics",
+   "what": "exports by commodity, destination, targets",
+   "quality": "official",
+   "access": "epb.gov.bd (annual PDF on government object storage)",
+   "used": true
+  },
+  {
+   "name": "NBR customs tariff, ITA 2023",
+   "what": "duties on inputs, tax holidays, export tax rates",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  },
+  {
+   "name": "IQVIA quarterly market data",
+   "what": "market size and company shares",
+   "quality": "secondary",
+   "access": "subscription; quoted in listed companies' reports and brokerage notes",
+   "used": false
+  },
+  {
+   "name": "Listed pharma filings",
+   "what": "market share, industry outlook: Square, Beximco, Renata, ACI, Ibn Sina",
+   "quality": "filing",
+   "access": "company websites; DSE",
+   "used": true
+  },
+  {
+   "name": "DGDA",
+   "what": "licensed manufacturers, product registration, price controls",
+   "quality": "official",
+   "access": "dgda.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Brokerage research",
+   "what": "IQVIA-based shares, margins",
+   "quality": "research",
+   "access": "BRAC EPL, IDLC, LankaBangla PDFs",
+   "used": true
+  }
+ ]
+}

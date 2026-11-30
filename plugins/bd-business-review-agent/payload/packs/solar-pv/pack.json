@@ -1,0 +1,65 @@
+{
+  "id": "solar-pv",
+  "name": "Solar PV project (project finance)",
+  "version": "1.0",
+  "owner_module": "Plan",
+  "description": "Utility-scale or commercial solar project from construction through operations. Generation = MW x hours x capacity factor x seasonality x availability, degrading each year; revenue at a contracted (PPA) price then a merchant price. Capex in Third Schedule class PM (plant and machinery, reducing balance). Income from the supply of power is tax-exempt for self-financed solar projects from 1 July 2026 to 30 June 2035 (SRO 211/2026, with net-metering approval and a PPA; share from the tax table when solar_exemption_eligible = yes), and turnover tax is relieved in proportion. Monthly periods across the project life; valued with project and equity IRR, NPV and LCOE (Value module, approach 'project').",
+
+  "drivers": {
+    "capacity_mw":          {"label": "Installed capacity (MW AC)", "unit": "MW", "fmt": "ratio"},
+    "capacity_factor":      {"label": "Net capacity factor (annual average)", "unit": "rate", "fmt": "pct"},
+    "availability":         {"label": "Plant availability", "unit": "rate", "fmt": "pct"},
+    "degradation":          {"label": "Annual module degradation", "unit": "rate", "fmt": "pct"},
+    "hours_per_month":      {"label": "Hours per month (8,760 / 12)", "unit": "hours", "fmt": "count"},
+    "operating":            {"label": "Operating flag (1 from commercial operation date, 0 during construction / after life)", "unit": "flag", "fmt": "count"},
+    "ppa_price":            {"label": "Energy tariff per MWh (PPA, then merchant)", "unit": "CCY/MWh", "fmt": "money2"},
+    "price_escalator":      {"label": "Annual price escalator", "unit": "rate", "fmt": "pct"},
+    "om_cost_per_mw_year":  {"label": "Operations and maintenance cost per MW per year", "unit": "CCY", "fmt": "money"},
+    "opex_escalator":       {"label": "Annual cost escalator", "unit": "rate", "fmt": "pct"},
+    "land_lease":           {"label": "Land lease per month", "unit": "CCY", "fmt": "money"},
+    "insurance":            {"label": "Insurance per month", "unit": "CCY", "fmt": "money"},
+    "property_tax":         {"label": "Land development tax and local holding tax per month", "unit": "CCY", "fmt": "money"},
+    "asset_mgmt":           {"label": "Asset management and administration per month", "unit": "CCY", "fmt": "money"},
+    "construction_capex":   {"label": "Construction capex per month (Third Schedule PM, 10%)", "unit": "CCY", "fmt": "money"},
+    "seasonality":          {"label": "Monthly solar resource index (1.00 = average month)", "unit": "index", "fmt": "ratio"}
+  },
+
+  "tax_drivers": {
+    "tax_exempt_share": {"item": "income_exemption", "key": "solar_power_project", "jurisdiction": "BD",
+                         "setup_flag": "solar_exemption_eligible", "field_if_yes": "exempt_share",
+                         "label": "Solar power project income exemption (tax table, by date; 0 if not eligible)"}
+  },
+
+  "lines": [
+    {"name": "op_months",      "label": "Months in operation (cumulative)", "expr": "op_months[-1] + operating", "section": "Generation", "kind": "point", "fmt": "count"},
+    {"name": "age_years",      "label": "Operating age (years)",            "expr": "MAX(0, op_months - 1) / ppy", "section": "Generation", "kind": "point", "fmt": "ratio"},
+    {"name": "deg_factor",     "label": "Degradation factor",               "expr": "(1 - degradation) ^ age_years", "section": "Generation", "kind": "point", "fmt": "ratio"},
+    {"name": "price_factor",   "label": "Price escalation factor",          "expr": "(1 + price_escalator) ^ age_years", "section": "Generation", "kind": "point", "fmt": "ratio"},
+    {"name": "cost_factor",    "label": "Cost escalation factor",           "expr": "(1 + opex_escalator) ^ age_years", "section": "Generation", "kind": "point", "fmt": "ratio"},
+    {"name": "generation_mwh", "label": "Net generation (MWh)",             "expr": "capacity_mw * hours_per_month * capacity_factor * seasonality * availability * operating * deg_factor", "section": "Generation", "kind": "flow", "fmt": "count"},
+    {"name": "revenue",        "label": "Energy revenue",                   "expr": "generation_mwh * ppa_price * price_factor", "section": "Revenue", "kind": "flow", "bold": true},
+    {"name": "om",             "label": "Operations and maintenance",       "expr": "capacity_mw * om_cost_per_mw_year / ppy * operating * cost_factor", "section": "Cost of operations", "kind": "flow"},
+    {"name": "cogs",           "label": "Cost of operations",               "expr": "om", "section": "Cost of operations", "kind": "flow", "bold": true},
+    {"name": "site_costs",     "label": "Land, insurance, property tax and asset management", "expr": "(land_lease + insurance + property_tax + asset_mgmt) * cost_factor", "section": "Operating expenses", "kind": "flow"},
+    {"name": "opex",           "label": "Operating expenses",               "expr": "site_costs", "section": "Operating expenses", "kind": "flow", "bold": true}
+  ],
+
+  "map": {"revenue": "revenue", "cogs": "cogs", "opex": "opex", "ar_base": "revenue", "inventory_base": "cogs", "ap_base": "cogs",
+          "recv_out": "0"},
+
+  "capex": {
+    "PM": {"expr": "construction_capex",
+           "label": "Solar generating plant and equipment (class PM)", "book_life_years": 25}
+  },
+
+  "kpis": [
+    {"name": "kpi_ebitda_margin", "label": "EBITDA margin", "expr": "SAFEDIV(ebitda, revenue)", "fmt": "pct"},
+    {"name": "kpi_price_mwh",     "label": "Average realized price per MWh", "expr": "SAFEDIV(revenue, generation_mwh)", "fmt": "money2"}
+  ],
+
+  "budget_map": {
+    "Revenue":  {"code": "PLAN-REV", "name": "Energy revenue (Plan)", "lines": ["revenue"]},
+    "COGS":     {"code": "PLAN-COGS", "name": "Operations and maintenance (Plan)", "lines": ["cogs"]},
+    "OpEx-G&A": {"code": "PLAN-GA", "name": "Site costs and depreciation (Plan)", "lines": ["site_costs", "depreciation"]}
+  }
+}

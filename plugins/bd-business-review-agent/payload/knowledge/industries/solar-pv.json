@@ -1,0 +1,328 @@
+{
+ "id": "solar-pv",
+ "name": "Solar power",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh solar power: capacity, pipeline, rules, costs and incentives",
+ "question": "How much solar does Bangladesh have, what is in the pipeline, what does it cost and which rules and incentives apply?",
+ "scope": {
+  "sector": "Solar power",
+  "definition": "on-grid utility-scale and rooftop (net-metered), off-grid solar home systems",
+  "geography": "Bangladesh",
+  "period": "2019-2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Centre for Policy Dialogue",
+   "title": "Renewable Energy in the National Budget 2026-27: Overshadowed by Fossil Fuels? (presentation; data from SREDA, NBR tariff, government decisions)",
+   "url": "https://cpd.org.bd/resources/2026/05/PPT_Renewable-Energy-in-the-National-Budget-2026-27.pdf",
+   "date": "2026-05",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S1"
+  },
+  {
+   "publisher": "Bangladesh Power Development Board",
+   "title": "Key statistics: present installed generation capacity as on 31 October 2026; maximum demand served",
+   "url": "https://bpdb.gov.bd/pages/static-pages/6922db6e933eb65569e0a1bc",
+   "date": "2026-11-18",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S2"
+  },
+  {
+   "publisher": "The Daily Star",
+   "title": "Why solar power should not be Bangladesh's next expensive mistake (opinion, Change Initiative; cites SREDA database and NBR)",
+   "url": "https://www.thedailystar.net/slow-reads/big-picture/news/solar-power-should-not-become-bangladeshs-next-expensive-mistake-4214146",
+   "date": "2026-07-02",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Installed solar capacity was 1,452 MW on 11 May 2026 (1,075 MW on-grid, 377 MW off-grid), out of 1,745 MW of renewables (SREDA data).",
+   "subject": "solar installed capacity",
+   "value": 1452.16,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "A mid-2026 article citing SREDA puts solar at about 1,504 MW and renewables at about 1,797 MW.",
+   "subject": "solar installed capacity (press)",
+   "value": 1504,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "segments",
+   "claim": "Net-metered rooftop solar reached 262 MWp in 2026, growing at a compound 59.8% a year since 2019, with very uneven annual growth (102% in 2021, 85% in 2025).",
+   "subject": "net-metered rooftop solar",
+   "value": 262,
+   "unit": "MWp",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "size",
+   "claim": "BPDB counts 865 MW of off-grid renewable capacity outside the grid total.",
+   "subject": "off-grid renewable capacity",
+   "value": 865,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "share",
+   "claim": "Private IPPs dominate the pipeline: 69% of the 321 MW under construction and 99.7% of the 5,254 MW in tendering or planning; 168 MW was completed in FY2024-25.",
+   "subject": "IPP share of solar under construction",
+   "value": 69,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "value_chain",
+   "claim": "Twelve plants (918 MW) awarded by competitive bidding came in below Tk 10/kWh, saving an estimated Tk 1,169 crore a year.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "challenges",
+   "claim": "Earlier solar tariffs averaged about USD 0.155/kWh for plants commissioned in 2022-23, against USD 0.053 in India and USD 0.084 in Vietnam (Change Initiative analysis).",
+   "subject": "average solar tariff 2022-23",
+   "value": 0.155,
+   "unit": "USD per kWh",
+   "year": "2023",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "challenges",
+   "claim": "Import taxes add to cost: total tax incidence is about 28.7% on PV modules and inverters, 27.5% on cells and 61.8% on lithium-ion batteries (NBR tariff FY2025-26).",
+   "subject": "total tax incidence on PV modules",
+   "value": 28.73,
+   "unit": "%",
+   "year": "FY2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "regulation",
+   "claim": "The Renewable Energy Policy 2025 (adopted June 2025) replaced the 2008 policy, opening generation to residential, commercial and industrial users and sales under net metering.",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "prospects",
+   "claim": "Targets: 20% of electricity from renewables by 2030 and 30% by 2040; the new government set 10 GW of solar by 2030; a National Rooftop Solar Programme (July 2025) targets up to 3,000 MW on public buildings.",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "incentives",
+   "claim": "The government is reported to be considering a five-year tax holiday and nominal import duties for solar; an article cites a 0% tax rate for the solar sector until 2035 (NBR, 2026).",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "opportunities",
+   "claim": "The gap between 1.5 GW installed and 10 GW targeted, plus net metering and merchant power, leaves a large market for EPC, rooftop and IPP developers.",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "challenges",
+   "claim": "Land for large parks, a grid built for central plants, little storage and a single-buyer market slow utility-scale solar.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [
+  {
+   "instrument": "Renewable Energy Policy 2025",
+   "issuer": "Power Division",
+   "date": "June 2025",
+   "effect": "replaces 2008 policy; net-metering sales; targets 20% by 2030, 30% by 2040",
+   "applies_to": "all renewable generation",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "instrument": "National Rooftop Solar Programme",
+   "issuer": "Government",
+   "date": "3 July 2025",
+   "effect": "up to 3,000 MW on government buildings, schools and hospitals",
+   "applies_to": "public buildings",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "incentives": [
+  {
+   "incentive": "Tax holiday / zero tax for the solar sector (reported)",
+   "legal_basis": "reported as an FY2026-27 budget measure (NBR, 2026); the Finance Act / SRO text was not read",
+   "conditions": "not known",
+   "value": "0% tax until 2035 (as reported)",
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Targets imply rapid growth from about 1.5 GW towards 10 GW by 2030, with private IPPs leading.",
+   "findings": [
+    "F5",
+    "F10"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "High historic tariffs, import taxes on equipment and batteries, land and grid limits.",
+   "findings": [
+    "F7",
+    "F8",
+    "F13"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Competitive tenders, net metering and rooftop programmes open the market.",
+   "findings": [
+    "F6",
+    "F9",
+    "F12"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No market-share table: utility-scale ownership by developer and rooftop installer shares are not published.",
+  "SREDA's database was not read directly (figures via CPD and a press article).",
+  "The legal text of solar tax incentives (Finance Act 2026 / SRO) and net-metering guideline caps were not read.",
+  "IEEFA and TransitionZero rooftop estimates could not be read (sites refused automated access).",
+  "Demand drivers (industrial rooftop uptake, grid tariffs, load-shedding, export buyers' green requirements) were not researched from a primary source."
+ ],
+ "summary": [
+  "Solar is about 1.45-1.5 GW (2026), most of Bangladesh's 1.75-1.8 GW of renewables; net-metered rooftop is 262 MWp but growing fast.",
+  "Private IPPs hold almost all of the 5.25 GW pipeline; competitive bids now come in below Tk 10/kWh, well under earlier tariffs.",
+  "Targets are ambitious: 20% renewables by 2030 and 10 GW of solar; equipment import taxes (about 29%, 62% for batteries) raise costs.",
+  "Tax incentives are reported but their legal text was not confirmed."
+ ],
+ "source_map": [
+  {
+   "name": "SREDA national renewable energy database",
+   "what": "installed capacity by technology, on/off-grid, rooftop and net metering",
+   "quality": "official",
+   "access": "renewableenergy.gov.bd (dashboard); often cited via CPD and press",
+   "used": false
+  },
+  {
+   "name": "Power Division / Power Cell",
+   "what": "Renewable Energy Policy 2025, rooftop programme, tenders and awards",
+   "quality": "official",
+   "access": "powerdivision.gov.bd",
+   "used": false
+  },
+  {
+   "name": "IDCOL",
+   "what": "solar home systems, rooftop and utility finance; programme statistics",
+   "quality": "official",
+   "access": "idcol.org",
+   "used": false
+  },
+  {
+   "name": "NBR customs tariff and Finance Act",
+   "what": "duties on modules, inverters, batteries; tax holidays",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  },
+  {
+   "name": "CPD briefs, IEEFA, TransitionZero",
+   "what": "analysis, pipeline, rooftop estimates",
+   "quality": "research",
+   "access": "cpd.org.bd PDFs (download directly); IEEFA / TransitionZero refuse automated fetch",
+   "used": true
+  },
+  {
+   "name": "BPDB key statistics",
+   "what": "off-grid renewables, grid totals",
+   "quality": "official",
+   "access": "bpdb.gov.bd",
+   "used": true
+  }
+ ]
+}

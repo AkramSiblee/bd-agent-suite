@@ -1,0 +1,19 @@
+{
+  "_comment": "Edit ONLY the values below. google_drive_root is the ONE folder holding all client data -- a local, Google-Drive-for-Desktop-synced path on YOUR machine, not a path inside this project. Inside it, each client or test dataset has its own folder with Input and Output subfolders. Set active_client to the folder the next cycle should run on (or set the BR_CLIENT environment variable for a single run). Use forward slashes even on Windows.",
+  "_input_model": "Each cycle, each client's Input folder should hold exactly ONE file: a multi-tab Excel workbook is the expected/best-supported case (one tab per category -- see .claude/skills/business-review-automation/references/standard-input-file-templates.md), but a single .docx, .pdf, or .pptx is also accepted and extracted best-effort into the same categories.",
+  "_examples_by_os": {
+    "mac_google_drive_for_desktop": "/Users/yourname/Google Drive/My Drive/Business-Review-Automation",
+    "windows_google_drive_for_desktop": "C:/Users/yourname/Google Drive/My Drive/Business-Review-Automation",
+    "linux_rclone_mount": "/home/yourname/gdrive/Business-Review-Automation"
+  },
+  "google_drive_root": "",
+  "active_client": "SAMPLE-Client",
+  "inputs_subfolder": "Input",
+  "outputs_subfolder": "Output",
+  "_resulting_paths": {
+    "inputs": "<google_drive_root>/<active_client>/<inputs_subfolder>",
+    "outputs": "<google_drive_root>/<active_client>/<outputs_subfolder>"
+  },
+  "_fallback_if_drive_not_configured": "data/<active_client>/Input and data/<active_client>/Output inside this project folder",
+  "_root_note": "Left unset on purpose: the agent then uses this project's own data/ folder (data/<active_client>/Input and Output). Set google_drive_root to a Drive-synced folder on your machine to use that instead."
+}

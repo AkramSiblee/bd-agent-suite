@@ -1,0 +1,311 @@
+{
+ "id": "leather-footwear",
+ "name": "Leather and footwear",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh leather and footwear: exports and trends",
+ "question": "How large are Bangladesh's leather and footwear exports and how are they moving?",
+ "scope": {
+  "sector": "Leather and footwear",
+  "definition": "leather, leather goods and footwear; non-leather footwear (EPB groups)",
+  "period": "FY2021-FY2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Export Promotion Bureau",
+   "title": "Export statistics FY2024-25 (annual: commodity groups FY2021-FY2025, destinations, targets vs actual)",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-epb/2026/6/ee66f3c3-4c91-403c-853e-9e68158df5a8.pdf",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "bdnews24.com",
+   "title": "Leather sector spots 'hope' despite old troubles (EPB data; LFMEAB; Apex Footwear)",
+   "url": "https://bdnews24.com/business/55a1465ad4a3",
+   "date": "2026-07-06",
+   "quality": "press",
+   "id": "S2",
+   "accessed": "2026-11-23"
+  },
+  {
+   "publisher": "UNDP Bangladesh",
+   "title": "Policy paper: Investing in Bangladesh's leather sector - challenges and solutions",
+   "url": "https://www.undp.org/sites/g/files/zskgke326/files/2025-12/policy_paper_investing_in_bangladeshs_leather_sector_challenges_and_solutions.pdf",
+   "date": "2025-12",
+   "quality": "research",
+   "id": "S3",
+   "accessed": "2026-11-23"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Leather and leather products (including leather footwear) exports were $1,145 million in FY2024-25, up 10.19% from $1,039 million.",
+   "subject": "leather and leather product exports",
+   "value": 1145.07,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "EPB: goods exports, million US$, fiscal years July-June."
+  },
+  {
+   "id": "F2",
+   "dimension": "segments",
+   "claim": "Leather footwear exports grew 23.54% in FY2024-25, while finished leather fell 10.05% and leather products 2.21%.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "segments",
+   "claim": "Non-leather footwear exports were $523 million in FY2024-25, up 25.37%, beating the $470 million target by 11.19%.",
+   "subject": "non-leather footwear exports",
+   "value": 522.59,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "challenges",
+   "claim": "Leather exports are below their FY2021-22 peak of $1,245 million and missed the FY2024-25 target ($1,185 million) by 3.37%.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "prospects",
+   "claim": "Footwear (leather and non-leather) is the growth segment; raw and finished leather is shrinking.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "opportunities",
+   "claim": "Non-leather footwear has grown from $344 million (FY2020-21) to $523 million (FY2024-25).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "size",
+   "claim": "Leather and leather product exports were $1.23 billion in FY2025-26 (+7.07%), the third-highest ever (record $1.25 billion in FY2021-22).",
+   "subject": "leather and leather product exports",
+   "value": 1230,
+   "unit": "USD million",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "segments",
+   "claim": "In FY2025-26 footwear earned $691.7 million (+3%), leather goods $400.4 million (+16%) and other leather $134.1 million.",
+   "subject": "leather footwear exports",
+   "value": 691.7,
+   "unit": "USD million",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "share",
+   "claim": "Apex Footwear earns about 15% of the sector's export receipts (its managing director); Bangladesh has about 1.7% of world footwear trade, ranked 18th, against China's 55% (LFMEAB).",
+   "subject": "Apex share of leather export earnings",
+   "value": 15,
+   "unit": "%",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "challenges",
+   "claim": "Only seven companies hold Leather Working Group certification (Apex, Riff, ABC, Superex, Saf, Simona, Ostan) and only one is inside the Savar tannery estate, whose effluent plant (CETP) still does not treat waste properly.",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "size",
+   "claim": "The sector earns about 4% of exports and employs over 850,000 workers; tanneries discharge about 22,000 cubic metres of untreated wastewater a day (UNDP).",
+   "subject": "leather sector workers",
+   "value": 850000,
+   "unit": "workers",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "value_chain",
+   "claim": "Net FDI stock in leather rose from $150.6 million (2014) to $397.5 million (2024), mostly from South Korea (57%); raw hide exports fell from $299 million (2015) to $126 million (2023) while leather footwear exports rose to $805.5 million (ITC data via UNDP).",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "regulation",
+   "claim": "The High Court shut the Hazaribagh tanneries in 2017; the government plans to upgrade the Savar CETP, require effluent plants in large tanneries and make LWG certification mandatory, with a $10 billion export goal (commerce minister, as reported).",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F14",
+   "dimension": "opportunities",
+   "claim": "A compliant Savar estate would open brand buyers that require LWG; footwear and leather goods, not raw hides, are where value is added.",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Footwear-led growth.",
+   "findings": [
+    "F3",
+    "F5"
+   ]
+  },
+  {
+   "text": "Growth if compliance improves.",
+   "findings": [
+    "F7",
+    "F13"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Leather below peak; targets missed.",
+   "findings": [
+    "F4"
+   ]
+  },
+  {
+   "text": "LWG and Savar CETP.",
+   "findings": [
+    "F10",
+    "F11"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Non-leather footwear.",
+   "findings": [
+    "F6"
+   ]
+  },
+  {
+   "text": "Compliant, higher-value products.",
+   "findings": [
+    "F14",
+    "F12"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Demand drivers: not researched from a primary source for this baseline.",
+  "Incentives: not researched from a primary source for this baseline.",
+  "Domestic footwear market (Bata, Apex, Bay) size and shares were not found.",
+  "The $10 billion target and LWG mandate were reported, not read in an official policy."
+ ],
+ "summary": [
+  "Leather exports were $1.23 billion in FY2026 (+7%), still below the FY2022 record; footwear is $692 million and leather goods are growing fastest.",
+  "Apex earns about 15% of the sector's export receipts; Bangladesh has only 1.7% of world footwear trade.",
+  "Compliance is the bottleneck: seven LWG-certified firms, and the Savar effluent plant still falls short."
+ ],
+ "source_map": [
+  {
+   "name": "Export Promotion Bureau export statistics",
+   "what": "exports by commodity, destination, targets",
+   "quality": "official",
+   "access": "epb.gov.bd (annual PDF on government object storage)",
+   "used": true
+  },
+  {
+   "name": "Bangladesh Bank",
+   "what": "export receipts, import payments (raw materials), cash incentives (FE circulars)",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "NBR customs tariff, ITA 2023",
+   "what": "duties on inputs, tax holidays, export tax rates",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  },
+  {
+   "name": "LFMEAB / BTA",
+   "what": "industry estimates, tanneries",
+   "quality": "association",
+   "access": "lfmeab.org; press",
+   "used": true
+  },
+  {
+   "name": "Listed footwear / leather filings",
+   "what": "Apex Footwear, Bata Shoe, Apex Tannery: volumes, export markets",
+   "quality": "filing",
+   "access": "DSE; company websites",
+   "used": true
+  }
+ ]
+}

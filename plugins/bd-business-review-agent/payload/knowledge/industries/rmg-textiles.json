@@ -1,0 +1,240 @@
+{
+ "id": "rmg-textiles",
+ "name": "Ready-made garments and textiles",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh RMG and textiles: exports, markets and outlook",
+ "question": "How large are Bangladesh's garment and textile exports, where do they go and how are they trending?",
+ "scope": {
+  "sector": "RMG and textiles",
+  "definition": "knitwear, woven garments, home textiles, cotton yarn and fabrics (EPB groups)",
+  "period": "FY2021-FY2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Export Promotion Bureau",
+   "title": "Export statistics FY2024-25 (annual: commodity groups FY2021-FY2025, destinations, targets vs actual)",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-epb/2026/6/ee66f3c3-4c91-403c-853e-9e68158df5a8.pdf",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Knitwear exports were $21,159 million in FY2024-25, up 9.73%.",
+   "subject": "knitwear exports",
+   "value": 21159.08,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "EPB: goods exports, million US$, fiscal years July-June."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Woven garment exports were $18,188 million in FY2024-25, up 7.82%.",
+   "subject": "woven garment exports",
+   "value": 18187.89,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "EPB: goods exports, million US$, fiscal years July-June."
+  },
+  {
+   "id": "F3",
+   "dimension": "share",
+   "claim": "Garments (knit plus woven, $39,347 million) were 81.5% of Bangladesh's $48,284 million goods exports in FY2024-25 (firm's arithmetic).",
+   "subject": "garments share of exports",
+   "value": 81.5,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "segments",
+   "claim": "Knitwear has overtaken woven: $21.2 billion against $18.2 billion in FY2024-25 (FY2020-21: $17.0 billion and $14.5 billion).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "segments",
+   "claim": "Home textile exports were $872 million (FY2024-25), down from $1,622 million in FY2021-22; cotton yarn and fabrics $552 million; specialised textiles $382 million.",
+   "subject": "home textile exports",
+   "value": 871.57,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "demand",
+   "claim": "Garments ride total exports: goods exports rose 8.58% to $48.28 billion in FY2024-25 after falling 10.85% and 4.22% in the two previous years.",
+   "subject": "goods exports",
+   "value": 48283.93,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "demand",
+   "claim": "By destination of all goods exports in FY2024-25: USA $8,692 million, Germany $5,293 million, UK $4,623 million, France $2,417 million, Netherlands $2,354 million, Italy $1,665 million, Canada $1,464 million, Japan $1,412 million.",
+   "subject": "exports to USA",
+   "value": 8692.35,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "challenges",
+   "claim": "Both garment groups missed their FY2024-25 export targets: knitwear by 2.49% (target $21,700 million) and woven by 3.18% (target $18,785 million).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "prospects",
+   "claim": "Recovery in FY2024-25 after two down years; the industry's peak was FY2021-22 ($23.2 billion knit, $19.4 billion woven).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "opportunities",
+   "claim": "Specialised textiles grew 15.5% and knit fabrics 15.2% in FY2024-25, pointing to higher-value segments beyond basic garments.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Recovery after two weak years.",
+   "findings": [
+    "F6",
+    "F9"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Targets missed; concentration in garments.",
+   "findings": [
+    "F3",
+    "F8"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Higher-value textiles.",
+   "findings": [
+    "F5",
+    "F10"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Market share of exporters and factory counts (BGMEA / BKMEA membership, workers) were not read.",
+  "Regulation: Labour Act 2006 amendments, EPZ Labour Act, Accord / RSC safety rules, LDC graduation (2026) market-access changes not read.",
+  "Incentives: cash incentives on RMG exports (Bangladesh Bank FE circulars), reduced corporate tax (12-15%) and source tax on export proceeds not read from legal texts.",
+  "Value chain: cotton and fabric import dependence not researched.",
+  "Government rules and regulations: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "Garments are 81.5% of goods exports: $21.2 billion knitwear and $18.2 billion woven in FY2025, both growing 8-10%.",
+  "Exports recovered in FY2025 after two down years but missed targets; the USA, Germany and the UK are the largest destinations.",
+  "Home textiles shrank sharply since FY2022; specialised textiles and knit fabrics are growing."
+ ],
+ "source_map": [
+  {
+   "name": "Export Promotion Bureau export statistics",
+   "what": "exports by commodity, destination, targets",
+   "quality": "official",
+   "access": "epb.gov.bd (annual PDF on government object storage)",
+   "used": true
+  },
+  {
+   "name": "Bangladesh Bank",
+   "what": "export receipts, import payments (raw materials), cash incentives (FE circulars)",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "NBR customs tariff, ITA 2023",
+   "what": "duties on inputs, tax holidays, export tax rates",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  },
+  {
+   "name": "BGMEA / BKMEA",
+   "what": "member factories, workers, exports by member",
+   "quality": "association",
+   "access": "bgmea.com.bd; bkmea.com",
+   "used": false
+  },
+  {
+   "name": "Listed textile companies' filings",
+   "what": "spinning, denim, knit composites (e.g. Square Textiles, Envoy, Malek Spinning)",
+   "quality": "filing",
+   "access": "DSE",
+   "used": false
+  },
+  {
+   "name": "EU / US import statistics (Eurostat, OTEXA)",
+   "what": "Bangladesh's share of apparel imports",
+   "quality": "official",
+   "access": "otexa.trade.gov; ec.europa.eu/eurostat",
+   "used": false
+  }
+ ]
+}

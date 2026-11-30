@@ -1,0 +1,221 @@
+{
+ "id": "fmcg",
+ "name": "FMCG (consumer goods)",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh FMCG: personal care market and leading players",
+ "question": "How big is Bangladesh's consumer-goods (personal care) market, who leads it and what squeezes margins?",
+ "scope": {
+  "sector": "FMCG",
+  "definition": "personal care and household consumer goods; hair care as the best-documented segment",
+  "period": "FY2022-FY2026",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "BRAC EPL Stock Brokerage",
+   "title": "Marico Bangladesh equity note, FY2025-26 annual results",
+   "url": "https://www.bracepl.com/investments/public/assets/research-new/1779530076-marico_equity_note-final.pdf",
+   "date": "2026",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S1"
+  },
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S2"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Bangladesh's FMCG personal-care market is estimated at Tk 60-80 billion a year, growing at high single digits (BRAC EPL).",
+   "subject": "personal care market",
+   "value": 70,
+   "unit": "Tk billion",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23",
+   "note": "Midpoint of the Tk 60-80 billion estimate."
+  },
+  {
+   "id": "F2",
+   "dimension": "share",
+   "claim": "Marico Bangladesh is the market leader in hair care; Parachute coconut oil was 56.7% of its FY2025-26 revenue (Tk 11,733 million).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "Marico Bangladesh's revenue grew 27% to Tk 20,712 million in FY2025-26 (12% a year since FY2021-22); net profit Tk 6,492 million.",
+   "subject": "Marico Bangladesh revenue",
+   "value": 20712,
+   "unit": "Tk million",
+   "year": "FY2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "segments",
+   "claim": "Growth is moving to premium products: value-added hair oils grew 26% (Tk 6,124 million) and health and beauty (Livon, Saffola, Set Wet) 89% (Tk 1,853 million).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "challenges",
+   "claim": "Input prices squeeze margins: Marico's gross margin fell from 60.6% to 50.2% in FY2025-26 as copra prices rose; the taka adds import-cost risk.",
+   "subject": "Marico gross margin",
+   "value": 50.2,
+   "unit": "%",
+   "year": "FY2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "demand",
+   "claim": "Urbanisation, rising incomes, modern retail and e-commerce drive demand; consumers trade up from commodity to value-added products.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "size",
+   "claim": "Wholesale and retail trade, through which FMCG is sold, was 15.51% of GDP in FY2024-25.",
+   "subject": "trade share of GDP",
+   "value": 15.51,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F8",
+   "dimension": "opportunities",
+   "claim": "Premiumisation and exports (Marico's exports rose 243% to Tk 405 million) are the growth openings.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "prospects",
+   "claim": "High single-digit market growth with premium segments growing faster.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Steady growth led by premium segments.",
+   "findings": [
+    "F4",
+    "F9"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Input-cost squeeze.",
+   "findings": [
+    "F5"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Premiumisation and exports.",
+   "findings": [
+    "F8"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Only hair care is documented: Unilever Bangladesh (unlisted), PRAN-RFL, ACI Consumer, Square Toiletries and Kohinoor market shares were not found.",
+  "Total FMCG market size (all categories) not found; NielsenIQ / Kantar data are paid.",
+  "Regulation (BSTI mandatory standards, VAT and supplementary duties on cosmetics) and incentives were not read.",
+  "Government rules and regulations: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "The personal-care market is about Tk 60-80 billion and growing at high single digits; Marico leads hair care.",
+  "Premium products grow fastest; commodity input prices (copra) and the taka squeeze margins.",
+  "Most category shares are unpublished (paid NielsenIQ / Kantar data)."
+ ],
+ "source_map": [
+  {
+   "name": "Listed FMCG filings",
+   "what": "Marico Bangladesh, Reckitt Benckiser BD, Unilever Consumer Care (listed arm), ACI",
+   "quality": "filing",
+   "access": "DSE; company websites",
+   "used": false
+  },
+  {
+   "name": "Brokerage notes",
+   "what": "market estimates, margins",
+   "quality": "research",
+   "access": "BRAC EPL, IDLC, LankaBangla",
+   "used": true
+  },
+  {
+   "name": "NielsenIQ / Kantar retail audits",
+   "what": "category sizes and shares",
+   "quality": "secondary",
+   "access": "paid; sometimes quoted in filings",
+   "used": false
+  },
+  {
+   "name": "BSTI",
+   "what": "mandatory product standards",
+   "quality": "official",
+   "access": "bsti.gov.bd",
+   "used": false
+  },
+  {
+   "name": "NBR",
+   "what": "VAT and supplementary duty on consumer goods",
+   "quality": "official",
+   "access": "nbr.gov.bd",
+   "used": false
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "id": "agro-food",
+ "name": "Agro and food processing",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh agro and food: exports and trends",
+ "question": "How are Bangladesh's agro-food exports moving?",
+ "scope": {
+  "sector": "Agro and food processing",
+  "definition": "agricultural products (processed food, vegetables, fruits, tea, spices) and frozen / live fish (EPB groups)",
+  "period": "FY2021-FY2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Export Promotion Bureau",
+   "title": "Export statistics FY2024-25 (annual: commodity groups FY2021-FY2025, destinations, targets vs actual)",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-epb/2026/6/ee66f3c3-4c91-403c-853e-9e68158df5a8.pdf",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "U.S. International Trade Administration",
+   "title": "Bangladesh Country Commercial Guide: Agriculture sectors",
+   "url": "https://www.trade.gov/country-commercial-guides/bangladesh-agriculture-sectors",
+   "date": "2026-03-19",
+   "quality": "secondary",
+   "id": "S2",
+   "accessed": "2026-11-23"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Agricultural product exports were $988.62 million in FY2024-25, up 2.5% but 11.4% below the $1,116 million target.",
+   "subject": "agricultural product exports",
+   "value": 988.62,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "EPB: goods exports, million US$, fiscal years July-June."
+  },
+  {
+   "id": "F2",
+   "dimension": "segments",
+   "claim": "Frozen and live fish exports were $441.58 million in FY2024-25, up 17.2% (shrimps +19.3%, crabs +48.7%).",
+   "subject": "frozen and live fish exports",
+   "value": 441.58,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "segments",
+   "claim": "Fruits (+130.9%) and tea (+15.8%) grew fast in FY2024-25, while vegetables fell 27.9% and dry food 14.1%.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "challenges",
+   "claim": "Agricultural exports peaked at $1,162 million in FY2021-22 and have not recovered.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "prospects",
+   "claim": "Mixed: seafood and fruits growing, vegetables and dry food falling.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "opportunities",
+   "claim": "Seafood (shrimp, crab) and fruits are the fastest-growing export lines.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "size",
+   "claim": "The food processing sector is worth about $8 billion and grows about 8% a year; it is 13% of manufacturing output value and 6.5% of the manufacturing workforce (no primary source given).",
+   "subject": "food processing output",
+   "value": 8.0,
+   "unit": "USD billion",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "segments",
+   "claim": "Small enterprises make up about 90% of the industry; there are about 323 large and medium food manufacturers.",
+   "subject": "large and medium food manufacturers",
+   "value": 323,
+   "unit": "firms",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "demand",
+   "claim": "The agricultural market (production plus imports less exports) was about $41.6 billion in 2024, down from $50.3 billion in 2022 in dollar terms as the taka fell from 86 to 111 per dollar; imports were $11.3 billion.",
+   "subject": "agricultural market",
+   "value": 41634,
+   "unit": "USD million",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "prospects",
+   "claim": "A growing middle class and affluent urban markets (Dhaka, Chattogram) drive demand for processed and higher-quality food; climate risk (floods, cyclones) affects supply.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Mixed outlook.",
+   "findings": [
+    "F5"
+   ]
+  },
+  {
+   "text": "Middle-class demand.",
+   "findings": [
+    "F10",
+    "F7"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Below peak.",
+   "findings": [
+    "F1",
+    "F4"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Seafood and fruits.",
+   "findings": [
+    "F2",
+    "F3",
+    "F6"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Domestic processed-food market size and company shares (PRAN-RFL, ACI, Square Food, Akij) not researched.",
+  "Food safety rules (Bangladesh Food Safety Authority) and export cash incentives were not read.",
+  "Competitive landscape and market share: not researched from a primary source for this baseline.",
+  "Government rules and regulations: not researched from a primary source for this baseline.",
+  "The BIDA estimate of the packaged-food market ($4.8 billion, projected about $6 billion by 2030) was seen only in search results (Jago News and Dhaka Tribune blocked automated reading)."
+ ],
+ "summary": [
+  "Agricultural exports were $989 million in FY2025, below the FY2022 peak; seafood and fruits grew fast.",
+  "Food processing is about an $8 billion industry growing about 8% a year, mostly small firms (about 323 large and medium).",
+  "Domestic brand shares (PRAN-RFL, ACI, Square Food, Akij) are not published."
+ ],
+ "source_map": [
+  {
+   "name": "Export Promotion Bureau export statistics",
+   "what": "exports by commodity, destination, targets",
+   "quality": "official",
+   "access": "epb.gov.bd (annual PDF on government object storage)",
+   "used": true
+  },
+  {
+   "name": "Bangladesh Bank",
+   "what": "export receipts, import payments (raw materials), cash incentives (FE circulars)",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "NBR customs tariff, ITA 2023",
+   "what": "duties on inputs, tax holidays, export tax rates",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  },
+  {
+   "name": "BAPA (Bangladesh Agro-Processors' Association)",
+   "what": "processed food exports",
+   "quality": "association",
+   "access": "press",
+   "used": false
+  },
+  {
+   "name": "BBS agriculture statistics",
+   "what": "production",
+   "quality": "official",
+   "access": "bbs.gov.bd",
+   "used": false
+  }
+ ]
+}

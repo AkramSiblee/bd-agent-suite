@@ -1,0 +1,317 @@
+{
+ "id": "saas",
+ "name": "Software, IT and IT-enabled services",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh software and IT services: exports, firms, workforce and policy",
+ "question": "How big is Bangladesh's IT and software services sector, how fast are exports growing and what holds it back?",
+ "scope": {
+  "sector": "Information and communication; software, IT and IT-enabled services",
+  "definition": "ICT service exports (EPB / Bangladesh Bank), BBS information and communication value added, firms and workforce",
+  "geography": "Bangladesh",
+  "period": "FY2021-FY2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "BDPolicyLab",
+   "title": "Bangladesh ICT & Software Services Analysis (EPB service-export data, World Bank WDI, BBS LFS, BASIS, OII, BTRC, BHTPA)",
+   "url": "https://bdpolicylab.com/publications/bangladesh-ict-software-services-analysis",
+   "date": "2026-11-16",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S2"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "ICT service exports were $746.24 million in FY2025-26 (EPB, provisional), up 2.99% from $724.56 million in FY2024-25.",
+   "subject": "ICT service exports",
+   "value": 746.24,
+   "unit": "USD million",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "segments",
+   "claim": "Computer services (software, outsourcing, IT-enabled services) were 92% of ICT service exports in FY2025-26 ($684.15 million), telecom 8% ($61.38 million).",
+   "subject": "computer services share of ICT exports",
+   "value": 92,
+   "unit": "%",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "World Bank balance-of-payments data put calendar-2024 ICT service exports at $715 million.",
+   "subject": "ICT service exports (World Bank)",
+   "value": 715,
+   "unit": "USD million",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "size",
+   "claim": "Information and communication was 1.25% of GDP in FY2024-25, growing 2.91% (4.06% in FY2023-24).",
+   "subject": "information and communication share of GDP",
+   "value": 1.25,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F5",
+   "dimension": "share",
+   "claim": "BASIS has more than 1,100 member companies, most of them small; the sponsored 'top companies' lists that circulate give engineer headcounts (200-800 per firm) but no revenue.",
+   "subject": "BASIS member companies",
+   "value": 1100,
+   "unit": "companies",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "value_chain",
+   "claim": "The ICT workforce was 259,000 in 2024 (BBS Labour Force Survey, ISIC section J); about 650,000 freelancers are registered, some 500,000 working regularly.",
+   "subject": "ICT employment",
+   "value": 259000,
+   "unit": "workers",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "share",
+   "claim": "Bangladesh is the second-largest source of online freelance labour after India (Oxford Internet Institute Online Labour Index).",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "challenges",
+   "claim": "Exports are far below the $5 billion 2025 target set by the ICT Division: FY2025-26 exports were about 15% of it.",
+   "subject": "ICT exports as share of 2025 target",
+   "value": 14.9,
+   "unit": "%",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "challenges",
+   "claim": "Industry estimates put true exports near $1 billion once proceeds that bypass formal channels are counted - an unofficial estimate.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "challenges",
+   "claim": "Constraints: low unit-value gig work, few firms large enough for big contracts, fixed broadband of 7.9 subscriptions per 100 people (2023), slow activation of hi-tech parks, and weak startup finance and IP protection.",
+   "subject": "fixed broadband subscriptions per 100",
+   "value": 7.9,
+   "unit": "per 100 people",
+   "year": "2023",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "regulation",
+   "claim": "The Cyber Security Ordinance 2025 replaced the Digital Security Act 2018 and set up a National Cyber Security Council.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "opportunities",
+   "claim": "4G covers 97% of the population (BTRC, 2024) and BHTPA has 39 hi-tech parks planned or under construction, giving infrastructure for growth if occupancy and broadband improve.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "demand",
+   "claim": "Growth is export-led (computer services to foreign clients and freelancing platforms); domestic IT demand was not measured in the sources read.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F14",
+   "dimension": "prospects",
+   "claim": "Export growth slowed to about 3% in FY2025-26 after 7.7% the year before; reaching earlier targets would need a shift to higher-value services.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "incentives": [],
+ "regulations": [
+  {
+   "instrument": "Cyber Security Ordinance 2025",
+   "issuer": "Government",
+   "date": "2025",
+   "effect": "replaced the Digital Security Act 2018; National Cyber Security Council",
+   "applies_to": "digital services",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Slow export growth unless the mix moves to higher-value services.",
+   "findings": [
+    "F1",
+    "F14"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Far below targets; small firms; broadband and finance constraints.",
+   "findings": [
+    "F8",
+    "F9",
+    "F10"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Large freelance base and mobile coverage to build on.",
+   "findings": [
+    "F6",
+    "F7",
+    "F12"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Size of IT exports",
+   "detail": "EPB records $724.6 million for FY2024-25; a sponsored newspaper article claimed over $1.6 billion with no source or definition (excluded); industry estimates of about $1 billion include informal channels.",
+   "findings": [
+    "F1",
+    "F9"
+   ]
+  }
+ ],
+ "gaps": [
+  "Incentives: the software / ITES income-tax exemption (ITA 2023 Sixth Schedule) and the cash incentive on software exports (Bangladesh Bank FE circular; reported as 6% to December 2025) were not read from the legal texts.",
+  "Domestic IT market size and company market shares are not published; listed IT firms' filings (e.g. Genex Infosys, ADN Telecom, IT Consultants) were not read.",
+  "EPB and Bangladesh Bank primary releases were not read directly (figures via BDPolicyLab)."
+ ],
+ "summary": [
+  "Bangladesh's ICT service exports are about $0.75 billion (FY2026, EPB), 92% computer services, growing only about 3% a year.",
+  "That is about 15% of the $5 billion 2025 target; unofficial estimates near $1 billion include informal channels.",
+  "The base is broad but small-firm: 1,100+ BASIS members, 259,000 ICT workers and about 650,000 registered freelancers.",
+  "Broadband (7.9 per 100) and startup finance are the binding constraints; tax and cash incentives exist but were not confirmed from legal text."
+ ],
+ "source_map": [
+  {
+   "name": "EPB service-sector export statistics",
+   "what": "ICT / computer services exports by year",
+   "quality": "official",
+   "access": "epb.gov.bd (Excel / PDF)",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Bank export receipts and FE circulars",
+   "what": "service export receipts; cash incentive rates",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "BASIS",
+   "what": "member companies, export surveys",
+   "quality": "association",
+   "access": "basis.org.bd",
+   "used": false
+  },
+  {
+   "name": "BBS Labour Force Survey",
+   "what": "ICT employment",
+   "quality": "official",
+   "access": "bbs.gov.bd",
+   "used": false
+  },
+  {
+   "name": "NBR: ITA 2023 Sixth Schedule",
+   "what": "income-tax exemption for software / ITES",
+   "quality": "official",
+   "access": "nbr.gov.bd English text; bdlaws",
+   "used": false
+  },
+  {
+   "name": "BDPolicyLab and OII Online Labour Index",
+   "what": "compiled export, workforce and freelance data",
+   "quality": "research",
+   "access": "bdpolicylab.com; ilabour.oii.ox.ac.uk",
+   "used": true
+  }
+ ]
+}

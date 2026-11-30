@@ -1,0 +1,40 @@
+{
+  "_comment": "Maps Tally (TallyPrime / Tally.ERP 9) groups to the Review's Account Type (01_GL_TrialBalance). Used by scripts/tb_import.py. The 28 reserved Tally groups are below; add a firm's or client's custom groups under 'groups' with the reserved group they sit under as 'parent' (their type is then inherited) or with an explicit 'type'. 'refine': ledgers in this group are re-sorted by the keyword rules (e.g. Indirect Expenses -> S&M / R&D / finance cost / G&A). Names are matched case-insensitively, ignoring punctuation and spacing.",
+  "groups": {
+    "Capital Account":          {"type": "Equity", "level": 0},
+    "Reserves & Surplus":       {"type": "Equity", "parent": "Capital Account"},
+    "Loans (Liability)":        {"type": "Liability", "level": 0},
+    "Bank OD A/c":              {"type": "Liability", "parent": "Loans (Liability)", "aliases": ["Bank OCC A/c", "Bank Overdraft"]},
+    "Secured Loans":            {"type": "Liability", "parent": "Loans (Liability)"},
+    "Unsecured Loans":          {"type": "Liability", "parent": "Loans (Liability)"},
+    "Current Liabilities":      {"type": "Liability", "level": 0},
+    "Duties & Taxes":           {"type": "Liability", "parent": "Current Liabilities"},
+    "Provisions":               {"type": "Liability", "parent": "Current Liabilities"},
+    "Sundry Creditors":         {"type": "Liability", "parent": "Current Liabilities"},
+    "Fixed Assets":             {"type": "Asset", "level": 0},
+    "Investments":              {"type": "Asset", "level": 0},
+    "Current Assets":           {"type": "Asset", "level": 0},
+    "Bank Accounts":            {"type": "Asset", "parent": "Current Assets"},
+    "Cash-in-Hand":             {"type": "Asset", "parent": "Current Assets"},
+    "Deposits (Asset)":         {"type": "Asset", "parent": "Current Assets"},
+    "Loans & Advances (Asset)": {"type": "Asset", "parent": "Current Assets"},
+    "Stock-in-Hand":            {"type": "Asset", "parent": "Current Assets"},
+    "Sundry Debtors":           {"type": "Asset", "parent": "Current Assets"},
+    "Misc. Expenses (ASSET)":   {"type": "Asset", "level": 0, "confidence": "MEDIUM", "note": "deferred expenditure carried as an asset; check it meets the framework's asset definition"},
+    "Suspense A/c":             {"type": "Liability", "level": 0, "confidence": "LOW", "note": "suspense balance: ask the client to clear or explain it"},
+    "Branch / Divisions":       {"type": "Asset", "level": 0, "confidence": "LOW", "note": "branch / division balance: confirm whether it should be eliminated or consolidated"},
+    "Sales Accounts":           {"type": "Revenue", "level": 0},
+    "Purchase Accounts":        {"type": "COGS", "level": 0},
+    "Direct Expenses":          {"type": "COGS", "level": 0, "aliases": ["Expenses (Direct)", "Manufacturing Expenses"]},
+    "Direct Incomes":           {"type": "Other Income", "level": 0, "confidence": "MEDIUM", "note": "Tally 'Direct Incomes' can be operating revenue; reclassify to Revenue if it is"},
+    "Indirect Expenses":        {"type": "OpEx-G&A", "level": 0, "refine": true, "aliases": ["Expenses (Indirect)"]},
+    "Indirect Incomes":         {"type": "Other Income", "level": 0, "aliases": ["Income (Indirect)"]}
+  },
+  "special_rows": {
+    "Opening Stock":                     {"type": "COGS", "note": "opening inventory, part of cost of sales"},
+    "Profit & Loss A/c":                 {"type": "Equity", "note": "retained earnings brought forward"},
+    "Diff. in Opening Balances":         {"type": "Equity", "confidence": "LOW", "note": "Tally's difference in opening balances: the opening TB did not balance; ask the client to correct it", "aliases": ["Difference in Opening Balances"]}
+  },
+  "memo_rows": ["Closing Stock"],
+  "total_rows": ["Grand Total", "Total"]
+}

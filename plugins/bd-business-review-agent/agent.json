@@ -1,0 +1,256 @@
+{
+  "plugin": "bd-business-review-agent",
+  "display": "BD Business Review Agent",
+  "description": "Advisory work for Bangladesh business clients: periodic business reviews from the client's figures (review workbook, memo and board deck), 5-year plans and valuation support, budgets and 13-week cash flow, treasury, business cases and capex appraisal, bank credit packs and capital raising, in English or Bangla.",
+  "state_dir": ".bd-business-review-agent",
+  "data": [
+    "^data/"
+  ],
+  "firm_files": [
+    "^config/data-paths\\.json$",
+    "^config/firm-profile\\.json$"
+  ],
+  "protected": [],
+  "outputs": [
+    "data/*/Output/**/*"
+  ],
+  "stamped": [
+    "CLAUDE.md",
+    "scripts/brlib.py"
+  ],
+  "requirements": "python3 -m pip install --user openpyxl python-docx python-pptx matplotlib pymupdf \"pywin32; sys_platform == 'win32'\"",
+  "examples": [
+    "Run this month's business review",
+    "Build a 5-year plan and valuation for this client",
+    "Prepare a bank credit pack",
+    "Explain the top three red flags"
+  ],
+  "app": {
+    "summary": "Business reviews, 5-year plans and valuation, budgets and cash flow, treasury, business cases and lender packs.",
+    "checks": [
+      {
+        "label": "Python libraries installed",
+        "python_import": "openpyxl,docx,pptx,matplotlib"
+      },
+      {
+        "label": "Firm profile filled in (name, partners, approved wording)",
+        "path": "config/firm-profile.json"
+      }
+    ],
+    "stats": [
+      {
+        "label": "Clients",
+        "count_glob": "data/*/Input"
+      },
+      {
+        "label": "Deliverables produced",
+        "count_glob": "data/*/Output/**/*.*",
+        "exclude": [
+          "README.md"
+        ]
+      },
+      {
+        "label": "5-year models",
+        "count_glob": "data/*/Output/**/*_5Y_Model_*.xlsx"
+      }
+    ],
+    "uploads": [
+      {
+        "label": "Period workbook for a client (one file per cycle)",
+        "dir": "data/{client}/Input",
+        "params": [
+          {
+            "name": "client",
+            "label": "Client",
+            "type": "folder",
+            "glob": "data/*/Input",
+            "parent": true
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "new_client",
+        "group": "Clients",
+        "label": "Add a client",
+        "type": "mkdir",
+        "help": "Creates data/<client>/Input and Output.",
+        "dirs": [
+          "data/{name}/Input",
+          "data/{name}/Output"
+        ],
+        "params": [
+          {
+            "name": "name",
+            "label": "Client folder name",
+            "type": "name"
+          }
+        ]
+      },
+      {
+        "id": "set_active",
+        "group": "Clients",
+        "label": "Make this the active client",
+        "type": "setjson",
+        "help": "The next review runs on this client.",
+        "file": "config/data-paths.json",
+        "key": "active_client",
+        "value": "{client}",
+        "params": [
+          {
+            "name": "client",
+            "label": "Client",
+            "type": "folder",
+            "glob": "data/*/Input",
+            "parent": true
+          }
+        ]
+      },
+      {
+        "id": "verify",
+        "group": "Review",
+        "label": "Check the setup and input file",
+        "cmd": [
+          "{python}",
+          "scripts/verify_setup.py"
+        ]
+      },
+      {
+        "id": "profile",
+        "group": "Review",
+        "label": "Data validation report",
+        "help": "Profiles the active client's input file before the review: missing tabs, dates, totals.",
+        "cmd": [
+          "{python}",
+          "scripts/profile_inputs.py"
+        ],
+        "claude_next": "Run this cycle's business review for the active client."
+      },
+      {
+        "id": "new5y",
+        "group": "5-year plan",
+        "label": "Create a 5-year plan input file",
+        "help": "An input workbook for the chosen industry; FY1 is the year ending 30 June of the year you enter.",
+        "cmd": [
+          "{python}",
+          "scripts/model5y/make_input.py",
+          "--industry",
+          "{industry}",
+          "--first-fy",
+          "{fy}",
+          "--out",
+          "data/{client}/Input/{client}_5Y_Model_Input.xlsx"
+        ],
+        "params": [
+          {
+            "name": "client",
+            "label": "Client",
+            "type": "folder",
+            "glob": "data/*/Input",
+            "parent": true
+          },
+          {
+            "name": "industry",
+            "label": "Industry",
+            "type": "choice",
+            "options": [
+              "construction",
+              "healthcare-dental",
+              "manufacturing",
+              "oil-gas",
+              "professional-services",
+              "real-estate",
+              "restaurants",
+              "retail-ecommerce",
+              "saas",
+              "solar-pv",
+              "utility-electric"
+            ]
+          },
+          {
+            "name": "fy",
+            "label": "First forecast year (e.g. 2028 = Jul 2027 - Jun 2028)",
+            "type": "name"
+          }
+        ]
+      },
+      {
+        "id": "build5y",
+        "group": "5-year plan",
+        "label": "Build the 5-year model, memo and deck",
+        "cmd": [
+          "{python}",
+          "scripts/model5y/run_all.py",
+          "--input",
+          "{file}"
+        ],
+        "params": [
+          {
+            "name": "file",
+            "label": "5-year plan input file",
+            "type": "file",
+            "glob": "data/*/Input/*_5Y_Model_Input*.xlsx"
+          }
+        ],
+        "claude_next": "Review the 5-year model built from {file} and summarise the key results and risks."
+      },
+      {
+        "id": "install",
+        "group": "Maintenance",
+        "label": "Install or repair the Python libraries",
+        "cmd": [
+          "{python}",
+          "-m",
+          "pip",
+          "install",
+          "--user",
+          "openpyxl",
+          "python-docx",
+          "python-pptx",
+          "matplotlib",
+          "pymupdf",
+          "pywin32; sys_platform == 'win32'"
+        ]
+      }
+    ],
+    "prompts": [
+      "Run this month's business review",
+      "Build a 5-year plan and valuation for this client",
+      "Prepare a 13-week cash flow forecast",
+      "Prepare a bank credit pack for the active client"
+    ],
+    "about": {
+      "intro": "Advisory work for the firm's Bangladesh business clients: a periodic business review from the client's figures, 5-year plans with valuation support, budgets and 13-week cash flow, treasury reviews, business cases and capex appraisal, and lender and capital-raising packs. BDT in lakh and crore, the 30 June year-end, Bangladesh tax and Bangladesh Bank rules, reports in English or Bangla. Numbers come from formulas and built-in checks, and every cycle ends with a sign-off file for the reviewer.",
+      "capabilities": [
+        {
+          "title": "Business review",
+          "text": "From one period workbook: a formula-driven review workbook, a written memo and a board deck, with red flags, variance analysis and a sign-off file.",
+          "use": "Ask Claude: Run this month's business review"
+        },
+        {
+          "title": "5-year plan and valuation",
+          "text": "Industry models (manufacturing, retail, solar, real estate, healthcare and more) with projected statements, valuation support, memo and deck.",
+          "use": "Tasks: Create a 5-year plan input file, Build"
+        },
+        {
+          "title": "Budgets, cash flow and treasury",
+          "text": "Budgets from history, 13-week cash flow, cash position, debt calendar, FX exposure, rate sensitivity, TDS/VDS calendar and payment controls.",
+          "use": "Ask Claude"
+        },
+        {
+          "title": "Lending and capital raising",
+          "text": "Bank credit packs and project proposals to Bangladesh Bank rules, capex appraisal, business cases, and bank loan, private equity, bond and public issue packs.",
+          "use": "Ask Claude"
+        }
+      ],
+      "start": [
+        "See it first: Tasks, Make this the active client (choose SAMPLE-Client), then ask Claude: Run this month's business review.",
+        "5-year plan sample: Tasks, Build the 5-year model, memo and deck, choosing the file in SAMPLE-5Y-Manufacturing.",
+        "For a real client: Tasks, Add a client, then Make this the active client, and upload the period workbook in Client files.",
+        "Tasks: Check the setup and input file, then Data validation report, so problems are caught before the review."
+      ],
+      "note": "Decision support for qualified professionals: every deliverable is a draft for the reviewer's sign-off, and figures the client did not give are asked for, never invented."
+    }
+  }
+}

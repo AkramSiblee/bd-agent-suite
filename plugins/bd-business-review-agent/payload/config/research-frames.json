@@ -1,0 +1,37 @@
+{
+ "_meta": {
+  "title": "Deep market and sector research: dimensions, source hierarchy, confidence rules",
+  "note": "The agent researches; this file says what a complete piece of research covers and how sure each finding may be. Every finding is a claim with sources; HIGH needs independent corroboration; conflicts and gaps are reported, never smoothed over."
+ },
+ "dimensions": [
+  {"id": "size", "title": "Market size and growth", "questions": ["How big is the market (value, volume, capacity), in which year, by which definition?", "How fast has it grown, over which period, and what is the outlook?"], "required": true},
+  {"id": "segments", "title": "Segments", "questions": ["How does the market split by product, customer, channel, region, domestic vs export?", "Which segments grow fastest and why?"], "required": true},
+  {"id": "share", "title": "Competitive landscape and market share", "questions": ["Who are the main players, their capacity, revenue or volume, and share?", "How concentrated is the market (top-3 / top-5 share, HHI)? Who is entering or leaving?"], "required": true},
+  {"id": "value_chain", "title": "Value chain, inputs and costs", "questions": ["Where do the main inputs come from (import share, suppliers), what drives cost and price?"], "required": false},
+  {"id": "demand", "title": "Demand drivers", "questions": ["What drives demand (end industries, consumers, government spending, exports)?"], "required": true},
+  {"id": "prospects", "title": "Prospects and outlook", "questions": ["What do credible sources expect for the next three to five years, and on what assumptions?"], "required": true},
+  {"id": "challenges", "title": "Challenges", "questions": ["What holds the sector back (costs, energy, FX, overcapacity, regulation, skills, finance)?"], "required": true},
+  {"id": "opportunities", "title": "Opportunities", "questions": ["Where can a company win (unserved segments, import substitution, exports, technology, policy support)?"], "required": true},
+  {"id": "regulation", "title": "Government rules and regulations", "questions": ["Which laws, policies, SROs, standards and licences govern the sector? What changed recently?"], "required": true},
+  {"id": "incentives", "title": "Incentives", "questions": ["Which tax holidays, reduced rates, duty concessions, cash incentives, refinance schemes or zone benefits apply, under which legal instrument and on what conditions?"], "required": true}
+ ],
+ "quality": {
+  "official": "government, regulator, central bank, statistics bureau, gazette, multilateral (World Bank, ADB, IMF, UN)",
+  "filing": "company annual report, prospectus or disclosure filed with BSEC / DSE / CSE",
+  "association": "trade association figure, from the association or quoted by name in a reputable source",
+  "research": "peer-reviewed or institutional research (universities, think tanks, rating agencies, brokerage research)",
+  "press": "reputable press (Daily Star, TBS, Financial Express, Prothom Alo, New Age, bdnews24)",
+  "secondary": "market-research summaries, consultancy pages, blogs: use only when nothing better exists",
+  "client": "the client's own data"
+ },
+ "confidence": {
+  "high": "two or more independent publishers agree within 10%, at least one of them official or a filing; dated within the staleness limit",
+  "medium": "one official / filing / association source, or two secondary sources that agree",
+  "low": "a single press or secondary source, or sources that disagree"
+ },
+ "independent_rule": "Sources are independent when their publishers differ and one does not simply quote the other (mark quoted_from).",
+ "stale_years": 3,
+ "conflict_tolerance": 0.20,
+ "share_tolerance": 0.02,
+ "source_hierarchy_bd": ["Bangladesh Bureau of Statistics (bbs.gov.bd)", "Export Promotion Bureau (epb.gov.bd)", "Bangladesh Bank (bb.org.bd): import payments, sector reports", "National Board of Revenue (nbr.gov.bd): SROs, customs data", "Bangladesh Trade and Tariff Commission (bttc.gov.bd): sector studies", "Ministry of Industries, BIDA, BEZA, BEPZA: policies, incentives", "Laws of Bangladesh (bdlaws.minlaw.gov.bd) and Bangladesh Gazette (dpp.gov.bd): legal texts", "DSE / CSE: listed companies' annual reports (market share from revenue, volume, capacity)", "Credit rating agencies' sector reports (CRISL, ECRL, ACRSL)", "Trade associations (BCMA, BPGMEA, BGMEA, BAPI, BSMA, ...)", "Reputable press", "World Bank, ADB, IFC, UNCTAD"]
+}

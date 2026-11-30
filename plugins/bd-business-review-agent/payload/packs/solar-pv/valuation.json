@@ -1,0 +1,31 @@
+{
+  "pack": "solar-pv",
+  "version": "1.0",
+  "owner_module": "Value",
+  "approach": "project",
+  "methods": {
+    "project": {"label": "Project returns: project IRR and NPV at WACC (unlevered), equity IRR and NPV at the cost of equity, LCOE",
+                "note": "No terminal value: the project ends with its useful life. Decommissioning and salvage are not modelled; disclose them."}
+  },
+  "scorecard": [
+    {"id": "S1", "type": "must",   "test": "base_covenant_ok",       "text": "Base: DSCR covenant met at every test date",
+     "fix": "Resize or re-profile the debt (longer tenor, sculpted repayment) or improve the energy price"},
+    {"id": "S2", "type": "must",   "test": "base_no_funding_gap",    "text": "Base: cash never below the minimum with the revolver fully drawn",
+     "fix": "Increase equity or the construction facility"},
+    {"id": "S3", "type": "must",   "test": "project_irr_hurdle",     "text": "Project IRR at or above the hurdle rate",
+     "fix": "Lower capex, raise the contracted price or extend the contract term"},
+    {"id": "S4", "type": "should", "test": "equity_irr_hurdle",      "text": "Equity IRR at or above the equity hurdle rate",
+     "fix": "Revisit leverage and distribution policy; negotiate the debt terms"},
+    {"id": "S5", "type": "should", "test": "downside_dscr_1x",       "text": "Downside: debt service covered (DSCR at least 1.00x) at every test date",
+     "fix": "Add a debt service reserve or a cash sweep; reduce debt"},
+    {"id": "S6", "type": "should", "test": "no_material_placeholders", "text": "No material assumption rests on a placeholder",
+     "fix": "Replace placeholder assumptions (e.g. merchant price) with cited forecasts, then re-run Plan"},
+    {"id": "S7", "type": "should", "test": "tax_exemption_documented",  "text": "Solar power income tax exemption conditions documented (own financing and management)",
+     "fix": "Without the exemption the project pays tax at the company rate (or turnover tax); document the financing and management conditions"}
+  ],
+  "verdicts": {
+    "GO": "All criteria met.",
+    "GO WITH CONDITIONS": "All must-criteria met; one or more should-criteria not met (see conditions).",
+    "NO-GO AS STRUCTURED": "At least one must-criterion not met. The project is not supportable as currently structured; the fixes listed would need to be made and the plan re-run."
+  }
+}

@@ -1,0 +1,239 @@
+{
+ "id": "hospitals",
+ "name": "Hospitals and diagnostics",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh hospitals and diagnostics: beds, private provision and licensing",
+ "question": "How large is hospital and diagnostic capacity in Bangladesh, how much is private, and how is it regulated?",
+ "scope": {
+  "sector": "Hospitals and diagnostics",
+  "definition": "public and private hospitals, clinics and diagnostic centres",
+  "period": "2019-2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "European Union Agency for Asylum",
+   "title": "MedCOI report: Healthcare provision in Bangladesh (compiles DGHS Facility Registry 2023, BBS Survey of Private Healthcare Institutions 2019, BIDA, WHO data)",
+   "url": "https://euaa.europa.eu/sites/default/files/publications/2023-06/2023_06_EUAA_MedCOI_Report_Bangladesh_Healthcare_provision.pdf",
+   "date": "2023-06",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S1"
+  },
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S2"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "The 2023 DGHS Facility Registry listed 107,400 beds in 4,164 private hospitals and clinics.",
+   "subject": "private hospital beds",
+   "value": 107400,
+   "unit": "beds",
+   "year": "2023",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "DGHS tertiary facilities (medical college hospitals, specialised institutes) had approved bed space for 23,076 patients (2023).",
+   "subject": "DGHS tertiary beds",
+   "value": 23076,
+   "unit": "beds",
+   "year": "2023",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "share",
+   "claim": "About 80% of hospitals were private (icddr,b, 2022).",
+   "subject": "private share of hospitals",
+   "value": 80,
+   "unit": "%",
+   "year": "2022",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "segments",
+   "claim": "Large multi-specialty private hospitals (250+ beds: Evercare, Square, United, Labaid, Ali Asgar) hold about 11% of Dhaka's beds; foundation hospitals and clinics make up the rest.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "regulation",
+   "claim": "Private hospitals, clinics and diagnostic centres need an MOHFW licence; only 6% of private facilities surveyed held a valid licence in 2022.",
+   "subject": "private facilities with a valid licence",
+   "value": 6,
+   "unit": "%",
+   "year": "2022",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "demand",
+   "claim": "Households pay about 74% of health spending out of pocket (2020), so prices shape demand.",
+   "subject": "out-of-pocket share of health spending",
+   "value": 74,
+   "unit": "%",
+   "year": "2020",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "challenges",
+   "claim": "Gaps in emergency life support, cardiovascular and specialised cancer care; doctors outnumber nurses about two to one.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "size",
+   "claim": "Health and social work was 3.67% of GDP in FY2024-25, growing 6.38%.",
+   "subject": "health share of GDP",
+   "value": 3.67,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F9",
+   "dimension": "opportunities",
+   "claim": "Specialised care gaps and growth in health spending favour quality hospital and diagnostic chains.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "prospects",
+   "claim": "Fast growth in health services (6-10% a year since FY2021).",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Fast growth.",
+   "findings": [
+    "F8",
+    "F10"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Licensing and care gaps.",
+   "findings": [
+    "F5",
+    "F7"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Quality specialised care.",
+   "findings": [
+    "F9"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Overlaps with the healthcare-dental baseline; same sources (EUAA compilation of DGHS / BBS data, dated 2023).",
+  "Diagnostic centre counts (9,529 in 2019, per secondary sources) and medical tourism outflow were not read from a primary source.",
+  "Hospital group shares and listed hospital filings were not read; incentives (tax holidays for hospitals) not read."
+ ],
+ "summary": [
+  "Private providers dominate: about 107,000 beds in 4,164 private hospitals and clinics (2023) and some 80% of hospitals.",
+  "Licensing compliance is very low; households pay about three-quarters of costs out of pocket.",
+  "Specialised care gaps are the opening for quality chains."
+ ],
+ "source_map": [
+  {
+   "name": "DGHS Facility Registry and Health Bulletin",
+   "what": "facilities, beds",
+   "quality": "official",
+   "access": "dghs.gov.bd",
+   "used": false
+  },
+  {
+   "name": "BBS Survey of Private Healthcare Institutions",
+   "what": "private hospitals, diagnostics",
+   "quality": "official",
+   "access": "bbs.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Hospital groups' disclosures",
+   "what": "beds, revenue (mostly unlisted)",
+   "quality": "filing",
+   "access": "company websites",
+   "used": false
+  },
+  {
+   "name": "EUAA MedCOI report, icddr,b",
+   "what": "compiled facility and licensing data",
+   "quality": "research",
+   "access": "euaa.europa.eu; icddrb.org",
+   "used": true
+  },
+  {
+   "name": "Health Economics Unit",
+   "what": "national health accounts",
+   "quality": "official",
+   "access": "heu.gov.bd",
+   "used": false
+  }
+ ]
+}

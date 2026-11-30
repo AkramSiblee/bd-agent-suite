@@ -1,0 +1,337 @@
+{
+ "id": "banking-nbfi",
+ "name": "Banking and NBFIs",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh banking and finance companies: size, structure, asset quality and capital",
+ "question": "How big and how healthy are Bangladesh's banks and finance companies, and who dominates?",
+ "scope": {
+  "sector": "Banks and non-bank financial institutions (finance companies)",
+  "definition": "scheduled banks and finance companies supervised by Bangladesh Bank",
+  "period": "2024-2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Bangladesh Bank (Financial Stability Department)",
+   "title": "Quarterly Financial Stability Assessment Report, July-September 2025",
+   "url": "https://www.bb.org.bd//pub/quaterly/finstab/qfsar%20(july-september%202025).pdf",
+   "date": "2025-12",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "General Economics Division, Bangladesh Planning Commission",
+   "title": "Bangladesh State of the Economy 2025",
+   "url": "https://gedkp.gov.bd/wp-content/uploads/2025/12/Bangladesh-State-of-the-Economy-2025-Final.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S2"
+  },
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Banking-sector assets were Tk 28,099 billion at end-September 2025, up 1.22% in the quarter.",
+   "subject": "banking sector assets",
+   "value": 28099.18,
+   "unit": "Tk billion",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "share",
+   "claim": "Private commercial banks held 70.03% of banking assets and 74.45% of loans; state-owned commercial banks 22.91% of assets and 19.68% of loans (September 2025).",
+   "subject": "private banks' share of assets",
+   "value": 70.03,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "challenges",
+   "claim": "The banking NPL ratio rose to 35.73% in September 2025 from 34.40% in June 2025 (about 25% in July 2024).",
+   "subject": "bank NPL ratio",
+   "value": 35.73,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "challenges",
+   "claim": "The sector's capital adequacy ratio was only 1.56% before stress (September 2025); a combined shock would push it to -1.18%; 18 banks would fail a five-day deposit-withdrawal stress.",
+   "subject": "banking capital adequacy ratio",
+   "value": 1.56,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "challenges",
+   "claim": "Return on assets was -0.54% and return on equity -15.10% (annualised, September 2025).",
+   "subject": "banking return on equity",
+   "value": -15.1,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "segments",
+   "claim": "Loans and advances are 62% of bank assets and about 49.9% of GDP.",
+   "subject": "bank loans to GDP",
+   "value": 49.87,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "segments",
+   "claim": "Finance companies held Tk 1,052 billion of assets (September 2025); their NPL ratio was 37.11%, ROA -2.54% and core capital ratio -24.40%; seven companies (the top 20%) hold 64% of their assets.",
+   "subject": "finance company NPL ratio",
+   "value": 37.11,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "demand",
+   "claim": "Private-sector credit growth fell to 9.84% in June 2024 and about 7% after, under tight monetary policy and government borrowing from banks.",
+   "subject": "private credit growth",
+   "value": 9.84,
+   "unit": "%",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "value_chain",
+   "claim": "Banks' interest-rate spread stayed at 5.79-5.89% through FY2024-25.",
+   "subject": "bank interest-rate spread",
+   "value": 5.89,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "size",
+   "claim": "Financial and insurance activities were 2.91% of GDP in FY2024-25 (growth 1.53%), a share falling since FY2021 (3.22%).",
+   "subject": "finance and insurance share of GDP",
+   "value": 2.91,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F11",
+   "dimension": "regulation",
+   "claim": "Bangladesh Bank issued directives in 2025 on support for distressed borrowers, Shariah supervisory committees, internal credit risk rating and bank boards; loan classification follows BRPD Circular 15/2024.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "prospects",
+   "claim": "Real GDP growth recovered to 4.50% in July-September 2025, inflation eased to 8.36% and reserves reached $31.4 billion - a better macro backdrop for bank restructuring.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "opportunities",
+   "claim": "Weak banks' problems create room for well-capitalised banks and for restructuring, recovery and advisory services; the asset-quality review and resolution process continues.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Banking assets by bank group, September 2025",
+   "metric": "capacity",
+   "year": "2025",
+   "unit": "share of banking assets",
+   "rows": [
+    {
+     "company": "Private commercial banks",
+     "share": 0.7003,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "State-owned commercial banks",
+     "share": 0.2291,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Others (foreign and specialised banks; remainder)",
+     "share": 0.0706,
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "regulations": [
+  {
+   "instrument": "Bangladesh Bank prudential directives 2025; BRPD Circular 15/2024 (loan classification)",
+   "issuer": "Bangladesh Bank",
+   "date": "2024-2025",
+   "effect": "stricter classification, borrower restructuring support, governance",
+   "applies_to": "banks",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Better macro backdrop; restructuring under way.",
+   "findings": [
+    "F12"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Very high NPLs, thin capital, losses.",
+   "findings": [
+    "F3",
+    "F4",
+    "F5",
+    "F7"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Strong banks and restructuring services.",
+   "findings": [
+    "F13"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "The June 2026 NPL ratio (press: 32.78%) and Bangladesh Bank's targets (20% by end-2026) were not read from a primary source.",
+  "Market shares of individual banks are not published in the report read; banks' annual reports would give deposits and loans by bank.",
+  "Incentives: none apply; refinance schemes are covered in bank-lending-requirements.md."
+ ],
+ "summary": [
+  "Banks hold Tk 28.1 trillion of assets; private banks have 70% of assets and three-quarters of loans.",
+  "Asset quality is very weak: NPLs were 35.7% (September 2025), capital adequacy 1.56% and returns negative.",
+  "Finance companies are worse: 37% NPLs and negative core capital.",
+  "The macro backdrop improved in late 2025; resolution of weak banks is under way."
+ ],
+ "source_map": [
+  {
+   "name": "Bangladesh Bank Financial Stability Report (annual and quarterly)",
+   "what": "assets, NPLs, capital, liquidity, finance companies",
+   "quality": "official",
+   "access": "bb.org.bd (direct download blocked: fetch through the web-fetch agent and extract)",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Bank Scheduled Banks Statistics / major indicators",
+   "what": "deposits, advances by bank group",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "Listed banks' annual reports",
+   "what": "bank-level deposits, loans, NPLs, capital",
+   "quality": "filing",
+   "access": "DSE; bank websites",
+   "used": false
+  },
+  {
+   "name": "BRPD / DFIM circulars",
+   "what": "classification, provisioning, capital rules",
+   "quality": "official",
+   "access": "bb.org.bd/mediaroom/circulars",
+   "used": false
+  },
+  {
+   "name": "Credit rating agencies' bank ratings",
+   "what": "entity ratings",
+   "quality": "research",
+   "access": "CRISL, ECRL websites",
+   "used": false
+  }
+ ]
+}

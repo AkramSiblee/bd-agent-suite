@@ -1,0 +1,246 @@
+{
+ "id": "retail-ecommerce",
+ "name": "Retail and e-commerce",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh retail and e-commerce: size, growth, payments and structure",
+ "question": "How big is Bangladesh's trade and retail sector, how fast is e-commerce growing and how do people pay?",
+ "scope": {
+  "sector": "Wholesale and retail trade; e-commerce",
+  "definition": "BBS wholesale and retail trade value added; card-based e-commerce payments (Bangladesh Bank)",
+  "geography": "Bangladesh",
+  "period": "FY2021-FY2025",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "General Economics Division, Bangladesh Planning Commission",
+   "title": "Bangladesh State of the Economy 2025",
+   "url": "https://gedkp.gov.bd/wp-content/uploads/2025/12/Bangladesh-State-of-the-Economy-2025-Final.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S2"
+  },
+  {
+   "publisher": "The Financial Express",
+   "title": "Online shopping boosts e-commerce deals through cards (Bangladesh Bank data)",
+   "url": "https://today.thefinancialexpress.com.bd/metro-news/online-shopping-boosts-e-commerce-deals-thru-cards-1745772960",
+   "date": "2025-04-28",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Wholesale and retail trade (with motor-vehicle repair) was 15.51% of GDP in FY2024-25, the largest single service sector.",
+   "subject": "trade share of GDP",
+   "value": 15.51,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Trade grew 4.35% in FY2024-25, down from 5.77% in FY2023-24 and 8.46% in FY2021-22.",
+   "subject": "trade growth",
+   "value": 4.35,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F3",
+   "dimension": "demand",
+   "claim": "Wholesale and retail trade grew 6.63% in the second quarter of FY2024-25 as activity recovered from the first-quarter disruption.",
+   "subject": "trade growth Q2",
+   "value": 6.63,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "size",
+   "claim": "Card-based e-commerce payments were Tk 20.35 billion in February 2025, up 23.55% a year earlier; the peak was Tk 23.16 billion in December 2024 (Bangladesh Bank data).",
+   "subject": "card e-commerce payments (monthly)",
+   "value": 20.35,
+   "unit": "Tk billion",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "value_chain",
+   "claim": "About 90% of e-commerce transactions still use cash on delivery (estimate by the CEO of bdjobs.com).",
+   "subject": "cash-on-delivery share of e-commerce",
+   "value": 90,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "segments",
+   "claim": "Card e-commerce grew from Tk 14.48 billion (July 2024) to Tk 23.16 billion (December 2024), with seasonal peaks around festivals.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "challenges",
+   "claim": "Private consumption is pressured by inflation and slow growth; trade's share rose slightly but its growth slowed for three years.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "opportunities",
+   "claim": "Low digital-payment use (90% cash on delivery) leaves room for card, mobile-wallet and logistics services as e-commerce grows over 20% a year in card value.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "prospects",
+   "claim": "Retail growth follows GDP; the sector's GDP share has held at 15-15.5% since FY2021.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Retail tracks the economy; e-commerce grows faster from a small base.",
+   "findings": [
+    "F4",
+    "F9"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Slowing trade growth and cash-heavy online retail.",
+   "findings": [
+    "F2",
+    "F5",
+    "F7"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Digital payments and logistics for e-commerce.",
+   "findings": [
+    "F6",
+    "F8"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Market share: no published shares for supermarket chains (Shwapno, Agora, Unimart, Meena Bazar) or marketplaces (Daraz, Chaldal); ACI's annual report (Shwapno outlets, revenue) was not read.",
+  "Total e-commerce market size: estimates from paid market reports ($6-7.4 billion) were not read and vary widely.",
+  "Regulation: the National Digital Commerce Policy 2020 and the Digital Commerce Operation Guidelines 2021 (escrow, delivery deadlines) were not read.",
+  "Incentives: none researched.",
+  "Bangladesh Bank's payment-systems statistics were not read directly (figures via the press)."
+ ],
+ "summary": [
+  "Wholesale and retail trade is the largest service sector (15.5% of GDP) but its growth slowed to 4.35% in FY2025.",
+  "Card-based e-commerce payments run at Tk 20-23 billion a month and grow over 20% a year, yet about 90% of online orders are paid in cash on delivery.",
+  "Retail chain and marketplace shares are not published."
+ ],
+ "source_map": [
+  {
+   "name": "BBS national accounts and Economic Census",
+   "what": "trade value added, number of retail establishments",
+   "quality": "official",
+   "access": "bbs.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Bank payment-systems statistics",
+   "what": "card, MFS, e-commerce transactions monthly",
+   "quality": "official",
+   "access": "bb.org.bd (Payment Systems Department reports)",
+   "used": false
+  },
+  {
+   "name": "Ministry of Commerce: Digital Commerce Policy and Guidelines",
+   "what": "e-commerce rules (escrow, delivery, complaints)",
+   "quality": "official",
+   "access": "mincom.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Listed retailers' filings",
+   "what": "ACI (Shwapno), other listed companies' retail arms",
+   "quality": "filing",
+   "access": "aci-bd.com; DSE",
+   "used": false
+  },
+  {
+   "name": "e-CAB and Bangladesh Supermarket Owners Association",
+   "what": "industry counts and estimates",
+   "quality": "association",
+   "access": "e-cab.net; press",
+   "used": false
+  },
+  {
+   "name": "Press (FE, TBS, Daily Star)",
+   "what": "Bangladesh Bank figures as reported",
+   "quality": "press",
+   "access": "news sites",
+   "used": true
+  }
+ ]
+}

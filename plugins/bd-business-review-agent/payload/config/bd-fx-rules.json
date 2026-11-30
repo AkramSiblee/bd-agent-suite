@@ -1,0 +1,98 @@
+{
+  "_meta": {
+    "description": "Bangladesh foreign-exchange rules used by the Treasury module (scripts/treasury/fx_exposure.py). Every value cites the Bangladesh Bank circular it comes from; read from the circular text itself (primary source), not news reports. Check for later FEPD-1 circulars before relying on a value: the consolidated circulars are valid for one year.",
+    "verified_on": "2026-11-22",
+    "sources": {
+      "FEPD1-26-2026": "Bangladesh Bank FEPD-1 Circular No. 26, 30 July 2026: Consolidated circular on foreign exchange regulations - export trade transactions (valid one year). https://www.bb.org.bd/mediaroom/circulars/fepd/jul302026fepd-126e.pdf",
+      "FEPD1-30-2026": "Bangladesh Bank FEPD-1 Circular No. 30, 13 August 2026: Consolidated circular on foreign exchange regulations - import transactions (valid one year).",
+      "FEPD1-34-2026": "Bangladesh Bank FEPD-1 Circular No. 34, 13 September 2026: Hedging of commodity price risk for import trades in international markets.",
+      "UCP600": "ICC Uniform Customs and Practice for Documentary Credits (UCP 600), 2007 revision, which Bangladeshi LCs are issued subject to."
+    }
+  },
+  "export_repatriation": {
+    "general_months": 4,
+    "jute_days": 360,
+    "source": "FEPD1-26-2026",
+    "cite": "Part-A para 8(1)-(2): 'The prescribed period for repatriating export proceeds is four months' (BB Notification FE 1/77-BB, 16 Apr 1977); raw jute and jute goods up to 360 days. Non-repatriation exposes the exporter to action under the FER Act, 1947."
+  },
+  "erq_percent": {
+    "high_domestic_value_added": 0.3,
+    "high_import_content": 0.15,
+    "ict_services": 0.5,
+    "other_services": 0.3,
+    "agents_commission": 0.1,
+    "currencies": [
+      "USD",
+      "GBP",
+      "EUR",
+      "JPY",
+      "CNY"
+    ],
+    "source": "FEPD1-26-2026",
+    "cite": "Part-O para 1-2 (15% per FEPD-1 Circular No. 23, 22 Jul 2026; ICT 50% per FEPD-1 Circular No. 22, 22 Jul 2026). ERQ may be used for bona fide business purposes incl. import of raw materials, machinery and spares and repayment of authorised foreign loans."
+  },
+  "pool_retention_days": {
+    "value": 30,
+    "source": "FEPD1-30-2026",
+    "cite": "Export proceeds retained in the pool above the retention quota for import payments must be encashed in Taka if not used within 30 days of receipt."
+  },
+  "swap_max_days_pool": {
+    "value": 30,
+    "source": "FEPD1-26-2026",
+    "cite": "Part-Q para 3: FC-Taka swap tenor limited to 30 days for 30-day pools; for ERQ balances, not beyond the expected utilisation period."
+  },
+  "usance_days": {
+    "industrial_raw_material": 270,
+    "agricultural_implements_fertilizer": 270,
+    "lpg": 270,
+    "unprocessed_yarn_local": 270,
+    "spares": 360,
+    "vessels_for_scrapping": 360,
+    "life_saving_drugs": 180,
+    "steel_inputs": 360,
+    "api_reagents": 360,
+    "hfo_power": 360,
+    "empty_lpg_cylinders": 360,
+    "prefab_steel_raw_material": 180,
+    "back_to_back_lc": 180,
+    "capital_machinery": 1095,
+    "commercial_without_lc": 60,
+    "source": "FEPD1-30-2026",
+    "cite": "Part-D para 1(1)-(2); industrial raw materials 'up to 270 days usance basis or the cash conversion cycle, whichever is earlier' (FE Circular No. 51, 29 Dec 2025); capital machinery up to 3 years; back-to-back LCs not exceeding 180 days; commercial imports without LC: general permission up to 60 days."
+  },
+  "usance_interest_markup": {
+    "value": 0.03,
+    "source": "FEPD1-30-2026",
+    "cite": "Part-D para 2: all-in-cost ceiling per annum at a mark-up of 3.00 percent over the benchmark rate (e.g. SOFR, Euribor) for the currency."
+  },
+  "unhedged_import_rate": {
+    "source": "FEPD1-30-2026",
+    "cite": "Para 13(2): an import bill, unless forward cover has been taken, is retired at the exchange rate prevailing on the date of lodgement with the AD."
+  },
+  "bill_of_entry_months": {
+    "value": 4,
+    "source": "FEPD1-30-2026",
+    "cite": "Para 14: authenticated bill of entry within 4 months of the remittance; for usance / DA imports from the date of acceptance; for buyer's credit from payment by the lender. Para 15: extensions only by Bangladesh Bank (FEOD)."
+  },
+  "exp_form_days": {
+    "value": 14,
+    "source": "FEPD1-26-2026",
+    "cite": "Part-A para 11-12: within 14 days of shipment the exporter submits the signed EXP Form with the customs-certified Bill of Export and shipping documents to the AD."
+  },
+  "lc_presentation_days": {
+    "value": 21,
+    "source": "UCP600",
+    "cite": "Art. 14(c): presentation not later than 21 calendar days after the date of shipment, and in any event not later than the expiry date of the credit (unless the LC states another period)."
+  },
+  "back_to_back_usance_days": {
+    "value": 180,
+    "source": "FEPD1-30-2026",
+    "cite": "Back-to-back import LCs on usance basis not exceeding 180 days; usance set in line with the export proceeds repatriation period."
+  },
+  "fra": {
+    "max_ad_spread_bp": 10,
+    "notional_max_share_of_credit": 1.0,
+    "source": "FEPD1-30-2026",
+    "cite": "Part-N (FEPD-1 Circular No. 16, 2 Jul 2026): ADs may enter Forward Rate Agreements with importers solely to hedge the floating-rate (SOFR) portion of permissible usance imports under suppliers'/buyers' credit; notional not above the underlying credit; tenor matching the remaining interest period; no speculative, leveraged or uncovered position; AD covers back-to-back the same day and keeps a pricing spread of at most 10 basis points; early termination closed out at the market rate."
+  }
+}

@@ -1,0 +1,251 @@
+{
+ "id": "logistics-ports",
+ "name": "Logistics and ports",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh ports and logistics: Chattogram throughput and performance",
+ "question": "How much cargo moves through Bangladesh's main port, how efficiently, and what does it mean for logistics?",
+ "scope": {
+  "sector": "Logistics and ports",
+  "definition": "Chattogram Port container and cargo throughput; transport and storage value added",
+  "period": "2024-2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "The Business Standard",
+   "title": "Ctg Port posts record Tk5,460cr revenue in 2025 as all key indicators hit historic highs (Chattogram Port Authority press release)",
+   "url": "https://www.tbsnews.net/economy/ctg-port-posts-record-tk5460cr-revenue-2025-all-key-indicators-hit-historic-highs-1324301",
+   "date": "2026-01-01",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S1"
+  },
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S2"
+  },
+  {
+   "publisher": "Export Promotion Bureau",
+   "title": "Export statistics FY2024-25 (annual: commodity groups FY2021-FY2025, destinations, targets vs actual)",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-epb/2026/6/ee66f3c3-4c91-403c-853e-9e68158df5a8.pdf",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Chattogram Port handled a record 3,409,069 TEUs of containers in 2025, up 4.07%.",
+   "subject": "Chattogram container throughput",
+   "value": 3409069,
+   "unit": "TEU",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "It handled 138.15 million tonnes of cargo (up 11.43%) and 4,273 vessels (up 10.5%) in 2025.",
+   "subject": "Chattogram cargo throughput",
+   "value": 138.15,
+   "unit": "million tonnes",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "share",
+   "claim": "About 92% of Bangladesh's general cargo and nearly 98% of containerised trade moves through Chattogram.",
+   "subject": "Chattogram share of container trade",
+   "value": 98,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "value_chain",
+   "claim": "Average vessel turnaround was 2.53 days and container dwell time 9.44 days (January-November 2025).",
+   "subject": "container dwell time",
+   "value": 9.44,
+   "unit": "days",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "size",
+   "claim": "Port revenue was a record Tk 5,460 crore in 2025 (up 7.55%), with a surplus of Tk 3,143 crore.",
+   "subject": "Chattogram Port revenue",
+   "value": 5460.18,
+   "unit": "Tk crore",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "size",
+   "claim": "Transportation and storage was 7.36% of GDP in FY2024-25, growing 4.37%.",
+   "subject": "transport and storage share of GDP",
+   "value": 7.36,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F7",
+   "dimension": "demand",
+   "claim": "Throughput follows trade: goods exports were $48.3 billion in FY2024-25 (+8.6%, EPB) and customs-based imports $68.35 billion (+2.44%, Bangladesh Bank via MCCI).",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "challenges",
+   "claim": "A 9-day average dwell time and dependence on a single port make logistics costs and delays a constraint for exporters.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "opportunities",
+   "claim": "Terminal operators, off-dock container depots, warehousing and inland logistics benefit from record volumes and the need to cut dwell time.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "prospects",
+   "claim": "Volumes keep rising with trade; capacity and efficiency, not demand, set the pace.",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Volume growth limited by capacity.",
+   "findings": [
+    "F10"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Dwell time and single-port dependence.",
+   "findings": [
+    "F4",
+    "F8"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Terminals, depots, warehousing.",
+   "findings": [
+    "F9"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Terminal-level shares (NCT, CCT, PCT, operators) and Mongla / Payra port data were not read.",
+  "Freight forwarding, trucking and warehousing market sizes are not published.",
+  "Regulation (Chittagong Port Authority Ordinance, private terminal concessions) and incentives were not read.",
+  "The Chattogram Port Authority's own statistics were not read directly (via TBS).",
+  "Segments: not researched from a primary source for this baseline.",
+  "Government rules and regulations: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "Chattogram handled a record 3.41 million TEUs and 138 million tonnes in 2025 and carries about 98% of containerised trade.",
+  "Average dwell time of 9.4 days is the main logistics constraint; port revenue reached Tk 5,460 crore.",
+  "Transport and storage is 7.4% of GDP."
+ ],
+ "source_map": [
+  {
+   "name": "Chittagong Port Authority",
+   "what": "throughput, vessel calls, dwell time",
+   "quality": "official",
+   "access": "cpa.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Mongla and Payra port authorities",
+   "what": "throughput",
+   "quality": "official",
+   "access": "mpa.gov.bd; ppa.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Lloyd's List top 100 ports",
+   "what": "global ranking, TEU",
+   "quality": "secondary",
+   "access": "lloydslist.com (paywalled)",
+   "used": false
+  },
+  {
+   "name": "BICDA (inland container depots)",
+   "what": "off-dock depot volumes",
+   "quality": "association",
+   "access": "press",
+   "used": false
+  },
+  {
+   "name": "Press (TBS, Daily Star)",
+   "what": "CPA press releases",
+   "quality": "press",
+   "access": "news sites",
+   "used": true
+  }
+ ]
+}

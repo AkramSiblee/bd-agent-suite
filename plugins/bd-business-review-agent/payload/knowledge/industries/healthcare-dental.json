@@ -1,0 +1,289 @@
+{
+ "id": "healthcare-dental",
+ "name": "Healthcare (private hospitals, clinics, dental)",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh private healthcare: size, facilities, financing and regulation",
+ "question": "How large is Bangladesh's healthcare sector, how much of it is private, and how is it paid for and regulated?",
+ "scope": {
+  "sector": "Healthcare",
+  "definition": "hospitals, clinics, diagnostic centres (public and private); dental noted as a gap",
+  "geography": "Bangladesh",
+  "period": "2019-2025",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "European Union Agency for Asylum",
+   "title": "MedCOI report: Healthcare provision in Bangladesh (compiles DGHS Facility Registry 2023, BBS Survey of Private Healthcare Institutions 2019, BIDA, WHO data)",
+   "url": "https://euaa.europa.eu/sites/default/files/publications/2023-06/2023_06_EUAA_MedCOI_Report_Bangladesh_Healthcare_provision.pdf",
+   "date": "2023-06",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S2"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Human health and social work was 3.67% of GDP in FY2024-25, up from 3.32% in FY2020-21.",
+   "subject": "health share of GDP",
+   "value": 3.67,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Health and social work grew 6.38% in FY2024-25, after 9.27% in FY2023-24 and over 10% in FY2020-21 - among the fastest-growing service sectors.",
+   "subject": "health sector growth",
+   "value": 6.38,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F3",
+   "dimension": "share",
+   "claim": "Private providers dominate beds: the 2023 Facility Registry listed 107,400 beds in 4,164 private hospitals and clinics, against approved bed space of 23,076 in DGHS tertiary facilities.",
+   "subject": "private hospital beds",
+   "value": 107400,
+   "unit": "beds",
+   "year": "2023",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23",
+   "note": "Different registries and facility tiers: not a complete public total."
+  },
+  {
+   "id": "F4",
+   "dimension": "share",
+   "claim": "About 80% of hospitals in Bangladesh were private facilities (icddr,b, 2022), many with little regulation.",
+   "subject": "private share of hospitals",
+   "value": 80,
+   "unit": "%",
+   "year": "2022",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "segments",
+   "claim": "Private hospitals range from large multi-specialty hospitals (250+ beds: Evercare, Square, United, Labaid, Ali Asgar) serving affluent patients - about 11% of Dhaka's beds - to foundation hospitals and general clinics and private medical college hospitals (BIDA).",
+   "subject": "large private hospitals' share of Dhaka beds",
+   "value": 11,
+   "unit": "%",
+   "year": "2021",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "value_chain",
+   "claim": "Households pay most health costs: out-of-pocket payments were close to 74% of total health expenditure in 2020 and above 70% of current health expenditure since 2014.",
+   "subject": "out-of-pocket share of health expenditure",
+   "value": 74,
+   "unit": "%",
+   "year": "2020",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "challenges",
+   "claim": "The 2012-2032 financing strategy aimed to cut out-of-pocket payments from 64% to 32%; the share has risen instead.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "regulation",
+   "claim": "Private hospitals, clinics, diagnostic centres and pharmacies need an MOHFW licence; an icddr,b survey found only 6% of private facilities surveyed held a valid licence and 59% were applying or renewing (2022).",
+   "subject": "private facilities with a valid licence",
+   "value": 6,
+   "unit": "%",
+   "year": "2022",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "challenges",
+   "claim": "Gaps in private provision include emergency life support, HIV and cardiovascular treatment and specialised cancer therapy (BBS private healthcare survey 2019); doctors outnumber nurses about two to one (WHO).",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "demand",
+   "claim": "Health costs push households into poverty (about 4.7 million people in one study), so demand is strongly shaped by price and by public facilities' shortcomings.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "opportunities",
+   "claim": "Gaps in specialised care, the dominance of private beds and fast sector growth leave room for quality private hospitals and diagnostics, if licensing and pricing rules are met.",
+   "sources": [
+    "S2",
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "prospects",
+   "claim": "Health is among the faster-growing service sectors in national accounts (6-10% a year since FY2021).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "incentives": [],
+ "regulations": [
+  {
+   "instrument": "Licensing of private hospitals, clinics, diagnostic centres and pharmacies (MOHFW / DGHS)",
+   "issuer": "MOHFW / DGHS",
+   "date": "2017 renewal order and later",
+   "effect": "operation requires a licence; renewal enforced; fines on unregistered facilities",
+   "applies_to": "private health facilities",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Continued fast growth in health services.",
+   "findings": [
+    "F2",
+    "F12"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Very high out-of-pocket costs, weak licensing compliance and gaps in specialised care.",
+   "findings": [
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Quality specialised private care and diagnostics.",
+   "findings": [
+    "F3",
+    "F11"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "DGHS Health Bulletin (latest year) and the Facility Registry were not read directly; figures come via the EUAA compilation (2023) and are dated.",
+  "Dental care: no data on dental clinics, dentists (BMDC registrations) or spending were found.",
+  "Market share of hospital groups (Square, United, Evercare, Labaid) is not published; listed hospitals' filings were not read.",
+  "Incentives (tax holiday for hospitals, duty on medical equipment) were not read from legal texts.",
+  "The Private Medical Practice and Private Clinics and Laboratories (Regulation) Ordinance 1982 and newer draft health service laws were not read."
+ ],
+ "summary": [
+  "Health services are 3.7% of GDP and among the faster-growing sectors (6.4% in FY2025).",
+  "Private providers dominate: about 107,000 beds in 4,164 private hospitals and clinics (2023) and some 80% of hospitals.",
+  "Households pay about three-quarters of health spending out of pocket, one of the highest shares in the world.",
+  "Licensing is weak (6% of surveyed private facilities held a valid licence in 2022)."
+ ],
+ "source_map": [
+  {
+   "name": "DGHS Health Bulletin and Facility Registry",
+   "what": "facilities, beds, staff by tier and sector",
+   "quality": "official",
+   "access": "dghs.gov.bd; facilityregistry.dghs.gov.bd",
+   "used": false
+  },
+  {
+   "name": "BBS Survey of Private Healthcare Institutions",
+   "what": "private hospitals, clinics, diagnostics: counts, beds, revenue",
+   "quality": "official",
+   "access": "bbs.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Health Economics Unit, Bangladesh National Health Accounts",
+   "what": "health expenditure by source (out of pocket)",
+   "quality": "official",
+   "access": "heu.gov.bd",
+   "used": false
+  },
+  {
+   "name": "WHO / World Bank health expenditure database",
+   "what": "out-of-pocket share, spending per head",
+   "quality": "official",
+   "access": "apps.who.int/nha; data.worldbank.org",
+   "used": false
+  },
+  {
+   "name": "Listed hospitals / diagnostics",
+   "what": "revenue, beds",
+   "quality": "filing",
+   "access": "DSE (few listed: e.g. Ibn Sina Pharmaceutical's hospital interests; most groups unlisted)",
+   "used": false
+  },
+  {
+   "name": "EUAA MedCOI report and icddr,b",
+   "what": "compiled facility, licensing and financing data",
+   "quality": "research",
+   "access": "euaa.europa.eu PDF; icddrb.org",
+   "used": true
+  }
+ ]
+}

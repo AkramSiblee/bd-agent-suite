@@ -19,6 +19,11 @@
       "name": "bd-audit-prep-agent",
       "source": "./plugins/bd-audit-prep-agent",
       "description": "External audit preparation for Bangladesh audit firms in eight modules: ISA 315 risk memo, ISA 240 fraud brainstorming, PBC list and client chase, confirmations, IFRS 16 leases, IFRS 15 revenue contracts, journal-entry testing and the indexed audit binder, with Bangladesh holidays, BDT and the 30 June year-end."
+    },
+    {
+      "name": "bd-business-review-agent",
+      "source": "./plugins/bd-business-review-agent",
+      "description": "Advisory work for Bangladesh business clients: periodic business reviews from the client's figures (review workbook, memo and board deck), 5-year plans and valuation support, budgets and 13-week cash flow, treasury, business cases and capex appraisal, bank credit packs and capital raising, in English or Bangla."
     }
   ]
 }

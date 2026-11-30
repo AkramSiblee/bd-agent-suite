@@ -1,0 +1,22 @@
+{
+  "_comment": "Screening thresholds used by scripts/report/bank_credit_pack.py to flag ICRRS ratios the bank is likely to rate weak. These are the FIRM'S OWN screening levels, not Bangladesh Bank benchmarks: the ICRRS sector benchmarks that turn a ratio into a score are in Bangladesh Bank's protected Excel model (BRPD Circular 16/2018), which banks hold. If the client's bank shares its sector bands, replace these per sector. 'higher' = a higher ratio is better. A ratio past 'watch' is flagged Watch, past 'weak' is flagged Weak; each flagged ratio needs a written explanation (ICRRS para 1.10 c).",
+  "source": "Firm screening levels (editable); not Bangladesh Bank ICRRS benchmarks",
+  "ratios": {
+    "DTN":   {"better": "lower",  "watch": 2.5,  "weak": 4.0},
+    "DTA":   {"better": "lower",  "watch": 0.4,  "weak": 0.6},
+    "CR":    {"better": "higher", "watch": 1.2,  "weak": 1.0},
+    "CASH":  {"better": "higher", "watch": 0.10, "weak": 0.05},
+    "NPM":   {"better": "higher", "watch": 0.02, "weak": 0.0},
+    "ROA":   {"better": "higher", "watch": 0.02, "weak": 0.0},
+    "OPOA":  {"better": "higher", "watch": 0.05, "weak": 0.0},
+    "IC":    {"better": "higher", "watch": 2.5,  "weak": 1.5},
+    "DSCR":  {"better": "higher", "watch": 1.25, "weak": 1.0},
+    "FDOCF": {"better": "lower",  "watch": 4.0,  "weak": 6.0},
+    "CCR":   {"better": "higher", "watch": 1.0,  "weak": 0.5},
+    "STD":   {"better": "lower",  "watch": 120,  "weak": 180},
+    "TDCD":  {"better": "lower",  "watch": 90,   "weak": 120},
+    "AT":    {"better": "higher", "watch": 0.8,  "weak": 0.5},
+    "OCFS":  {"better": "higher", "watch": 0.03, "weak": 0.0},
+    "CAR":   {"better": "lower",  "watch": 0.10, "weak": 0.25}
+  }
+}

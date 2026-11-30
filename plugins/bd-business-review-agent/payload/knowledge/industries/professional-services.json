@@ -1,0 +1,272 @@
+{
+ "id": "professional-services",
+ "name": "Professional services (accounting, legal, consulting)",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh professional services: accounting and audit market, regulation and demand",
+ "question": "How is the accounting, audit and advisory market in Bangladesh organised and regulated, and what drives demand?",
+ "scope": {
+  "sector": "Professional services",
+  "definition": "chartered accountancy and audit (ICAB, FRC); legal and consulting noted as gaps",
+  "geography": "Bangladesh",
+  "period": "2023-2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "The Financial Express",
+   "title": "Many practitioners face regulatory limbo (FRC enlistment of auditors)",
+   "url": "https://thefinancialexpress.com.bd/home/many-practitioners-face-regulatory-limbo",
+   "date": "2025-10-20",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S2"
+  },
+  {
+   "publisher": "The Business Standard",
+   "title": "ICAB, FRC sign MoU to boost audit transparency (press release)",
+   "url": "https://www.tbsnews.net/economy/corporates/icab-frc-sign-mou-boost-audit-transparency-1236011",
+   "date": "2025-09-14",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S3"
+  },
+  {
+   "publisher": "International Federation of Accountants",
+   "title": "Member profile: Institute of Chartered Accountants of Bangladesh",
+   "url": "https://www.ifac.org/about-ifac/membership/members/institute-chartered-accountants-bangladesh",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S4"
+  },
+  {
+   "publisher": "Institute of Chartered Accountants of Bangladesh",
+   "title": "Members' Hand Book (Bangladesh Chartered Accountants Order 1973 and Bye-laws)",
+   "url": "https://www.icab.org.bd/icabadmin/uploads/ckeditor/1696Members%20Hand%20Book%20Final.pdf",
+   "date": "2023",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S5"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "regulation",
+   "claim": "Only ICAB members holding a certificate of practice may practise as chartered accountants; ICAB was established on 6 January 1973 under the Bangladesh Chartered Accountants Order 1973 and has been an IFAC member since 1977.",
+   "sources": [
+    "S4",
+    "S5"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "regulation",
+   "claim": "Auditors of public interest entities must be enlisted with the Financial Reporting Council; under the FRC Enlistment Rules 2022 the enlistment year runs July-June, with renewal due by 20 June.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "About 998 auditors' enlistments were under FRC review in October 2025, fewer than 50 facing further scrutiny.",
+   "subject": "auditor enlistments under FRC review",
+   "value": 998,
+   "unit": "auditors",
+   "year": "2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "challenges",
+   "claim": "Firms face overlapping enlistment by FRC, ICAB, BSEC and DSE (and nine enlistment authorities in all), each with its own criteria; FRC was working towards a single enlistment.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "regulation",
+   "claim": "Public interest entities must file annual financial statements with the FRC (Financial Reporting Act 2015, s.45(3)); ICAB and FRC agreed in September 2025 to use ICAB's Document Verification System (DVS) to check that statements are signed by registered auditors.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "demand",
+   "claim": "The DVS requirement, FRC filing and bank / tax authorities' reliance on verified statements push companies towards registered auditors, supporting demand for audit and accounting services.",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "size",
+   "claim": "Professional, scientific and technical activities are not shown separately in the BBS sector table read; administrative and support services were 0.80% of GDP in FY2024-25, growing 9.62%.",
+   "subject": "administrative and support services share of GDP",
+   "value": 0.8,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F8",
+   "dimension": "prospects",
+   "claim": "Stricter FRC oversight and digital verification favour firms with enlisted partners and quality-control systems.",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "opportunities",
+   "claim": "Advisory work (tax, valuation support, business cases, bank proposals) grows with credit and capital-market rules that require verified financial information.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "incentives": [],
+ "regulations": [
+  {
+   "instrument": "Bangladesh Chartered Accountants Order 1973 and ICAB Bye-laws",
+   "issuer": "Government / ICAB",
+   "date": "1973 (as amended)",
+   "effect": "certificate of practice required; discipline",
+   "applies_to": "chartered accountants",
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "instrument": "Financial Reporting Act 2015; FRC Enlistment Rules 2022",
+   "issuer": "FRC",
+   "date": "2015 / 2022",
+   "effect": "enlistment of auditors of public interest entities; filing of statements",
+   "applies_to": "auditors and public interest entities",
+   "sources": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Consolidation towards regulated, enlisted firms.",
+   "findings": [
+    "F8"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Overlapping enlistment regimes.",
+   "findings": [
+    "F4"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Advisory demand from verified-information requirements.",
+   "findings": [
+    "F6",
+    "F9"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Market size: no published revenue figure for accounting, legal or consulting services in Bangladesh.",
+  "Counts of ICAB members, practising CAs and CA firms were not found in a current official source (press figures of about 600 practising CAs and 150+ firms are undated).",
+  "Market share: firm rankings (Big Four affiliates and local firms) are not published.",
+  "Segments: the split between audit, tax, advisory, legal and consulting work is not published; legal services (Bar Council) and management consulting were not researched.",
+  "Incentives: none apply specifically; VAT and withholding on professional fees are in the tax table (VDS S034.00 15%, s.89 TDS)."
+ ],
+ "summary": [
+  "The accounting and audit market is closely regulated: ICAB licenses practitioners and the FRC enlists auditors of public interest entities (about 998 enlistments under review in October 2025).",
+  "Overlapping enlistment by FRC, ICAB, BSEC and DSE is a cost; digital verification (DVS) and FRC filing push demand to registered auditors.",
+  "No official market-size or firm-ranking data exist; the sector is best sized from the client side (number of PIEs, listed companies, banks)."
+ ],
+ "source_map": [
+  {
+   "name": "ICAB",
+   "what": "members, firms, students, CPD, DVS statistics, bye-laws",
+   "quality": "official",
+   "access": "icab.org.bd (annual report; member directory)",
+   "used": true
+  },
+  {
+   "name": "Financial Reporting Council",
+   "what": "enlisted auditors and firms, inspection reports, standards",
+   "quality": "official",
+   "access": "frcbd.org",
+   "used": false
+  },
+  {
+   "name": "BSEC / DSE panel auditors",
+   "what": "auditors eligible for listed companies",
+   "quality": "official",
+   "access": "sec.gov.bd notices (panel of auditors)",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Bar Council",
+   "what": "lawyer enrolment",
+   "quality": "official",
+   "access": "barcouncil.gov.bd",
+   "used": false
+  },
+  {
+   "name": "BBS national accounts",
+   "what": "professional, scientific and technical activities value added",
+   "quality": "official",
+   "access": "bbs.gov.bd detailed tables",
+   "used": false
+  },
+  {
+   "name": "Press (FE, TBS)",
+   "what": "regulatory developments",
+   "quality": "press",
+   "access": "thefinancialexpress.com.bd; tbsnews.net",
+   "used": true
+  }
+ ]
+}

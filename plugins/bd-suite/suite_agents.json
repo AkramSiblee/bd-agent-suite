@@ -10,6 +10,11 @@
       "plugin": "bd-audit-prep-agent",
       "display": "BD Audit Prep Agent",
       "requirements": "python3 -m pip install --user -e \".[all]\""
+    },
+    {
+      "plugin": "bd-business-review-agent",
+      "display": "BD Business Review Agent",
+      "requirements": "python3 -m pip install --user openpyxl python-docx python-pptx matplotlib pymupdf \"pywin32; sys_platform == 'win32'\""
     }
   ]
 }

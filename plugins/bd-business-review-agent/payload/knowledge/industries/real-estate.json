@@ -1,0 +1,293 @@
+{
+ "id": "real-estate",
+ "name": "Real estate (housing developers)",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh real estate: size, apartment sales, costs and rules",
+ "question": "How big is Bangladesh's real-estate sector, how are apartment sales doing and what drives prices?",
+ "scope": {
+  "sector": "Real estate activities; apartment developers",
+  "definition": "BBS real estate value added (includes owner-occupied housing); REHAB members' apartment sales",
+  "geography": "Bangladesh (Dhaka focus)",
+  "period": "FY2021-FY2025",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "The Daily Star",
+   "title": "Apartment sales down 17pc in FY23 (REHAB figures)",
+   "url": "https://www.thedailystar.net/business/economy/news/apartment-sales-down-17pc-fy23-3395231",
+   "date": "2023-08-16",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S2"
+  },
+  {
+   "publisher": "The Daily Star (October 2023)",
+   "title": "Apartment sales slow for rising prices (REHAB cost assessment)",
+   "url": "https://www.thedailystar.net/business/economy/industries/real-estate/news/apartment-sales-slow-rising-prices-3445951",
+   "date": "2023-10-18",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S3"
+  },
+  {
+   "publisher": "Crown Cement PLC",
+   "title": "Annual Report 2024-2025 (industry outlook)",
+   "url": "https://crowncement.com/wp-content/uploads/2025/12/Annual-Report-2024-25.pdf",
+   "date": "2025-12",
+   "accessed": "2026-11-23",
+   "quality": "filing",
+   "id": "S4"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Real estate activities were 7.81% of GDP in FY2024-25, a share falling steadily from 8.39% in FY2020-21.",
+   "subject": "real estate share of GDP",
+   "value": 7.81,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down. The BBS figure includes the imputed rent of owner-occupied housing, so it overstates developers' activity."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Real estate grew 3.49% in FY2024-25, slower than GDP and near 3.4-3.7% for five years.",
+   "subject": "real estate growth",
+   "value": 3.49,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "REHAB members sold nearly 10,000 apartments in FY2022-23, down about 17% from around 12,000 in FY2021-22.",
+   "subject": "apartments sold by REHAB members",
+   "value": 10000,
+   "unit": "units",
+   "year": "FY2023",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "value_chain",
+   "claim": "REHAB estimated construction costs rose about Tk 484-500 per sq ft in 2022-23: rod Tk 130, stone chips Tk 78.75, labour Tk 60, bricks Tk 50 per sq ft.",
+   "subject": "construction cost increase",
+   "value": 484,
+   "unit": "Tk per sq ft",
+   "year": "2023",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "value_chain",
+   "claim": "Flat prices rose 30-40% in about 18 months to late 2023; a 1,200-1,500 sq ft flat went from about Tk 85 lakh to Tk 1.20 crore (REHAB vice-president).",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "challenges",
+   "claim": "Registration costs rose to about 19-20% of the property's cost (a bank's home-loan unit; REHAB), discouraging formal purchases.",
+   "subject": "registration cost share of property cost",
+   "value": 19,
+   "unit": "%",
+   "year": "2023",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "regulation",
+   "claim": "Approvals for high-rise projects slowed after conditions in RAJUK's Detailed Area Plan (DAP) for Dhaka; developers say its rules are unclear.",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "demand",
+   "claim": "Demand for home loans held steady in 2023 according to bank officials, though borrowing costs rose.",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "challenges",
+   "claim": "Delayed public projects and weak private investment also slowed construction demand in FY2024-25.",
+   "sources": [
+    "S4",
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "opportunities",
+   "claim": "A housing shortage in cities, rising incomes and steady home-loan demand support mid-size flats if registration costs and DAP approvals ease.",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "prospects",
+   "claim": "Real estate's GDP share has fallen for five years; recovery depends on approvals, costs and interest rates.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "incentives": [],
+ "regulations": [
+  {
+   "instrument": "RAJUK Detailed Area Plan (DAP) for Dhaka",
+   "issuer": "RAJUK",
+   "date": "2022 (as amended)",
+   "effect": "limits building height / floor area by area; slowed approvals",
+   "applies_to": "Dhaka developers",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Slow growth until approvals and costs ease.",
+   "findings": [
+    "F2",
+    "F11"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "High construction and registration costs and DAP approvals.",
+   "findings": [
+    "F4",
+    "F6",
+    "F7"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Mid-size urban housing demand.",
+   "findings": [
+    "F8",
+    "F10"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Current (FY2025-26) apartment sales: press reports of a 30-35% fall could not be read (sites refused or removed the pages); REHAB's own data were not found.",
+  "Market share of developers (Bashundhara, Sheltech, Concord, Rangs and others) is not published.",
+  "Registration fees, stamp duty and the 2026-27 capital-gains tax on flats were not read from the law; Bangladesh Bank housing-loan rules not read.",
+  "Segments (luxury, mid-size, affordable; Dhaka vs Chattogram) not measured.",
+  "Incentives (e.g. legalising undisclosed money in flats, reduced registration fees) were not researched from legal texts."
+ ],
+ "summary": [
+  "Real estate is 7.8% of GDP (including owner-occupied housing) and grows only about 3.5% a year, its share falling for five years.",
+  "REHAB members sold about 10,000 flats in FY2023, down 17%; costs rose about Tk 500 per sq ft and prices 30-40%.",
+  "Registration costs (about 20% of value) and Dhaka's DAP approvals are the main brakes; current sales data were not available."
+ ],
+ "source_map": [
+  {
+   "name": "REHAB",
+   "what": "members' sales, prices, costs, member count",
+   "quality": "association",
+   "access": "rehab-bd.org; reported in Daily Star / FE / TBS",
+   "used": true
+  },
+  {
+   "name": "BBS national accounts",
+   "what": "real estate value added",
+   "quality": "official",
+   "access": "bbs.gov.bd; MCCI compilation",
+   "used": false
+  },
+  {
+   "name": "RAJUK",
+   "what": "Detailed Area Plan, building approvals",
+   "quality": "official",
+   "access": "rajuk.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Bank",
+   "what": "housing loans outstanding, refinance schemes",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "NBR / Ministry of Law (registration)",
+   "what": "stamp duty, registration fee, gain tax on property",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  },
+  {
+   "name": "Listed developers' filings",
+   "what": "few listed (e.g. Eastern Housing, Shanta via bond)",
+   "quality": "filing",
+   "access": "DSE",
+   "used": false
+  }
+ ]
+}

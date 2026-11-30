@@ -1,0 +1,24 @@
+{
+  "_comment": "Bank-statement narration keywords -> cash categories, used by scripts/treasury/cash_position.py. Categories are those of the 13-week cash flow (scripts/plan/cash13_engine.py) so actuals compare with the forecast line by line, plus 'Bank charges and duties', 'Interest received' and 'Internal transfer' (between the client's own accounts; excluded from receipts and payments). First match wins, receipts rules for credits and payment rules for debits. Matching is case-insensitive on the narration. A client's corrections go in <client>/Input/Treasury/_categories.json: {\"<narration text>\": \"<category>\"}.",
+  "credits": [
+    ["Internal transfer", ["own a/c", "own account", "from own", "fund transfer from", "trf from own", "sweep"]],
+    ["Interest received", ["interest credit", "interest on snd", "interest on std", "fdr interest", "profit credit"]],
+    ["Other receipts", ["loan disbursement", "loan disbursed", "cc drawn", "od drawn", "refund", "insurance claim", "subsidy", "export incentive", "cash incentive"]],
+    ["Collections - new sales", ["beftn", "rtgs", "npsb", "clearing", "cash deposit", "deposit", "bkash", "nagad", "rocket", "pos settlement", "card settlement", "ssl", "collection", "trf from", "transfer from", "remittance", "export proceeds", "realisation", "realization"]]
+  ],
+  "debits": [
+    ["Internal transfer", ["own a/c", "own account", "to own", "own cc", "own od", "fund transfer to", "trf to own", "sweep"]],
+    ["Bank charges and duties", ["excise duty", "source tax on interest", "tax on interest", "sms charge", "service charge", "maintenance fee", "account maintenance", "commission", "card fee", "vat on charge", "charges", "charge"]],
+    ["Payroll", ["salary", "salaries", "payroll", "wages", "bonus", "festival allowance"]],
+    ["Rent and occupancy", ["rent", "utility", "electricity", "desco", "dpdc", "wasa", "titas", "gas bill"]],
+    ["Loan interest", ["loan interest", "interest debit", "interest charged", "od interest", "cc interest"]],
+    ["Loan principal", ["loan recovery", "instalment", "installment", "emi", "loan repayment", "term loan"]],
+    ["VAT payments", ["vat", "mushak", "e-return"]],
+    ["Advance income tax", ["income tax", "advance tax", "ait", "tax challan", "a-challan", "nbr"]],
+    ["Capital expenditures", ["machinery", "equipment", "vehicle", "fit-out", "fitout", "construction", "capex"]],
+    ["Owner draws and dividends", ["dividend", "director", "drawings", "owner"]],
+    ["Suppliers - new purchases", ["lc ", "lc margin", "import", "pay order", "supplier", "vendor", "purchase", "cheque", "chq", "beftn", "rtgs", "npsb", "transfer to", "trf to"]]
+  ],
+  "default_credit": "Other receipts",
+  "default_debit": "Other operating"
+}

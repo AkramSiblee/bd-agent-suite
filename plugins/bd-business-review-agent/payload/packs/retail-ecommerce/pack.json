@@ -1,0 +1,326 @@
+{
+  "id": "retail-ecommerce",
+  "name": "Retail / e-commerce",
+  "version": "1.0",
+  "owner_module": "Plan",
+  "description": "Online store plus optional physical stores. Revenue = online orders x AOV net of returns + stores x sales per store, both shaped by a monthly seasonality index. Cost of sales includes fulfilment and payment fees.",
+  "drivers": {
+    "online_sessions": {
+      "label": "Online sessions per month (before seasonality)",
+      "unit": "sessions",
+      "fmt": "count"
+    },
+    "conversion_rate": {
+      "label": "Conversion rate (orders / sessions)",
+      "unit": "rate",
+      "fmt": "pct"
+    },
+    "avg_order_value": {
+      "label": "Average order value, gross",
+      "unit": "CCY",
+      "fmt": "money2"
+    },
+    "return_rate": {
+      "label": "Returns as % of gross online sales",
+      "unit": "rate",
+      "fmt": "pct"
+    },
+    "store_count": {
+      "label": "Stores open (month-end)",
+      "unit": "stores",
+      "fmt": "count"
+    },
+    "sales_per_store": {
+      "label": "Net sales per store per month (before seasonality)",
+      "unit": "CCY",
+      "fmt": "money"
+    },
+    "seasonality": {
+      "label": "Seasonality index (1.00 = average month)",
+      "unit": "index",
+      "fmt": "ratio"
+    },
+    "product_cost_pct": {
+      "label": "Product cost as % of net revenue",
+      "unit": "rate",
+      "fmt": "pct"
+    },
+    "fulfilment_cost_per_order": {
+      "label": "Fulfilment and shipping cost per online order",
+      "unit": "CCY",
+      "fmt": "money2"
+    },
+    "payment_fee_pct": {
+      "label": "Payment processing fees, % of gross online sales",
+      "unit": "rate",
+      "fmt": "pct"
+    },
+    "marketing_pct": {
+      "label": "Marketing spend, % of revenue",
+      "unit": "rate",
+      "fmt": "pct"
+    },
+    "store_staff_per_store": {
+      "label": "Store staff FTE per store",
+      "unit": "FTE",
+      "fmt": "ratio"
+    },
+    "store_staff_cost": {
+      "label": "Monthly cost per store FTE (fully loaded)",
+      "unit": "CCY",
+      "fmt": "money"
+    },
+    "hq_headcount": {
+      "label": "Head-office FTE",
+      "unit": "FTE",
+      "fmt": "count"
+    },
+    "hq_staff_cost": {
+      "label": "Monthly cost per head-office FTE (fully loaded)",
+      "unit": "CCY",
+      "fmt": "money"
+    },
+    "rent_per_store": {
+      "label": "Rent per store per month (expensed; IFRS 16 not modelled, see the Assumptions log)",
+      "unit": "CCY",
+      "fmt": "money"
+    },
+    "hq_rent": {
+      "label": "Head-office and warehouse rent per month",
+      "unit": "CCY",
+      "fmt": "money"
+    },
+    "platform_fee_pct": {
+      "label": "E-commerce platform and apps, % of online net revenue",
+      "unit": "rate",
+      "fmt": "pct"
+    },
+    "other_ga": {
+      "label": "Other G&A per month",
+      "unit": "CCY",
+      "fmt": "money"
+    },
+    "store_fitout_cost": {
+      "label": "Fit-out capex per new store (Third Schedule FURN, 10%)",
+      "unit": "CCY",
+      "fmt": "money"
+    },
+    "maintenance_capex_pct": {
+      "label": "Maintenance capex, % of revenue (Third Schedule FURN, 10%)",
+      "unit": "rate",
+      "fmt": "pct"
+    },
+    "it_capex": {
+      "label": "IT hardware capex per month (Third Schedule COMP, 25%)",
+      "unit": "CCY",
+      "fmt": "money"
+    }
+  },
+  "lines": [
+    {
+      "name": "orders",
+      "label": "Online orders",
+      "expr": "online_sessions * seasonality * conversion_rate",
+      "section": "Revenue",
+      "kind": "flow",
+      "fmt": "count"
+    },
+    {
+      "name": "online_gross",
+      "label": "Online gross sales",
+      "expr": "orders * avg_order_value",
+      "section": "Revenue",
+      "kind": "flow"
+    },
+    {
+      "name": "online_returns",
+      "label": "Less: returns",
+      "expr": "online_gross * return_rate",
+      "section": "Revenue",
+      "kind": "flow"
+    },
+    {
+      "name": "online_revenue",
+      "label": "Online net revenue",
+      "expr": "online_gross - online_returns",
+      "section": "Revenue",
+      "kind": "flow"
+    },
+    {
+      "name": "store_revenue",
+      "label": "Store net revenue",
+      "expr": "store_count * sales_per_store * seasonality",
+      "section": "Revenue",
+      "kind": "flow"
+    },
+    {
+      "name": "revenue",
+      "label": "Net revenue",
+      "expr": "online_revenue + store_revenue",
+      "section": "Revenue",
+      "kind": "flow",
+      "bold": true
+    },
+    {
+      "name": "cogs_product",
+      "label": "Product cost",
+      "expr": "revenue * product_cost_pct",
+      "section": "Cost of sales",
+      "kind": "flow"
+    },
+    {
+      "name": "fulfilment",
+      "label": "Fulfilment and shipping",
+      "expr": "orders * fulfilment_cost_per_order",
+      "section": "Cost of sales",
+      "kind": "flow"
+    },
+    {
+      "name": "payment_fees",
+      "label": "Payment processing fees",
+      "expr": "online_gross * payment_fee_pct",
+      "section": "Cost of sales",
+      "kind": "flow"
+    },
+    {
+      "name": "cogs",
+      "label": "Cost of sales",
+      "expr": "cogs_product + fulfilment + payment_fees",
+      "section": "Cost of sales",
+      "kind": "flow",
+      "bold": true
+    },
+    {
+      "name": "marketing",
+      "label": "Marketing",
+      "expr": "revenue * marketing_pct",
+      "section": "Operating expenses",
+      "kind": "flow"
+    },
+    {
+      "name": "payroll",
+      "label": "Payroll",
+      "expr": "store_count * store_staff_per_store * store_staff_cost + hq_headcount * hq_staff_cost",
+      "section": "Operating expenses",
+      "kind": "flow"
+    },
+    {
+      "name": "occupancy",
+      "label": "Occupancy (rent)",
+      "expr": "store_count * rent_per_store + hq_rent",
+      "section": "Operating expenses",
+      "kind": "flow"
+    },
+    {
+      "name": "platform",
+      "label": "Platform and technology",
+      "expr": "online_revenue * platform_fee_pct",
+      "section": "Operating expenses",
+      "kind": "flow"
+    },
+    {
+      "name": "other_ga_exp",
+      "label": "Other G&A",
+      "expr": "other_ga",
+      "section": "Operating expenses",
+      "kind": "flow"
+    },
+    {
+      "name": "opex",
+      "label": "Operating expenses",
+      "expr": "marketing + payroll + occupancy + platform + other_ga_exp",
+      "section": "Operating expenses",
+      "kind": "flow",
+      "bold": true
+    }
+  ],
+  "map": {
+    "revenue": "revenue",
+    "cogs": "cogs",
+    "opex": "opex",
+    "ar_base": "revenue",
+    "inventory_base": "cogs_product",
+    "ap_base": "cogs_product"
+  },
+  "capex": {
+    "FURN": {
+      "expr": "MAX(0, store_count - store_count[-1]) * store_fitout_cost + revenue * maintenance_capex_pct",
+      "label": "Store fit-out, furniture and fixtures (class FURN)",
+      "book_life_years": 7
+    },
+    "COMP": {
+      "expr": "it_capex",
+      "label": "IT hardware (class COMP)",
+      "book_life_years": 3
+    }
+  },
+  "kpis": [
+    {
+      "name": "kpi_gross_margin",
+      "label": "Gross margin %",
+      "expr": "SAFEDIV(gross_profit, revenue)",
+      "fmt": "pct"
+    },
+    {
+      "name": "kpi_ebitda_margin",
+      "label": "EBITDA margin %",
+      "expr": "SAFEDIV(ebitda, revenue)",
+      "fmt": "pct"
+    },
+    {
+      "name": "kpi_online_share",
+      "label": "Online share of revenue",
+      "expr": "SAFEDIV(online_revenue, revenue)",
+      "fmt": "pct"
+    },
+    {
+      "name": "kpi_contribution_per_order",
+      "label": "Online contribution per order",
+      "expr": "SAFEDIV(online_revenue * (1 - product_cost_pct) - fulfilment - payment_fees, orders)",
+      "fmt": "money2",
+      "annual": false
+    },
+    {
+      "name": "kpi_marketing_pct",
+      "label": "Marketing % of revenue",
+      "expr": "SAFEDIV(marketing, revenue)",
+      "fmt": "pct"
+    }
+  ],
+  "required_inputs_note": "Every driver above must have a Base value for every forecast period (a row with blank From/To covers all periods). Seasonality comes from the 04_Seasonality tab.",
+  "budget_map": {
+    "_comment": "How Plan lines become 05_Budget_Forecast rows for the next Review (export_budget.py).",
+    "Revenue": {
+      "code": "PLAN-REV",
+      "name": "Revenue (Plan)",
+      "lines": [
+        "revenue"
+      ]
+    },
+    "COGS": {
+      "code": "PLAN-COGS",
+      "name": "Cost of sales incl. fulfilment and payment fees (Plan)",
+      "lines": [
+        "cogs"
+      ]
+    },
+    "OpEx-S&M": {
+      "code": "PLAN-SM",
+      "name": "Marketing (Plan)",
+      "lines": [
+        "marketing"
+      ]
+    },
+    "OpEx-G&A": {
+      "code": "PLAN-GA",
+      "name": "Payroll, occupancy, platform, other G&A and depreciation (Plan)",
+      "lines": [
+        "payroll",
+        "occupancy",
+        "platform",
+        "other_ga_exp",
+        "depreciation"
+      ]
+    }
+  }
+}

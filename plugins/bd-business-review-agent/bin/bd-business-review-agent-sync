@@ -1,0 +1,5 @@
+#!/bin/sh
+# Install or update the BD Business Review Agent in the current folder. See agent_sync.py.
+HERE="$(dirname "$0")/.."
+if command -v python3 >/dev/null 2>&1 && python3 -c "" >/dev/null 2>&1; then exec python3 "$HERE/agent_sync.py" "$@"; fi
+exec python "$HERE/agent_sync.py" "$@"

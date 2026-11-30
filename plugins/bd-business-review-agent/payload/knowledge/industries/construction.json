@@ -1,0 +1,271 @@
+{
+ "id": "construction",
+ "name": "Construction",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh construction: size, growth, public spending and materials",
+ "question": "How big is construction in Bangladesh, why has it slowed, and what drives it?",
+ "scope": {
+  "sector": "Construction",
+  "definition": "BBS construction value added; public development spending (ADP); key materials (cement)",
+  "geography": "Bangladesh",
+  "period": "FY2021-FY2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "General Economics Division, Bangladesh Planning Commission",
+   "title": "Bangladesh State of the Economy 2025",
+   "url": "https://gedkp.gov.bd/wp-content/uploads/2025/12/Bangladesh-State-of-the-Economy-2025-Final.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S2"
+  },
+  {
+   "publisher": "Crown Cement PLC",
+   "title": "Annual Report 2024-2025 (industry outlook)",
+   "url": "https://crowncement.com/wp-content/uploads/2025/12/Annual-Report-2024-25.pdf",
+   "date": "2025-12",
+   "accessed": "2026-11-23",
+   "quality": "filing",
+   "id": "S3"
+  },
+  {
+   "publisher": "The Daily Star",
+   "title": "Bangladesh's cement producers reject US 'overcapacity' claims (BCMA figures)",
+   "url": "https://www.thedailystar.net/business/economy/news/bangladeshs-cement-producers-reject-us-overcapacity-claims-4130441",
+   "date": "2026-03-17",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S4"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Construction was 9.48% of GDP in FY2024-25, down from 9.73% in FY2023-24.",
+   "subject": "construction share of GDP",
+   "value": 9.48,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Construction growth slowed to 1.46% in FY2024-25 from 5.63% in FY2023-24 and 8.71% in FY2021-22.",
+   "subject": "construction growth",
+   "value": 1.46,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F3",
+   "dimension": "demand",
+   "claim": "Public development spending collapsed: ADP execution was 67.85% in FY2024-25, a 20-year low, against 80.63% a year earlier; Tk 153,451 crore was spent of a revised Tk 226,165 crore.",
+   "subject": "ADP execution rate",
+   "value": 67.85,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "demand",
+   "claim": "Among big spenders, Housing and Public Works executed 85.05% of its ADP, Local Government 84.50%, Roads 73.24%, Railways 75.74% and Bridges 67.82% in FY2024-25.",
+   "subject": "Roads Division ADP execution",
+   "value": 73.24,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "demand",
+   "claim": "Cement consumption, a proxy for construction activity, roughly doubled from about 20 Mt in 2014 to 38 Mt in 2024, and was 39.75 Mt in 2025.",
+   "subject": "cement consumption",
+   "value": 38,
+   "unit": "million tonnes",
+   "year": "2024",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "challenges",
+   "claim": "Delayed public infrastructure projects amid fiscal constraints cut cement sales in FY2024-25.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "challenges",
+   "claim": "Private investment fell to 22.48% of GDP in FY2024-25 from 23.96%.",
+   "subject": "private investment share of GDP",
+   "value": 22.48,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "prospects",
+   "claim": "Industry expects recovery as macroeconomic stability returns and infrastructure spending resumes; cement makers put long-run demand growth at about 8-10% a year.",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "opportunities",
+   "claim": "Per-capita cement use of about 210 kg, far below regional peers, points to long-run construction growth with urbanisation.",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "value_chain",
+   "claim": "Construction materials depend on imports: about 90% of clinker is imported, and duty on clinker moved to 15% ad valorem.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Recovery depends on public spending resuming.",
+   "findings": [
+    "F3",
+    "F8"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Weak public and private investment.",
+   "findings": [
+    "F3",
+    "F6",
+    "F7"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Long-run demand from low per-capita cement use and urbanisation.",
+   "findings": [
+    "F5",
+    "F9"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No market-share data for contractors: construction firms are largely unlisted and no league table is published.",
+  "Regulation: Bangladesh National Building Code 2020, RAJUK / Detailed Area Plan, Public Procurement Rules were not read.",
+  "Incentives: none researched.",
+  "Steel (rod) consumption, the other key material, is covered under the steel industry (batch 2).",
+  "Segments (housing, infrastructure, industrial buildings) are not split in BBS data read."
+ ],
+ "summary": [
+  "Construction is 9.5% of GDP but almost stalled in FY2025 (growth 1.46%), as ADP execution fell to a 20-year low of 67.85%.",
+  "Cement use (about 38-40 Mt a year) doubled in a decade; per-capita use is low, so long-run growth potential remains.",
+  "Recovery depends on public infrastructure spending and private investment, both weak in FY2025."
+ ],
+ "source_map": [
+  {
+   "name": "BBS national accounts",
+   "what": "construction value added and growth",
+   "quality": "official",
+   "access": "bbs.gov.bd; compiled by MCCI",
+   "used": false
+  },
+  {
+   "name": "IMED (Implementation Monitoring and Evaluation Division)",
+   "what": "ADP spending by ministry and project",
+   "quality": "official",
+   "access": "imed.gov.bd monthly reports",
+   "used": false
+  },
+  {
+   "name": "Cement and steel producers' annual reports",
+   "what": "material demand, industry outlook",
+   "quality": "filing",
+   "access": "DSE; company websites",
+   "used": true
+  },
+  {
+   "name": "MCCI economy reviews",
+   "what": "BBS and IMED tables compiled",
+   "quality": "association",
+   "access": "mccibd.org",
+   "used": true
+  },
+  {
+   "name": "RAJUK / Housing and Public Works / BNBC 2020",
+   "what": "building approvals, codes, Dhaka Detailed Area Plan",
+   "quality": "official",
+   "access": "rajuk.gov.bd; mohpw.gov.bd",
+   "used": false
+  },
+  {
+   "name": "REHAB",
+   "what": "housing developers' sales and approvals",
+   "quality": "association",
+   "access": "rehab-bd.org; press",
+   "used": false
+  }
+ ]
+}

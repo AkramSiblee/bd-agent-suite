@@ -1,0 +1,440 @@
+{
+ "id": "oil-gas",
+ "name": "Oil and gas",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh natural gas: production, reserves, LNG, consumption and producers",
+ "question": "How much gas does Bangladesh produce and import, who produces it, who uses it, and how long will reserves last?",
+ "scope": {
+  "sector": "Natural gas (upstream and supply); petroleum products and LPG noted as gaps",
+  "definition": "domestic gas and condensate production, LNG imports, consumption by sector",
+  "geography": "Bangladesh",
+  "period": "FY2024-FY2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Hydrocarbon Unit, Energy and Mineral Resources Division",
+   "title": "Annual Report on Gas Production, Distribution and Consumption 2024-25",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-hcu/2026/1/4927a8a2-ee6c-4bc2-82b6-eeb10063b0f3.pdf",
+   "date": "2026-01",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "Centre for Policy Dialogue",
+   "title": "Currents of Change: Quarterly Brief of the Power & Energy Sector of Bangladesh, Vol. 3 No. 3 (January-March 2026)",
+   "url": "https://cpd.org.bd/resources/2026/04/Currents-of-Change-Quarterly-Brief-of-Power-Energy_v3b3.pdf",
+   "date": "2026-04",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S2"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Gas production in FY2024-25 was 696.10 Bcf, an average of 1,907 MMcfd, down from 2,049 MMcfd (747.74 Bcf) in FY2023-24.",
+   "subject": "domestic gas production",
+   "value": 1907.12,
+   "unit": "MMcfd",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Total gas consumption in FY2024-25 was 900.3 Bcf; the power sector was the largest user (372.3 Bcf).",
+   "subject": "gas consumption",
+   "value": 900.289,
+   "unit": "Bcf",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "Remaining proven + probable reserves were 8.15 Tcf in June 2025, after cumulative production of 21.77 Tcf out of 29.93 Tcf recoverable.",
+   "subject": "remaining gas reserves",
+   "value": 8.15,
+   "unit": "Tcf",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "size",
+   "claim": "At FY2024-25 production (0.696 Tcf a year), remaining reserves would last about 12 years (firm's arithmetic, ignoring new discoveries and decline).",
+   "subject": "reserve life",
+   "value": 12,
+   "unit": "years",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "share",
+   "claim": "International oil companies (Chevron, Tullow) produced 60% of gas (1,146 MMcfd); national companies (BGFCL, SGFL, BAPEX) 40% (761 MMcfd).",
+   "subject": "IOC share of gas production",
+   "value": 60.1,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "share",
+   "claim": "Four fields (Bibiyana, Titas, Jalalabad, Habiganj) supplied 81% of daily production (1,553 of 1,907 MMcfd).",
+   "subject": "top-4 field share of production",
+   "value": 81,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "value_chain",
+   "claim": "LNG imports were 281.9 Bcf in FY2024-25 and 1.51 Tcf cumulatively since August 2018; regasification capacity is 1,100 MMcfd (two floating terminals at Maheshkhali, 600 and 500 MMcfd, the latter Summit LNG).",
+   "subject": "LNG imports",
+   "value": 281.89,
+   "unit": "Bcf",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "segments",
+   "claim": "Consumption by sector FY2024-25: power 41%, industry 19%, captive power 17%, households 11%, fertiliser 6%, CNG 5%, commercial 1%.",
+   "subject": "power share of gas consumption",
+   "value": 41.4,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "value_chain",
+   "claim": "Condensate production was 2.68 million barrels in FY2024-25 (2.91 million the year before), mostly from Bibiyana.",
+   "subject": "condensate production",
+   "value": 2.676,
+   "unit": "million barrels",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "challenges",
+   "claim": "LNG imports cost Tk 42,000 crore (114 cargoes) in FY2024-25; the FY2025-26 cost was estimated at Tk 60,582 crore, rising towards Tk 97,000 crore after the 2026 Middle East crisis.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "challenges",
+   "claim": "LNG's share of gas supply fell from about 33-36% to 28-33% in March 2026 when cargoes were disrupted; LNG stocks covered only 3-4 days in early April 2026.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "prospects",
+   "claim": "EPSMP-2026 and the new government emphasise domestic exploration (strengthening BAPEX) and new LNG import infrastructure.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "opportunities",
+   "claim": "Falling domestic output and costly LNG make exploration (BAPEX discoveries at Bhola North, Jokiganj, Ilisha), energy efficiency and fuel switching to renewables the main openings.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F14",
+   "dimension": "demand",
+   "claim": "Power, industry and captive generation together take 77% of gas, so industrial demand and power dispatch drive the gas balance.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Gas production by producer, FY2024-25",
+   "metric": "production",
+   "year": "FY2025",
+   "unit": "MMcfd",
+   "rows": [
+    {
+     "company": "Chevron (Bibiyana, Jalalabad, Moulavibazar)",
+     "value": 1109.72,
+     "share": 0.5819,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "BGFCL",
+     "value": 513.9,
+     "share": 0.2695,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "SGFL",
+     "value": 134.64,
+     "share": 0.0706,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "BAPEX",
+     "value": 112.21,
+     "share": 0.0588,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Tullow",
+     "value": 36.64,
+     "share": 0.0192,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "total": 1907.12,
+   "total_sources": [
+    "S1"
+   ]
+  },
+  {
+   "table": "Gas consumption by sector, FY2024-25",
+   "metric": "volume",
+   "year": "FY2025",
+   "unit": "Bcf",
+   "rows": [
+    {
+     "company": "Power",
+     "value": 372.296,
+     "share": 0.4135,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Industry",
+     "value": 170.254,
+     "share": 0.1891,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Captive power",
+     "value": 149.752,
+     "share": 0.1663,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Domestic (households)",
+     "value": 97.832,
+     "share": 0.1087,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Fertiliser",
+     "value": 56.73,
+     "share": 0.063,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "CNG",
+     "value": 46.694,
+     "share": 0.0519,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Commercial",
+     "value": 5.63,
+     "share": 0.0063,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Tea estates",
+     "value": 1.1,
+     "share": 0.0012,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "total": 900.289,
+   "total_sources": [
+    "S1"
+   ]
+  }
+ ],
+ "regulations": [
+  {
+   "instrument": "Power and Energy Sector Master Plan (EPSMP-2026)",
+   "issuer": "Interim government",
+   "date": "2026",
+   "effect": "domestic exploration, LNG infrastructure, renewables",
+   "applies_to": "gas and power",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Reserves last about 12 years at current output without new finds; policy favours exploration and more LNG capacity.",
+   "findings": [
+    "F4",
+    "F12"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Domestic output is falling while LNG is costly and exposed to supply shocks.",
+   "findings": [
+    "F1",
+    "F10",
+    "F11"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Exploration, efficiency and switching to renewables.",
+   "findings": [
+    "F13"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Petroleum products (BPC imports, refinery output, retail prices) and the LPG market (operators' shares) were not researched; LPG share data are not published officially.",
+  "Gas tariffs by sector (BERC orders) and production-sharing contract terms were not read.",
+  "Incentives for exploration and LPG were not researched from legal texts.",
+  "Production (696 Bcf) plus LNG (282 Bcf) exceeds reported consumption (900 Bcf); the report does not reconcile the difference (system use, losses, stock)."
+ ],
+ "summary": [
+  "Domestic gas output is falling: 1,907 MMcfd in FY2024-25, down 7% in a year; remaining reserves of 8.15 Tcf last about 12 years at that rate.",
+  "Chevron alone produces 58% of the country's gas; with Tullow, foreign companies produce 60%; four fields give 81%.",
+  "LNG (282 Bcf in FY2025, 1,100 MMcfd regasification) fills the gap at high and volatile cost.",
+  "Power takes 41% of gas, industry and captive power 36%, households 11%, fertiliser 6%."
+ ],
+ "source_map": [
+  {
+   "name": "Hydrocarbon Unit annual gas report",
+   "what": "production by field and company, reserves, LNG, consumption by sector",
+   "quality": "official",
+   "access": "emrd.gov.bd / hcu (PDF on government object storage)",
+   "used": true
+  },
+  {
+   "name": "Petrobangla annual report and MIS",
+   "what": "production, sales, finances, LNG cost, subsidiaries",
+   "quality": "official",
+   "access": "petrobangla.org.bd",
+   "used": false
+  },
+  {
+   "name": "BPC (Bangladesh Petroleum Corporation)",
+   "what": "petroleum product imports, sales, prices",
+   "quality": "official",
+   "access": "bpc.gov.bd",
+   "used": false
+  },
+  {
+   "name": "BERC",
+   "what": "gas, LPG and fuel price orders",
+   "quality": "official",
+   "access": "berc.org.bd",
+   "used": false
+  },
+  {
+   "name": "Listed companies' annual reports",
+   "what": "Titas Gas, Jamuna Oil, Meghna Petroleum, Padma Oil, LPG (Omera via MJL, Linde), Summit Power",
+   "quality": "filing",
+   "access": "DSE and company websites",
+   "used": false
+  },
+  {
+   "name": "CPD quarterly energy briefs",
+   "what": "LNG costs, supply crises, policy",
+   "quality": "research",
+   "access": "cpd.org.bd PDFs",
+   "used": true
+  }
+ ]
+}

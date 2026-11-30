@@ -1,0 +1,631 @@
+{
+ "_comment": "Capital-raising document suite (scripts/capital/). For each family: the documents built, the sections each document must contain (the QA step fails a document that misses a required section), the rule or market practice behind each section, and the disclaimer keys (text in config/firm-profile.json 'disclaimers', approved by the firm's quality-control partner). 'ref' cites the rule where one exists; 'practice' marks market practice with no rule behind it.",
+ "version": "1.0",
+ "confidentiality": "STRICTLY PRIVATE AND CONFIDENTIAL",
+ "families": {
+  "bank_loan": {
+   "name": "Bank loan (bilateral or syndicated)",
+   "route_ids": [
+    "term_loan_working_capital",
+    "syndicated_loan"
+   ],
+   "disclaimers": [
+    "capital_general",
+    "credit_memo",
+    "fofi_projection"
+   ],
+   "documents": {
+    "credit_memorandum": {
+     "title": "Credit Memorandum and Loan Application",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "summary",
+       "title": "Transaction summary and the request",
+       "ref": "practice"
+      },
+      {
+       "id": "highlights",
+       "title": "Key credit strengths",
+       "ref": "practice"
+      },
+      {
+       "id": "borrower",
+       "title": "The borrower: profile, ownership, management, group",
+       "ref": "BRPD 15/2024 (CIB, group); ICRRS para 2.3 (management)"
+      },
+      {
+       "id": "project",
+       "title": "The project: rationale, scope, technology, implementation",
+       "ref": "practice; bank project appraisal"
+      },
+      {
+       "id": "market",
+       "title": "Market and competitive position",
+       "ref": "ICRRS para 2.3 (industry prospects)"
+      },
+      {
+       "id": "cost_funding",
+       "title": "Project cost and means of finance",
+       "ref": "bank credit policy (sponsor equity share)"
+      },
+      {
+       "id": "financials",
+       "title": "Historical and projected financials",
+       "ref": "ICRRS para 1.5 g (audited statements, DVS)"
+      },
+      {
+       "id": "repayment",
+       "title": "Repayment capacity, DSCR and sensitivity",
+       "ref": "BRPD 15/2024 para 6(b)(2); bank credit policy (min DSCR)"
+      },
+      {
+       "id": "security",
+       "title": "Security package and collateral cover",
+       "ref": "ICRRS para 2.3 (security); BRPD 14/2012 forced sale value"
+      },
+      {
+       "id": "regulatory",
+       "title": "Bangladesh Bank and regulatory compliance",
+       "ref": "BRPD 01/2022 (single borrower); ESRM 2022; ECR 2023"
+      },
+      {
+       "id": "risks",
+       "title": "Key risks and mitigants",
+       "ref": "practice"
+      },
+      {
+       "id": "term_sheet",
+       "title": "Indicative term sheet",
+       "ref": "practice"
+      },
+      {
+       "id": "annex_figures",
+       "title": "Annex: figure register (tie-out to the verified model)",
+       "ref": "firm QA"
+      }
+     ]
+    },
+    "term_sheet": {
+     "title": "Indicative Term Sheet",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "terms",
+       "title": "Terms",
+       "ref": "practice"
+      }
+     ]
+    },
+    "credit_deck": {
+     "title": "Credit Committee Presentation",
+     "formats": [
+      "pptx",
+      "pdf"
+     ],
+     "sections": []
+    }
+   }
+  },
+  "bond": {
+   "name": "Bond / sukuk (private placement or public issue)",
+   "route_ids": [
+    "bond_private_offer",
+    "bond_public_issue",
+    "green_bond",
+    "sustainability_linked_bond",
+    "convertible_bond",
+    "zero_coupon_bond",
+    "perpetual_bond",
+    "sukuk_private_offer",
+    "sukuk_public_issue",
+    "debt_securities_listing"
+   ],
+   "disclaimers": [
+    "capital_general",
+    "bond_im",
+    "fofi_projection"
+   ],
+   "documents": {
+    "info_memorandum": {
+     "title": "Information Memorandum",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "offer_summary",
+       "title": "The offer at a glance",
+       "ref": "BSEC (Debt Securities) Rules 2021 Schedule B"
+      },
+      {
+       "id": "risks",
+       "title": "Risk factors and management's perception of the risks",
+       "ref": "Schedule B 2(3)"
+      },
+      {
+       "id": "use_of_proceeds",
+       "title": "Use of proceeds",
+       "ref": "Schedule B"
+      },
+      {
+       "id": "features",
+       "title": "Features of the securities",
+       "ref": "Schedule B"
+      },
+      {
+       "id": "repayment",
+       "title": "Debt service, cover and sensitivity",
+       "ref": "Schedule B; DSR 2021 rating requirement"
+      },
+      {
+       "id": "rights",
+       "title": "Rights and obligations of the issuer, trustee, issue manager and investors",
+       "ref": "Schedule B; trust deed (Schedule C)"
+      },
+      {
+       "id": "issuer",
+       "title": "The issuer",
+       "ref": "Schedule B"
+      },
+      {
+       "id": "project",
+       "title": "The project financed",
+       "ref": "practice"
+      },
+      {
+       "id": "rating_trustee",
+       "title": "Credit rating, trustee and security",
+       "ref": "DSR 2021; Credit Rating Companies Rules 2022"
+      },
+      {
+       "id": "tax",
+       "title": "Taxation of investors",
+       "ref": "ITA 2023 s.106; Tax at Source Rules 2026"
+      },
+      {
+       "id": "subscription",
+       "title": "Subscription and application procedure",
+       "ref": "DSR 2021 (private offer / public issue)"
+      },
+      {
+       "id": "annex_figures",
+       "title": "Annex: figure register",
+       "ref": "firm QA"
+      }
+     ]
+    },
+    "bond_term_sheet": {
+     "title": "Indicative Term Sheet (Bond)",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "terms",
+       "title": "Indicative terms",
+       "ref": "practice"
+      }
+     ]
+    },
+    "investor_deck": {
+     "title": "Investor Presentation",
+     "formats": [
+      "pptx",
+      "pdf"
+     ],
+     "sections": []
+    }
+   }
+  },
+  "private_equity": {
+   "name": "Private equity / strategic investment",
+   "route_ids": [
+    "private_offer_unlisted",
+    "preference_shares",
+    "fdi_equity",
+    "alternative_investment_fund"
+   ],
+   "disclaimers": [
+    "capital_general",
+    "pe_cim",
+    "fofi_projection",
+    "valuation_support"
+   ],
+   "documents": {
+    "teaser": {
+     "title": "Investment Teaser",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "anonymous": true,
+     "sections": [
+      {
+       "id": "t_opportunity",
+       "title": "The opportunity",
+       "ref": "practice"
+      },
+      {
+       "id": "t_highlights",
+       "title": "Investment highlights",
+       "ref": "practice"
+      },
+      {
+       "id": "t_financials",
+       "title": "Financial snapshot",
+       "ref": "practice"
+      },
+      {
+       "id": "t_transaction",
+       "title": "The proposed transaction",
+       "ref": "practice"
+      },
+      {
+       "id": "t_next",
+       "title": "Next steps",
+       "ref": "practice"
+      }
+     ]
+    },
+    "cim": {
+     "title": "Confidential Information Memorandum",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "exec_summary",
+       "title": "Executive summary",
+       "ref": "practice"
+      },
+      {
+       "id": "thesis",
+       "title": "Investment thesis",
+       "ref": "practice"
+      },
+      {
+       "id": "business",
+       "title": "Business overview and history",
+       "ref": "practice"
+      },
+      {
+       "id": "operations",
+       "title": "Products, operations and customers",
+       "ref": "practice"
+      },
+      {
+       "id": "market",
+       "title": "Market and competitive landscape",
+       "ref": "practice"
+      },
+      {
+       "id": "strategy",
+       "title": "Strategy and growth plan",
+       "ref": "practice"
+      },
+      {
+       "id": "management",
+       "title": "Management, board and governance",
+       "ref": "BSEC Corporate Governance Code 2018 (for a later listing)"
+      },
+      {
+       "id": "esg",
+       "title": "Environment, social and governance",
+       "ref": "ECR 2023; Labour Act 2006"
+      },
+      {
+       "id": "historicals",
+       "title": "Historical financial performance",
+       "ref": "audited statements (IFRS as adopted, ICAB DVC)"
+      },
+      {
+       "id": "projections",
+       "title": "Financial projections",
+       "ref": "ISAE 3400 basis disclosed; projection disclaimer"
+      },
+      {
+       "id": "valuation",
+       "title": "Valuation perspective",
+       "ref": "supporting analysis for the firm's qualified valuer (Value module)"
+      },
+      {
+       "id": "transaction",
+       "title": "The proposed transaction and use of funds",
+       "ref": "practice"
+      },
+      {
+       "id": "regulatory",
+       "title": "Regulatory considerations for investors",
+       "ref": "BSEC private-offer rules; FEID / FEPD foreign-investment rules; Invest Bangladesh Act 2026"
+      },
+      {
+       "id": "risks",
+       "title": "Key risks and mitigants",
+       "ref": "practice"
+      },
+      {
+       "id": "process",
+       "title": "Process and next steps",
+       "ref": "practice"
+      },
+      {
+       "id": "annex_figures",
+       "title": "Annex: figure register",
+       "ref": "firm QA"
+      }
+     ]
+    },
+    "pe_term_sheet": {
+     "title": "Indicative Term Sheet (Equity)",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "terms",
+       "title": "Indicative terms",
+       "ref": "practice"
+      }
+     ]
+    },
+    "mgmt_deck": {
+     "title": "Management Presentation",
+     "formats": [
+      "pptx",
+      "pdf"
+     ],
+     "sections": []
+    }
+   }
+  },
+  "public_issue": {
+   "name": "Public issue of equity (IPO / QIO / RPO)",
+   "route_ids": [
+    "ipo_fixed_price",
+    "ipo_book_building",
+    "qio_sme_platform",
+    "repeat_public_offer",
+    "direct_listing"
+   ],
+   "disclaimers": [
+    "capital_general",
+    "ipo_draft",
+    "fofi_projection"
+   ],
+   "documents": {
+    "readiness": {
+     "title": "IPO Readiness Assessment",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "r_summary",
+       "title": "Summary: is the company ready to go public?",
+       "ref": "POES 2025 r.4"
+      },
+      {
+       "id": "r_routes",
+       "title": "Which board and which method",
+       "ref": "POES 2025; QIO Rules 2022"
+      },
+      {
+       "id": "r_tests",
+       "title": "Eligibility tests, one by one",
+       "ref": "POES 2025 r.4; QIO Rules 2022"
+      },
+      {
+       "id": "r_gaps",
+       "title": "Gaps and the actions to close them",
+       "ref": "practice"
+      },
+      {
+       "id": "r_plan",
+       "title": "Indicative timetable and parties",
+       "ref": "POES 2025"
+      }
+     ]
+    },
+    "draft_prospectus": {
+     "title": "Draft Prospectus",
+     "formats": [
+      "docx",
+      "pdf"
+     ],
+     "sections": [
+      {
+       "id": "p01",
+       "title": "Executive summary",
+       "ref": "POES 2025 Annexure-H (1)"
+      },
+      {
+       "id": "p02",
+       "title": "Conditions imposed by the Commission in its consent letter",
+       "ref": "POES 2025 Annexure-H (2)"
+      },
+      {
+       "id": "p03",
+       "title": "Declarations and due diligence certificates",
+       "ref": "POES 2025 Annexure-H (3)"
+      },
+      {
+       "id": "p04",
+       "title": "About the issuer",
+       "ref": "POES 2025 Annexure-H (4)"
+      },
+      {
+       "id": "p05",
+       "title": "Corporate directory of the issuer",
+       "ref": "POES 2025 Annexure-H (5)"
+      },
+      {
+       "id": "p06",
+       "title": "Description of the contractual parties",
+       "ref": "POES 2025 Annexure-H (6)"
+      },
+      {
+       "id": "p07",
+       "title": "Credit rating",
+       "ref": "POES 2025 Annexure-H (7)"
+      },
+      {
+       "id": "p08",
+       "title": "Underwriting",
+       "ref": "POES 2025 Annexure-H (8)"
+      },
+      {
+       "id": "p09",
+       "title": "Capital structure and shareholding",
+       "ref": "POES 2025 Annexure-H (9)"
+      },
+      {
+       "id": "p10",
+       "title": "Description of business",
+       "ref": "POES 2025 Annexure-H (10)"
+      },
+      {
+       "id": "p11",
+       "title": "Description of property",
+       "ref": "POES 2025 Annexure-H (11)"
+      },
+      {
+       "id": "p12",
+       "title": "Plan of operation and discussion of financial condition",
+       "ref": "POES 2025 Annexure-H (12)"
+      },
+      {
+       "id": "p13",
+       "title": "Management's discussion and analysis of financial condition and results of operations",
+       "ref": "POES 2025 Annexure-H (13)"
+      },
+      {
+       "id": "p14",
+       "title": "Directors and officers",
+       "ref": "POES 2025 Annexure-H (14)"
+      },
+      {
+       "id": "p15",
+       "title": "Certain relationships and related transactions",
+       "ref": "POES 2025 Annexure-H (15)"
+      },
+      {
+       "id": "p16",
+       "title": "Executive compensation",
+       "ref": "POES 2025 Annexure-H (16)"
+      },
+      {
+       "id": "p17",
+       "title": "Options granted to directors, officers and employees",
+       "ref": "POES 2025 Annexure-H (17)"
+      },
+      {
+       "id": "p18",
+       "title": "Transactions with the directors and subscribers to the memorandum",
+       "ref": "POES 2025 Annexure-H (18)"
+      },
+      {
+       "id": "p19",
+       "title": "Ownership of the company's securities and lock-in",
+       "ref": "POES 2025 Annexure-H (19)"
+      },
+      {
+       "id": "p20",
+       "title": "Corporate governance",
+       "ref": "POES 2025 Annexure-H (20)"
+      },
+      {
+       "id": "p21",
+       "title": "Valuation report and price justification by the issue manager",
+       "ref": "POES 2025 Annexure-H (21)"
+      },
+      {
+       "id": "p22",
+       "title": "Parties involved and their responsibilities",
+       "ref": "POES 2025 Annexure-H (22)"
+      },
+      {
+       "id": "p23",
+       "title": "Material contracts",
+       "ref": "POES 2025 Annexure-H (23)"
+      },
+      {
+       "id": "p24",
+       "title": "Outstanding litigation, fines and penalties",
+       "ref": "POES 2025 Annexure-H (24)"
+      },
+      {
+       "id": "p25",
+       "title": "Risk factors and management's perception of the risks",
+       "ref": "POES 2025 Annexure-H (25)"
+      },
+      {
+       "id": "p26",
+       "title": "Description of the issue",
+       "ref": "POES 2025 Annexure-H (26)"
+      },
+      {
+       "id": "p27",
+       "title": "Use of proceeds",
+       "ref": "POES 2025 Annexure-H (27)"
+      },
+      {
+       "id": "p28",
+       "title": "Debt securities and preference shares",
+       "ref": "POES 2025 Annexure-H (28)"
+      },
+      {
+       "id": "p29",
+       "title": "Markets for the securities offered",
+       "ref": "POES 2025 Annexure-H (29)"
+      },
+      {
+       "id": "p30",
+       "title": "Description of securities outstanding or being offered",
+       "ref": "POES 2025 Annexure-H (30)"
+      },
+      {
+       "id": "p31",
+       "title": "Financial statements",
+       "ref": "POES 2025 Annexure-H (31)"
+      },
+      {
+       "id": "p32",
+       "title": "Credit rating report",
+       "ref": "POES 2025 Annexure-H (32)"
+      },
+      {
+       "id": "p33",
+       "title": "Application procedure",
+       "ref": "POES 2025 Annexure-H (33)"
+      },
+      {
+       "id": "annex_figures",
+       "title": "Annex: figure register",
+       "ref": "firm QA"
+      }
+     ]
+    },
+    "roadshow_deck": {
+     "title": "Roadshow Presentation",
+     "formats": [
+      "pptx",
+      "pdf"
+     ],
+     "sections": []
+    }
+   }
+  }
+ }
+}

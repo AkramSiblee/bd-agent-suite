@@ -1,0 +1,32 @@
+{
+ "_meta": {"note": "Industries in the market-research knowledge base (knowledge/industries/<id>.json). Batch 1 = the 5-year model's industries; batch 2 = export / industrial; batch 3 = consumer and services.", "review_months": 12},
+ "industries": [
+  {"id": "retail-ecommerce", "name": "Retail and e-commerce", "batch": 1, "scope": "organised retail (supermarkets, chains) and online retail / marketplaces; F-commerce noted"},
+  {"id": "solar-pv", "name": "Solar power (rooftop, utility-scale, solar home systems)", "batch": 1, "scope": "solar generation capacity, net metering, IPPs, SHS"},
+  {"id": "oil-gas", "name": "Oil and gas", "batch": 1, "scope": "natural gas production and supply, LNG imports, petroleum products, LPG"},
+  {"id": "utility-electric", "name": "Electricity generation and distribution", "batch": 1, "scope": "installed generation capacity, IPPs, BPDB single buyer, tariffs, distribution utilities"},
+  {"id": "manufacturing", "name": "Manufacturing (overall)", "batch": 1, "scope": "manufacturing sector as a whole: GVA, industrial production index, employment, investment"},
+  {"id": "construction", "name": "Construction", "batch": 1, "scope": "construction GVA, public ADP, private building; key inputs steel and cement"},
+  {"id": "real-estate", "name": "Real estate (housing developers)", "batch": 1, "scope": "apartment developers (REHAB members), land development, housing finance"},
+  {"id": "restaurants", "name": "Restaurants and food service", "batch": 1, "scope": "restaurants, quick-service chains, food delivery"},
+  {"id": "healthcare-dental", "name": "Healthcare (private hospitals, clinics, dental)", "batch": 1, "scope": "private hospitals, diagnostic centres, clinics, dental care; health spending"},
+  {"id": "professional-services", "name": "Professional services (accounting, legal, consulting)", "batch": 1, "scope": "accounting / audit firms (ICAB), legal, management consulting"},
+  {"id": "saas", "name": "Software, IT and IT-enabled services", "batch": 1, "scope": "software, SaaS, IT services and ITES exports and domestic market"},
+  {"id": "rmg-textiles", "name": "Ready-made garments and textiles", "batch": 2, "scope": "RMG (woven, knit), spinning, weaving, dyeing; exports"},
+  {"id": "pharmaceuticals", "name": "Pharmaceuticals", "batch": 2, "scope": "finished formulations, API, exports; domestic market"},
+  {"id": "steel", "name": "Steel", "batch": 2, "scope": "MS rod / long products, billets, scrap imports, flat steel"},
+  {"id": "plastics-packaging", "name": "Plastics and packaging", "batch": 2, "scope": "plastic products, PET bottles and preforms, flexible packaging, resin imports"},
+  {"id": "ceramics", "name": "Ceramics", "batch": 2, "scope": "tableware, tiles, sanitaryware"},
+  {"id": "leather-footwear", "name": "Leather and footwear", "batch": 2, "scope": "tanning, leather goods, footwear; exports"},
+  {"id": "jute", "name": "Jute and jute goods", "batch": 2, "scope": "raw jute, yarn, sacks, diversified jute products; exports"},
+  {"id": "agro-food", "name": "Agro and food processing", "batch": 2, "scope": "processed foods, beverages, edible oil, rice / flour milling, agro exports"},
+  {"id": "cement", "name": "Cement", "batch": 2, "scope": "grey cement manufacturing; clinker imports; exports"},
+  {"id": "fmcg", "name": "FMCG (consumer goods)", "batch": 3, "scope": "personal care, home care, packaged foods and beverages sold through retail"},
+  {"id": "telecom", "name": "Telecommunications", "batch": 3, "scope": "mobile operators, internet / broadband, towers"},
+  {"id": "banking-nbfi", "name": "Banking and NBFIs", "batch": 3, "scope": "scheduled banks, non-bank financial institutions; deposits, advances, NPLs"},
+  {"id": "insurance", "name": "Insurance", "batch": 3, "scope": "life and non-life insurers; premium, penetration"},
+  {"id": "hospitals", "name": "Hospitals and diagnostics", "batch": 3, "scope": "hospital beds, diagnostic chains, medical tourism outflow"},
+  {"id": "education", "name": "Education (private)", "batch": 3, "scope": "private universities, English-medium schools, coaching / edtech"},
+  {"id": "logistics-ports", "name": "Logistics and ports", "batch": 3, "scope": "Chattogram and other ports, container throughput, freight forwarding, warehousing"}
+ ]
+}

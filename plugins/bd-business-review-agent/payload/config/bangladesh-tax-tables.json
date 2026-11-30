@@ -1,0 +1,2799 @@
+{
+ "_meta": {
+  "title": "Bangladesh tax tables for the Advisory Suite (Plan / Value modules, QA checks)",
+  "built_on": "2026-11-20",
+  "staleness_months": 12,
+  "owner_module": "QA",
+  "currency": "BDT",
+  "rules": [
+   "Never edit a value from memory. Change a value only from the cited source, then update source.page_date and verified_on.",
+   "effective_from / effective_to are inclusive ISO dates; null means open-ended (in force at the source's page date, start date not stated).",
+   "source_quality 'official' = National Board of Revenue (NBR), Ministry of Finance, Bangladesh Gazette, Bangladesh Code (bdlaws.minlaw.gov.bd) or the Financial Reporting Council. 'secondary' = a professional-firm or reference site; QA reports these as WARN until replaced by an official citation.",
+   "status 'proposed' = announced (e.g. a budget speech) but not confirmed as enacted in a Finance Act; the engine may only use it in a scenario labelled as such.",
+   "Rates are percentages expressed as decimals (0.15 = 15%). Amounts are BDT.",
+   "Income-tax rates are set by assessment year (AY). An AY runs 1 July-30 June and taxes the preceding income year (e.g. AY2026/27 taxes the income year 1 July 2025-30 June 2026). Entries with basis 'income year start' are dated by the start of the income year they apply to; the engine looks them up on a date inside the client's income year."
+  ],
+  "sources": {
+   "KPMG-BDTAX-2026": {
+    "publisher": "KPMG in Bangladesh (Rahman Rahman Huq)",
+    "title": "Bangladesh Tax 2026 (updated for the Finance Act 2026)",
+    "url": "https://assets.kpmg.com/content/dam/kpmg/bd/pdf/Tax/Bangladesh_Tax_2026.pdf",
+    "page_date": "2026-07-01"
+   },
+   "PWC-BD-DEDUCTIONS": {
+    "publisher": "PwC Worldwide Tax Summaries",
+    "title": "Bangladesh - Corporate - Deductions (last reviewed 31 July 2026)",
+    "url": "https://taxsummaries.pwc.com/bangladesh/corporate/deductions",
+    "page_date": "2026-07-31"
+   },
+   "PWC-BD-OTHER-TAXES": {
+    "publisher": "PwC Worldwide Tax Summaries",
+    "title": "Bangladesh - Corporate - Other taxes (last reviewed 31 July 2026)",
+    "url": "https://taxsummaries.pwc.com/bangladesh/corporate/other-taxes",
+    "page_date": "2026-07-31"
+   },
+   "PWC-BD-ADMIN": {
+    "publisher": "PwC Worldwide Tax Summaries",
+    "title": "Bangladesh - Corporate - Tax administration (last reviewed 31 July 2026)",
+    "url": "https://taxsummaries.pwc.com/bangladesh/corporate/tax-administration",
+    "page_date": "2026-07-31"
+   },
+   "BD-SC-WP6085-2021": {
+    "publisher": "Supreme Court of Bangladesh (High Court Division)",
+    "title": "Writ Petition No. 6085 of 2021 (quotes Bangladesh Labour Act 2006, s. 234(1)(kha))",
+    "url": "https://supremecourt.gov.bd/resources/documents/1926460_WP_No_6085_2021.pdf",
+    "page_date": null
+   },
+   "APPAREL-RES-WPPF": {
+    "publisher": "Apparel Resources",
+    "title": "Report on WPPF applicability thresholds (paid-up capital / immovable assets)",
+    "url": "https://apparelresources.com/?p=230079",
+    "page_date": null
+   },
+   "NBR-ITA-2023": {
+    "publisher": "National Board of Revenue (NBR)",
+    "title": "Income Tax Act 2023 (authentic English text) - official source to cite when replacing secondary entries",
+    "url": "https://nbr.gov.bd/uploads/acts/Income_tax_act_2023.pdf",
+    "page_date": null
+   },
+   "PWC-BD-WHT": {
+    "publisher": "PwC Worldwide Tax Summaries",
+    "title": "Bangladesh - Corporate - Withholding taxes (last reviewed 31 July 2026)",
+    "url": "https://taxsummaries.pwc.com/bangladesh/corporate/withholding-taxes",
+    "page_date": "2026-07-31"
+   },
+   "ICAB-VDS-2025": {
+    "publisher": "ICAB (Institute of Chartered Accountants of Bangladesh)",
+    "title": "Important changes introduced in VAT Deduction & Collection at Source by the Finance Ordinance 2025 (VAT Deduction and Collection at Source Guidelines, 2025, SRO No. 182/AIN/2025/310-Mushak, 27 May 2025)",
+    "url": "https://www.icab.org.bd/icabadmin/uploads/ckeditor/5679Changes_in_VDS_2025-26.pdf",
+    "page_date": "2025"
+   },
+   "NBR-ITA-2023-EN": {
+    "publisher": "National Board of Revenue",
+    "title": "Income Tax Act, 2023: authentic English text, SRO 404, Bangladesh Gazette 16 Oct 2025 (as amended to the Finance Act 2024; excludes later amendments)",
+    "url": "https://nbr.gov.bd/uploads/acts/3190-SRO-404-NBR-16_October_2025(10455-10741).pdf",
+    "page_date": "2025-10-16"
+   },
+   "BD-FIN-ORD-2025": {
+    "publisher": "Government of Bangladesh (Bangladesh Gazette)",
+    "title": "Finance Ordinance, 2025 (Ordinance No. 28 of 2025), Gazette 2 Jun 2025: amendments to the Income Tax Act 2023, ss.66-72 (pp. 5918-5919)",
+    "url": "http://bdlaws.minlaw.gov.bd/upload/act/2025-06-17-10-04-01-Ordinance-No.-28-of-2025.pdf",
+    "page_date": "2025-06-02"
+   },
+   "NBR-TSR-2024": {
+    "publisher": "National Board of Revenue",
+    "title": "Tax at Source Rules, 2024, SRO 161-Ain/Aykor-36/2024, Gazette 29 May 2024; amended by SROs 157 (26 May 2025), 269 (24 Jun 2025) and 362 (11 Sep 2025), none of which changes rule 9",
+    "url": "https://nbr.gov.bd/regulations/sros/income-tax-sros (SRO 161 of 2024)",
+    "page_date": "2024-05-29"
+   },
+   "NBR-VDS-2025": {
+    "publisher": "National Board of Revenue",
+    "title": "VAT Deduction and Collection at Source Rules, 2025, SRO 182-Ain/2025/310-Mushak, 27 May 2025, in force 1 Jul 2025; amended by SRO 140-Ain/2026/345-Mushak, 7 Jun 2026, in force 1 Jul 2026",
+    "url": "https://nbr.gov.bd/uploads/sros/VATSRO-1822.pdf ; https://nbr.gov.bd/uploads/sros/VAT_SRO-140.pdf",
+    "page_date": "2026-06-07"
+   },
+   "BDLAWS-ITA-2023": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh, bdlaws.minlaw.gov.bd)",
+    "title": "Income Tax Act 2023, consolidated Bangla text, section 106 (footnote: table substituted by s.69 of the Finance (2025-2026 Financial Year) Act 2026, Act No. 89 of 2026)",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1429/section-print-51936.html",
+    "page_date": "2026-11-23"
+   },
+   "BD-FIN-ACT-2026": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh)",
+    "title": "Finance (2025-2026 Financial Year) Act 2026 (Act No. 89 of 2026, 10 April 2026): enacts and repeals with savings the Finance Ordinance 2025 (No. 28) and the Finance-related Laws (Amendment) Ordinance 2025 (No. 33) and (Second Amendment) Ordinance 2025 (No. 52), s.162",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1718.html",
+    "page_date": "2026-04-10"
+   },
+   "BDLAWS-FA-2026": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh, bdlaws.minlaw.gov.bd)",
+    "title": "Finance Act 2026 (Act No. 96 of 2026), in force 1 July 2026, s.72 substituting ITA 2023 s.117 (tax deducted from dividends) and s.158 (Seventh Schedule para 2)",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1725.html",
+    "page_date": "2026-11-23"
+   },
+   "BDLAWS-FA-2025-26": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh, bdlaws.minlaw.gov.bd)",
+    "title": "Finance (2025-2026 Financial Year) Act 2026 (Act No. 89 of 2026), s.136 substituting ITA 2023 Seventh Schedule para 1 (capital gains)",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1718.html",
+    "page_date": "2026-11-23"
+   },
+   "NBR-TDS-RULES-2026": {
+    "publisher": "National Board of Revenue (Bangladesh Gazette)",
+    "title": "Tax Deduction at Source Rules 2026, S.R.O. No. 210-Law/Income Tax-1/2026 of 8 June 2026, in force 1 July 2026, rule 5 table (deduction from payments to non-residents under ITA 2023 s.119) -- REPEALED by SRO 273 of 5 July 2026 (rule 14); kept for history only",
+    "url": "(Gazette PDF; copy read by the firm's research on 2026-11-23)",
+    "page_date": "2026-06-08"
+   },
+   "BDLAWS-ITA-2023-CONS": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh, bdlaws.minlaw.gov.bd)",
+    "title": "Income Tax Act 2023 (Act No. 12 of 2023), consolidated Bangla text incl. Finance (2025-2026 FY) Act 2026 (Act 89) and Finance Act 2026 (Act 96) amendments; sections only (schedules are not on the print page)",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1429.html",
+    "page_date": "2026-11-23"
+   },
+   "NBR-PARIPATRA-2026-27": {
+    "publisher": "National Board of Revenue (NBR)",
+    "title": "Income Tax Paripatra 2026-2027 (NBR's official explanation of the Finance Act 2026): s.1.4-1.5 rates for tax years 2026-27 to 2030-31 (Finance Act 2026 Schedule 2 Part 1, which bdlaws does not print)",
+    "url": "https://nbr.gov.bd/uploads/paripatra/Aykor_Poripothro_2026-2027_BG_Press_Modify_Copy.pdf",
+    "page_date": "2026-09-01"
+   },
+   "NBR-TSR-2026": {
+    "publisher": "National Board of Revenue (Bangladesh Gazette, extraordinary, 5 July 2026)",
+    "title": "Tax at Source Rules 2026, S.R.O. No. 273-Law/Income Tax-5/2026 of 5 July 2026, deemed in force 1 July 2026; rule 14 repeals the earlier Tax at Source Rules 2026 (SRO 210 of 8 June 2026), which had replaced the 2024 Rules",
+    "url": "https://nbr.gov.bd/uploads/rules/With_holding_2026.pdf",
+    "page_date": "2026-07-05"
+   },
+   "NBR-SRO-211-2026": {
+    "publisher": "Ministry of Finance, Internal Resources Division (Income Tax)",
+    "title": "S.R.O. No. 211-Law/Income Tax-2/2026 of 8 June 2026 under ITA 2023 s.76(1): exemption of income of solar power generation and supply businesses to 30 June 2035; 5% rebate for users; effective 1 July 2026",
+    "url": "https://nbr.gov.bd/uploads/sros/SRO-211,_08_Jun,_2026.pdf",
+    "page_date": "2026-06-08"
+   },
+   "BDLAWS-VAT-2012": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh, bdlaws.minlaw.gov.bd)",
+    "title": "Value Added Tax and Supplementary Duty Act 2012 (Act No. 47 of 2012), consolidated Bangla text incl. Finance Act 2026 and VAT (Amendment) Act 2026 (Act 77 of 2026); sections only (schedules not printed)",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1106.html",
+    "page_date": "2026-11-23"
+   },
+   "BDLAWS-LABOUR-2006": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh, bdlaws.minlaw.gov.bd)",
+    "title": "Bangladesh Labour Act 2006 (Act No. 42 of 2006), consolidated text, Chapter 15 (ss.232-234)",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-952.html",
+    "page_date": "2026-11-23"
+   },
+   "NBR-VAT-INSTR-2026-27": {
+    "publisher": "National Board of Revenue (VAT Wing)",
+    "title": "VAT instruction on the 2026-27 budget changes, 11 June 2026 (written on the Finance Bill; where it differs from the Finance Act 2026 as enacted on 30 June 2026, the Act prevails)",
+    "url": "https://nbr.gov.bd/uploads/publications/VAT-Instruction_(2026-27).pdf",
+    "page_date": "2026-06-11"
+   },
+   "BDLAWS-VAT-AMD-113-2026": {
+    "publisher": "Legislative and Parliamentary Affairs Division (Laws of Bangladesh, bdlaws.minlaw.gov.bd)",
+    "title": "VAT and SD (Amendment) Act 2026 (Act No. 113 of 2026) s.2, substituting VAT Act s.64 from 1 October 2026 (replacing the VAT and SD (Amendment) Ordinance 2026, No. 38 of 14 Oct 2026); text read in the consolidated VAT Act (footnote 179) and the Ordinance page",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1106.html ; http://bdlaws.minlaw.gov.bd/act-print-1742.html",
+    "page_date": "2026-11-23"
+   }
+  }
+ },
+ "entries": [
+  {
+   "id": "BD-CIT-NONLISTED",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "non_listed_company",
+    "rate": 0.275,
+    "cashless_reduction_eligible": true,
+    "description": "General company not listed on a stock exchange (private or non-listed public company)."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Companies as defined in ITA 2023 that are not publicly traded: 27.5%, 25% with the cashless condition. No separate one-person-company rate is listed, so an OPC falls in this category. Reduced rate only if all transactions of the income year are made by bank transfer (Paripatra 2026-27 s.1.5, condition below the table).",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-LISTED-10",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "listed_company_10pct_float",
+    "rate": 0.225,
+    "cashless_reduction_eligible": true,
+    "description": "Listed general company that transferred at least 10% of paid-up capital through IPO, direct listing or RPO."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Publicly traded company with at least 10% of paid-up capital transferred through IPO, direct listing, rights issue or RPO: 22.5%, 20% with the cashless condition. Reduced rate only if all transactions of the income year are made by bank transfer (Paripatra 2026-27 s.1.5, condition below the table).",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-LISTED-LT10",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "listed_company_under_10pct_float",
+    "rate": 0.25,
+    "cashless_reduction_eligible": true,
+    "description": "Listed general company that transferred less than 10% of paid-up capital through IPO, direct listing or RPO."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Publicly traded company with less than 10% transferred through IPO / direct listing / rights / RPO: 25%, 22.5% with the cashless condition. Reduced rate only if all transactions of the income year are made by bank transfer (Paripatra 2026-27 s.1.5, condition below the table).",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-BANK-LISTED",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "bank_insurance_fi_listed",
+    "rate": 0.375,
+    "cashless_reduction_eligible": false,
+    "description": "Listed bank, insurance or finance company."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Publicly traded bank, insurance or finance company (other than merchant banks): 37.5%; cashless reduction not applicable.",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-BANK-OTHER",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "bank_insurance_fi_other",
+    "rate": 0.4,
+    "cashless_reduction_eligible": false,
+    "description": "Non-listed bank, insurance or finance company."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Bank, insurance or finance company not publicly traded: 40%; cashless reduction not applicable.",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-MOBILE-LISTED",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "mobile_operator_listed",
+    "rate": 0.4,
+    "cashless_reduction_eligible": false,
+    "description": "Listed mobile phone operator that transferred 10% of shares through the stock exchanges (up to 5% may be pre-IPO)."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Publicly traded mobile operator (at least 10% via stock exchange, pre-IPO placement at most 5%): 40%; 10% rebate on tax in the year it transfers at least 20% through an IPO.",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-MOBILE-OTHER",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "mobile_operator_other",
+    "rate": 0.45,
+    "cashless_reduction_eligible": false,
+    "description": "Other mobile phone operator."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Mobile operator not publicly traded: 45%.",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-TOBACCO",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "tobacco_manufacturer",
+    "rate": 0.45,
+    "cashless_reduction_eligible": false,
+    "description": "Tobacco manufacturer; an additional 2.5% surcharge applies on this business income (not added here)."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Company manufacturing cigarettes, bidi, zarda, gul or other tobacco products: 45% (non-company tobacco manufacturers also 45%, s.1.4).",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-TRUST-FIRM-AOP",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "trust_firm_aop",
+    "rate": 0.275,
+    "cashless_reduction_eligible": false,
+    "description": "Trust, firm, association of persons and artificial juridical person."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Firm, association of persons, artificial juridical person and trust: 27.5% (Paripatra s.1.4, p.6). Cooperatives 20%.",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-PRIVATE-UNIV",
+   "jurisdiction": "BD",
+   "item": "corp_rate",
+   "value": {
+    "category": "private_university",
+    "rate": 0.05,
+    "cashless_reduction_eligible": false,
+    "description": "Private universities and private medical, dental, engineering or IT colleges."
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). Private university, private medical / dental / engineering college or IT-only college: 5% (Paripatra s.1.4, p.6).",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CIT-CASHLESS",
+   "jurisdiction": "BD",
+   "item": "corp_rate_cashless_reduction",
+   "value": {
+    "reduction": 0.025,
+    "applies_to": [
+     "non_listed_company",
+     "listed_company_10pct_float",
+     "listed_company_under_10pct_float"
+    ]
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2030-06-30",
+   "basis": "income year start",
+   "conditions": "Income Tax Paripatra 2026-27 (NBR) s.1.5, pp.6-7 (Finance Act 2026 s.160 and Schedule 2 Part 1; tax years 2026-27 to 2030-31). 2.5 percentage-point reduction for the categories in applies_to. Reduced rate only if all transactions of the income year are made by bank transfer (Paripatra 2026-27 s.1.5, condition below the table).",
+   "source": "NBR-PARIPATRA-2026-27",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-TOT-GENERAL",
+   "jurisdiction": "BD",
+   "item": "turnover_tax_rate",
+   "value": {
+    "category": "general",
+    "rate": 0.01
+   },
+   "unit": "rate of gross receipts",
+   "effective_from": "2025-07-01",
+   "effective_to": null,
+   "basis": "income year start",
+   "conditions": "ITA 2023 s.163(6) as substituted by Finance Act 2026 s.91 (in force 1 July 2026; consolidated text on bdlaws): where tax on business or professional income is lower than turnover tax, turnover tax applies on gross receipts regardless of profit or loss; excess carried forward against later years' tax; proportionate relief for exempt income; not applicable to government import / distribution of fertiliser, seed or essentials, commission, delivery-order, money-exchange and gold / silver / jewellery / gem / platinum trading. NBR Paripatra 2026-27 example 27 (p.89) applies it in tax year 2026-27, i.e. to the income year starting 1 July 2025. Other cases: 1% of gross receipts.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-TOT-NEW-MFG",
+   "jurisdiction": "BD",
+   "item": "turnover_tax_rate",
+   "value": {
+    "category": "new_manufacturer_first_3_years",
+    "rate": 0.002
+   },
+   "unit": "rate of gross receipts",
+   "effective_from": "2025-07-01",
+   "effective_to": null,
+   "basis": "income year start",
+   "conditions": "ITA 2023 s.163(6) as substituted by Finance Act 2026 s.91 (in force 1 July 2026; consolidated text on bdlaws): where tax on business or professional income is lower than turnover tax, turnover tax applies on gross receipts regardless of profit or loss; excess carried forward against later years' tax; proportionate relief for exempt income; not applicable to government import / distribution of fertiliser, seed or essentials, commission, delivery-order, money-exchange and gold / silver / jewellery / gem / platinum trading. NBR Paripatra 2026-27 example 27 (p.89) applies it in tax year 2026-27, i.e. to the income year starting 1 July 2025. Manufacturing industry in the first 3 years of commercial production (category 'other cases'): 0.2%.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-TOT-MOBILE",
+   "jurisdiction": "BD",
+   "item": "turnover_tax_rate",
+   "value": {
+    "category": "mobile_operator_nttn",
+    "rate": 0.015
+   },
+   "unit": "rate of gross receipts",
+   "effective_from": "2025-07-01",
+   "effective_to": null,
+   "basis": "income year start",
+   "conditions": "ITA 2023 s.163(6) as substituted by Finance Act 2026 s.91 (in force 1 July 2026; consolidated text on bdlaws): where tax on business or professional income is lower than turnover tax, turnover tax applies on gross receipts regardless of profit or loss; excess carried forward against later years' tax; proportionate relief for exempt income; not applicable to government import / distribution of fertiliser, seed or essentials, commission, delivery-order, money-exchange and gold / silver / jewellery / gem / platinum trading. NBR Paripatra 2026-27 example 27 (p.89) applies it in tax year 2026-27, i.e. to the income year starting 1 July 2025. Mobile phone operators and NTTN: 1.5%.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-TOT-BEVERAGE",
+   "jurisdiction": "BD",
+   "item": "turnover_tax_rate",
+   "value": {
+    "category": "sweetened_carbonated_beverage",
+    "rate": 0.025
+   },
+   "unit": "rate of gross receipts",
+   "effective_from": "2025-07-01",
+   "effective_to": null,
+   "basis": "income year start",
+   "conditions": "ITA 2023 s.163(6) as substituted by Finance Act 2026 s.91 (in force 1 July 2026; consolidated text on bdlaws): where tax on business or professional income is lower than turnover tax, turnover tax applies on gross receipts regardless of profit or loss; excess carried forward against later years' tax; proportionate relief for exempt income; not applicable to government import / distribution of fertiliser, seed or essentials, commission, delivery-order, money-exchange and gold / silver / jewellery / gem / platinum trading. NBR Paripatra 2026-27 example 27 (p.89) applies it in tax year 2026-27, i.e. to the income year starting 1 July 2025. Carbonated / sweetened beverage manufacturers: 2.5%.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-TOT-TOBACCO",
+   "jurisdiction": "BD",
+   "item": "turnover_tax_rate",
+   "value": {
+    "category": "tobacco_manufacturer",
+    "rate": 0.03
+   },
+   "unit": "rate of gross receipts",
+   "effective_from": "2025-07-01",
+   "effective_to": null,
+   "basis": "income year start",
+   "conditions": "ITA 2023 s.163(6) as substituted by Finance Act 2026 s.91 (in force 1 July 2026; consolidated text on bdlaws): where tax on business or professional income is lower than turnover tax, turnover tax applies on gross receipts regardless of profit or loss; excess carried forward against later years' tax; proportionate relief for exempt income; not applicable to government import / distribution of fertiliser, seed or essentials, commission, delivery-order, money-exchange and gold / silver / jewellery / gem / platinum trading. NBR Paripatra 2026-27 example 27 (p.89) applies it in tax year 2026-27, i.e. to the income year starting 1 July 2025. Cigarette, bidi, chewing / smokeless tobacco, gul and other tobacco product manufacturers: 3%.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-BLDG",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "BLDG",
+    "rate": 0.05,
+    "method": "reducing balance",
+    "description": "Buildings (general, not otherwise specified)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-FBLDG",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "FBLDG",
+    "rate": 0.1,
+    "method": "reducing balance",
+    "description": "Factory buildings"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-FURN",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "FURN",
+    "rate": 0.1,
+    "method": "reducing balance",
+    "description": "Furniture and fittings"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-OFFEQ",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "OFFEQ",
+    "rate": 0.1,
+    "method": "reducing balance",
+    "description": "Office equipment"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-PM",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "PM",
+    "rate": 0.1,
+    "method": "reducing balance",
+    "description": "Machinery, plant and equipment (unless otherwise specified)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-COMP",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "COMP",
+    "rate": 0.25,
+    "method": "reducing balance",
+    "description": "Computer hardware, including printers, monitors and ancillary items"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-MV",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "MV",
+    "rate": 0.1,
+    "method": "reducing balance",
+    "description": "Motor vehicles not plied on hire (cost capped, see BD-MV-CAP)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-MVHIRE",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "MVHIRE",
+    "rate": 0.2,
+    "method": "reducing balance",
+    "description": "Motor vehicles plied on hire"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-MED",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "MED",
+    "rate": 0.2,
+    "method": "reducing balance",
+    "description": "X-ray, electrotherapeutic and other medical equipment"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-AV",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "AV",
+    "rate": 0.2,
+    "method": "reducing balance",
+    "description": "Audio-visual production and display equipment"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-BATT",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "BATT",
+    "rate": 0.3,
+    "method": "reducing balance",
+    "description": "Battery-operated apparatus and rechargeable batteries"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-AIR",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "AIR",
+    "rate": 0.3,
+    "method": "reducing balance",
+    "description": "Aircraft, aero-engines and aerial photographic equipment"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-MOULD",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "MOULD",
+    "rate": 0.3,
+    "method": "reducing balance",
+    "description": "Moulds for glass/plastic products or concrete pipes"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-SHIP",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "SHIP",
+    "rate": 0.05,
+    "method": "reducing balance",
+    "description": "Sea-going ship, new (old at purchase: 10% if up to 10 years old, 20% if older)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. New ocean-going ship 5%; second-hand ship aged under 10 years at purchase 10%, 10 years or more 20% (not modelled separately). Boarding bridges 10% fall in 'OTHER'.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-OILUG",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "OILUG",
+    "rate": 1.0,
+    "method": "reducing balance",
+    "description": "Mineral oil: equipment installed underground"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-OILAG",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "OILAG",
+    "rate": 0.25,
+    "method": "reducing balance",
+    "description": "Mineral oil: above-ground equipment (portable boilers, drilling rigs, wellhead tanks, etc.)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-INFRA",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "INFRA",
+    "rate": 0.02,
+    "method": "reducing balance",
+    "description": "Bridges, roads and flyovers"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-RUNWAY",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "RUNWAY",
+    "rate": 0.025,
+    "method": "reducing balance",
+    "description": "Pavement runways, taxiways, aprons and tarmacs"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-TOOLS",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "TOOLS",
+    "rate": 0.05,
+    "method": "reducing balance",
+    "description": "Communication, search and other tools"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-OTHER",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "OTHER",
+    "rate": 0.1,
+    "method": "reducing balance",
+    "description": "All other physical assets"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 4 table (authentic English text, SRO 404 of 16 Oct 2025, as amended to the Finance Act 2024); not amended by Act 89 of 2026, and Finance Act 2026 s.154 changed only paras 3(1) and 6. Normal allowance on the written-down value. PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-SWBD",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "SWBD",
+    "rate": 0.2,
+    "method": "straight line",
+    "description": "Computer software and applications developed in Bangladesh (amortisation)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 2 (amortisation, straight line): pre-commencement 20%, R&D 10%, software developed in Bangladesh 20%, from abroad 10% (authentic English text, SRO 404 of 16 Oct 2025; not amended by the 2026 Acts). PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-SWFOR",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "SWFOR",
+    "rate": 0.1,
+    "method": "straight line",
+    "description": "Computer software and applications developed outside Bangladesh (amortisation)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 2 (amortisation, straight line): pre-commencement 20%, R&D 10%, software developed in Bangladesh 20%, from abroad 10% (authentic English text, SRO 404 of 16 Oct 2025; not amended by the 2026 Acts). PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-RD",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "RD",
+    "rate": 0.1,
+    "method": "straight line",
+    "description": "Research and development expenditure (amortisation)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 2 (amortisation, straight line): pre-commencement 20%, R&D 10%, software developed in Bangladesh 20%, from abroad 10% (authentic English text, SRO 404 of 16 Oct 2025; not amended by the 2026 Acts). PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-PRECOM",
+   "jurisdiction": "BD",
+   "item": "dep_class",
+   "value": {
+    "class": "PRECOM",
+    "rate": 0.2,
+    "method": "straight line",
+    "description": "Pre-commencement expenditure (amortisation)"
+   },
+   "unit": "class",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 2 (amortisation, straight line): pre-commencement 20%, R&D 10%, software developed in Bangladesh 20%, from abroad 10% (authentic English text, SRO 404 of 16 Oct 2025; not amended by the 2026 Acts). PwC Tax Summaries, Deductions (reviewed 31 Jul 2026), Third Schedule rates; method per KPMG Bangladesh Tax 2026 p.14: depreciation on reducing balance (written-down value), amortisation straight-line. Land is not depreciable.",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-FIRST-YEAR",
+   "jurisdiction": "BD",
+   "item": "dep_first_year_rule",
+   "value": {
+    "rule": "full_year",
+    "factor": 1.0
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1: normal allowance at the para 4 rate on the written-down value; no proration for part of a year (para 2(9)(b): none if the asset is not used in the year; para 7: none in the year of sale or transfer). Para 5 also gives an INITIAL allowance in the first year of use on new buildings (10% of cost) and new plant and machinery first used in Bangladesh (25%; not for private motor vehicles or used machinery), and the written-down value then starts after it (para 8(6)(a)); the engines do not model the initial allowance, which is conservative (lower first-year deduction).",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "DEP-ACCELERATED",
+   "jurisdiction": "BD",
+   "item": "accelerated_depreciation",
+   "value": {
+    "year1": 0.6,
+    "year2": 0.4,
+    "eligible_classes": [
+     "PM"
+    ],
+    "eligible_undertakings": [
+     "manufacturing",
+     "tourism",
+     "sports"
+    ]
+   },
+   "unit": "share of cost",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 6 as substituted by Finance Act 2026 s.154(gha) (from 1 July 2026): machinery or plant used in a manufacturing, tourism or sports undertaking located in Bangladesh outside the Dhaka and Chattogram City Corporations; 60% of purchase price in the first and 40% in the second income year counted from the year commercial production or operations start; asset new to Bangladesh; body corporate or company (authorised and paid-up capital at least Tk 20 lakh); TIN, separate accounts and returns; apply to NBR within 12 months of the month production starts, declaring no tax exemption; no normal or initial allowance on the same asset. Before 1 July 2026 the rule was 50% / 30% / 20% over three years for any industrial undertaking in Bangladesh, application within 6 months (authentic English text).",
+   "source": "BDLAWS-FA-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-MV-CAP",
+   "jurisdiction": "BD",
+   "item": "motor_vehicle_cost_cap",
+   "value": 6000000,
+   "unit": "BDT",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Third Schedule Part 1 para 3(1): purchase price of a passenger motor vehicle (other than a bus or minibus carrying students, teachers or employees) deemed not more than Tk 60 lakh; raised from Tk 30 lakh by Finance Act 2026 s.154(ka) from 1 July 2026 (earlier income years: Tk 30 lakh).",
+   "source": "BDLAWS-FA-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-LOSS-CF",
+   "jurisdiction": "BD",
+   "item": "loss_carry_forward",
+   "value": {
+    "business_loss_years": 6,
+    "unabsorbed_depreciation_years": null,
+    "carry_back": false,
+    "startup_years": 9
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.70(5) (substituted by Finance Act 2026 s.56): unadjusted loss carried forward 6 tax years; s.70(2)-(3): capital, speculation and tobacco losses only against the same head; no set-off or carry-forward of losses from exempt, reduced-rate or final-tax sources; s.71: unabsorbed depreciation carried forward until fully adjusted, after the brought-forward loss; no carry-back. Registered start-ups: 9 years (Eighth Schedule Part 2 para 2 as substituted by Finance Act 2026 s.159).",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-INCOME-YEAR",
+   "jurisdiction": "BD",
+   "item": "income_year",
+   "value": {
+    "companies_start_month": 7,
+    "banks_fi_start_month": 1
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.2(15): the income year is the financial year (1 July-30 June) before the tax year; s.2(15)(cha): banks, insurers, financial institutions and their associates follow the calendar year; s.2(24): tax year starts 1 July.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-RETURN-DUE",
+   "jurisdiction": "BD",
+   "item": "return_due_rule",
+   "value": {
+    "companies": "later of the 15th day of the 9th month after the income-year end and 15 September following the income-year end",
+    "june_year_end": "15 March"
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.170(2) as substituted by Finance Act 2026 s.97 (from 1 July 2026; the 'tax day' definition s.2(23) was deleted by Act 89 of 2026): taxpayers other than individuals and HUFs file by the 15th day of the 9th month after the income-year end, or 15 September if that is later. Filing 2 months before the deadline: incentive of the lower of 5% of tax payable or Tk 25,000. Filing after the deadline within the rest of the tax year: additional tax of the higher of 2% or Tk 25,000; after the tax year (s.174): 10% or Tk 5,000, whichever is higher.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-ADVANCE-TAX",
+   "jurisdiction": "BD",
+   "item": "advance_tax_instalments",
+   "value": {
+    "due_dates_mm_dd": [
+     "09-15",
+     "12-15",
+     "03-15",
+     "06-15"
+    ],
+    "share_each": 0.25,
+    "existing_taxpayer_last_assessed_income_over": 1000000,
+    "new_taxpayer_current_income_over": 600000
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.154(1): advance tax where total income of the last assessed year exceeds Tk 10 lakh (raised from Tk 6 lakh by Finance Act 2026 s.87 from 1 July 2026); s.155(2)-(3): four equal instalments on 15 Sep, 15 Dec, 15 Mar and 15 Jun (next working day if a holiday), net of tax deducted / collected at source; s.155(5): revised estimate allowed. s.156: a new taxpayer whose current-year income is expected to exceed Tk 6 lakh files an estimate before 15 June and pays on the same dates (the 'Tk 6 lakh vs Tk 1 million' difference between KPMG and PwC is the s.156 vs s.154 test).",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-DIVIDEND-TAX",
+   "jurisdiction": "BD",
+   "item": "dividend_tax",
+   "value": {
+    "company": 0.2,
+    "individual": 0.15
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.117 as substituted by Finance Act 2026 s.72: a company registered in Bangladesh paying a dividend to a resident deducts 15% where the holder is a natural person and 20% otherwise (Bangla text: 15% (পনেরো শতাংশ) / 20% (বিশ শতাংশ)); same rates in the Seventh Schedule para 2. Earlier KPMG summary agreed.",
+   "source": "BDLAWS-FA-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-CGT",
+   "jurisdiction": "BD",
+   "item": "capital_gains_rate",
+   "value": 0.15,
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 Seventh Schedule para 1 as substituted by Finance (2025-26) Act 2026 s.136: 15% on capital gains of companies, associations of persons and trusts; 15% for other taxpayers on securities of listed companies; other taxpayers' other capital gains at regular rates if the asset is transferred within 5 years of acquisition (15% after 5 years, per the research file). Individuals' gains on listed shares up to Tk 50 lakh are exempt (Sixth Schedule Part 1 para 36), except sponsor / director / placement holdings.",
+   "source": "BDLAWS-FA-2025-26",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-RETAINED-EARNINGS-TAX",
+   "jurisdiction": "BD",
+   "item": "retained_earnings_tax",
+   "value": {
+    "rate": 0.1,
+    "payout_threshold": 0.3
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.22 (substituted by Finance Act 2026 s.28): a listed company other than a bank, insurance, leasing or finance company that pays dividends below 30% of net profit after tax pays 10% of the shortfall; s.23: 10% on stock dividend where it exceeds the cash dividend or no cash dividend is paid.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-RP-INTEREST",
+   "jurisdiction": "BD",
+   "item": "related_party_benchmark_interest",
+   "value": 0.12,
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.46(2) table item (11ka), inserted by Finance Act 2026 s.42 (from 1 July 2026): where a person other than a bank, finance or leasing company lends to an associated enterprise and receives interest below 12% a year, the shortfall is business income. s.53 (substituted by the same Act): interest paid by a resident on loans from an associated enterprise is an allowable business expense.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WPPF",
+   "jurisdiction": "BD",
+   "item": "wppf",
+   "value": {
+    "rate": 0.05,
+    "split": "80:10:10",
+    "applies_if_paid_up_capital_at_least": 10000000,
+    "applies_if_fixed_assets_at_least": 20000000
+   },
+   "unit": "rate of net profit",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Bangladesh Labour Act 2006 s.232(1): applies to a company or establishment whose paid-up capital is at least Tk 1 crore OR fixed assets at least Tk 2 crore on the last day of the accounting year (s.232(3): 100% export-oriented sectors use a sector-wide central fund instead); s.234(1)(kha): 5% of the previous year's net profit within nine months of year-end, split 80:10:10 to the Participation Fund, Welfare Fund and Workers' Welfare Foundation Fund. Income tax: deductible under ITA 2023 s.49(1)(pa) up to 5% of the net business profit shown (consolidated text, bdlaws); s.88: the funds deduct 10% tax on payments to beneficiaries.",
+   "source": "BDLAWS-LABOUR-2006",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-EXEMPT-SOLAR",
+   "jurisdiction": "BD",
+   "item": "income_exemption",
+   "value": {
+    "category": "solar_power_project",
+    "exempt_share": 1.0
+   },
+   "unit": "share of income",
+   "effective_from": "2026-07-01",
+   "effective_to": "2035-06-30",
+   "basis": "income year start",
+   "conditions": "SRO 211/2026 under ITA 2023 s.76(1), effective 1 July 2026: income of any business generating and supplying renewable solar power is exempt to 30 June 2035, if the plant is self-financed and self-managed, each plant has net-metering approval under the Net Metering Guideline 2025, supply is under a specific PPA (excess to the grid by net metering), and the business withholds tax at source on its own payments. Users get a tax rebate of 5% of the electricity bill paid for solar power used. KPMG Bangladesh Tax 2026 said 30 June 2036; the SRO text (2035) prevails.",
+   "source": "NBR-SRO-211-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-VAT-STANDARD",
+   "jurisdiction": "BD",
+   "item": "vat_rate",
+   "value": {
+    "regime": "standard",
+    "rate": 0.15
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VAT and SD Act 2012 (consolidated text, bdlaws, incl. Finance Act 2026). s.15(3): VAT on taxable supplies and imports is 15%; the Third Schedule may set reduced or specific rates, and a registered person may opt to pay 15% instead. Input-tax restrictions: s.46.",
+   "source": "BDLAWS-VAT-2012",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-VAT-TRADE",
+   "jurisdiction": "BD",
+   "item": "vat_rate",
+   "value": {
+    "regime": "trade",
+    "rate": 0.075
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "KPMG Bangladesh Tax 2026 pp.62-70 and PwC Other taxes (reviewed 31 Jul 2026). Traders generally charge VAT at 7.5% on supplies (medicine 2.4%, petroleum 2%, some wholesale 1.5%), without input credit.",
+   "source": "KPMG-BDTAX-2026",
+   "source_quality": "secondary",
+   "status": "enacted",
+   "verified_on": "2026-11-20"
+  },
+  {
+   "id": "BD-VAT-TURNOVER",
+   "jurisdiction": "BD",
+   "item": "vat_rate",
+   "value": {
+    "regime": "turnover",
+    "rate": 0.04
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VAT and SD Act 2012 (consolidated text, bdlaws, incl. Finance Act 2026). s.63(1) as substituted by Finance Act 2026 s.10: enlisted persons pay turnover tax at 4% of turnover until the government notifies area- and sector-specific fixed amounts (at most Tk 2 lakh).",
+   "source": "BDLAWS-VAT-2012",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-VAT-EXEMPT",
+   "jurisdiction": "BD",
+   "item": "vat_rate",
+   "value": {
+    "regime": "exempt",
+    "rate": 0.0
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "KPMG Bangladesh Tax 2026 pp.62-70 and PwC Other taxes (reviewed 31 Jul 2026). Exempt supplies or businesses below the enlistment threshold; exports are zero-rated.",
+   "source": "KPMG-BDTAX-2026",
+   "source_quality": "secondary",
+   "status": "enacted",
+   "verified_on": "2026-11-20"
+  },
+  {
+   "id": "BD-VAT-THRESHOLDS",
+   "jurisdiction": "BD",
+   "item": "vat_thresholds",
+   "value": {
+    "registration_turnover_over": 5000000,
+    "turnover_tax_enlistment_over": 3000000
+   },
+   "unit": "BDT",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VAT and SD Act 2012 (consolidated text, bdlaws, incl. Finance Act 2026). s.2(57): registration threshold Tk 50 lakh turnover in any 12 months (reduced from Tk 3 crore by the VAT and SD (Amendment) Act 2026, Act 77 of 2026, s.2(kha), in force 9 Jan 2025); importers, exporters, tender participants etc. register regardless (s.4(2)). s.2(48): enlistment (turnover tax) threshold Tk 30 lakh. The NBR VAT instruction of 11 June 2026 said s.2(48) would be deleted, but the Finance Act 2026 as enacted did not delete it.",
+   "source": "BDLAWS-VAT-2012",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-VAT-FILING",
+   "jurisdiction": "BD",
+   "item": "vat_filing_rules",
+   "value": {
+    "default_frequency": "quarterly",
+    "quarterly_days_after_period_end": 15,
+    "quarterly_days_government_banks_nil": 20,
+    "monthly_due": "end of following month",
+    "weekend_or_holiday": "next working day",
+    "quarterly_allowed": true
+   },
+   "unit": "rule",
+   "effective_from": "2026-07-01",
+   "effective_to": "2026-09-30",
+   "basis": "return period",
+   "conditions": "VAT and SD Act 2012 (consolidated text, bdlaws, incl. Finance Act 2026). s.2(30) (substituted by Finance Act 2026 s.2): tax period is one calendar month; s.64 as substituted by Finance Act 2026 s.11 (in force 1 Jul - 30 Sep 2026; replaced from 1 Oct 2026, see BD-VAT-FILING-MONTHLY): return within 15 days after the end of every three tax periods (20 days for government, semi-government and autonomous bodies, banks, insurers and nil-return filers); next working day if the 15th is a holiday; a person may instead file each month on any day of the following tax period; online filing may be made mandatory by NBR order. s.127: late-payment interest 1% a month (simple), at most 24 months.",
+   "source": "BDLAWS-VAT-2012",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-VAT-FILING-MONTHLY",
+   "jurisdiction": "BD",
+   "item": "vat_filing_rules",
+   "value": {
+    "default_frequency": "monthly",
+    "quarterly_allowed": false,
+    "monthly_days_after_period_end": 15,
+    "monthly_days_government_banks_nil": 20,
+    "weekend_or_holiday": "next working day"
+   },
+   "unit": "rule",
+   "effective_from": "2026-10-01",
+   "effective_to": null,
+   "basis": "return period",
+   "conditions": "VAT Act 2012 s.64 as substituted by the VAT and SD (Amendment) Act 2026 (Act 113 of 2026) s.2, in force 1 October 2026 (first made by Ordinance No. 38 of 2026): every registered, enlisted or registrable / enlistable person files a return for EACH tax period (one calendar month, s.2(30)) within 15 days after its end, the next working day if the 15th is a holiday; government, semi-government and autonomous bodies, banks, insurers and nil-return filers within 20 days; NBR may extend by order without interest or penalty and may require electronic filing. Quarterly returns are no longer allowed. Net tax is paid before the return is filed (s.45(2)). s.127: late-payment interest 1% a month (simple), at most 24 months.",
+   "source": "BDLAWS-VAT-AMD-113-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-IMPORT-AT",
+   "jurisdiction": "BD",
+   "item": "import_advance_tax",
+   "value": {
+    "general": 0.075,
+    "raw_materials": 0.02
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VAT and SD Act 2012 (consolidated text, bdlaws, incl. Finance Act 2026). s.31(2): advance tax (AT) at import 7.5%, and 2% on inputs imported for own production on the conditions NBR sets; adjustable as a decreasing adjustment within the same or the next six tax periods (s.31(3)); s.31(3ka): commercial importers who paid 7.5% AT pay no VAT on the first sale if local value addition is at most 50%.",
+   "source": "BDLAWS-VAT-2012",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-INT-DEPOSIT",
+   "jurisdiction": "BD",
+   "item": "wht_interest_deposit",
+   "value": {
+    "company": 0.2,
+    "trust_aop": 0.2,
+    "other": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.102(1) (substituted by the Finance Act 2024; table re-substituted by s.66 of the Finance Ordinance 2025): tax deducted at source on interest or share of profit on deposits paid to a resident -- trust, association of persons and company 20%; others 10%. Minimum tax: tax deducted under s.102 (and s.106) is the minimum tax on that income (ITA 2023 s.163(2)(a)-(b)); the income is computed in the regular way and the higher of the regular tax and the deduction is payable, and it cannot be set off against other losses (s.163(2)(d)-(e)).",
+   "source": "NBR-ITA-2023-EN",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-INT-SECURITIES-JUL2025",
+   "jurisdiction": "BD",
+   "item": "wht_interest_securities",
+   "value": {
+    "company": 0.1,
+    "other": 0.1
+   },
+   "unit": "rate",
+   "effective_from": "2025-07-01",
+   "effective_to": "2025-10-05",
+   "conditions": "ITA 2023 s.106, 1 Jul - 5 Oct 2025: 10% for every payee, set by s.68 of the Finance Ordinance 2025 (No. 28 of 2025, Gazette 2 Jun 2025, p.5919); 5% in the Act as enacted.",
+   "source": "BD-FIN-ORD-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-WHT-INT-SECURITIES",
+   "jurisdiction": "BD",
+   "item": "wht_interest_securities",
+   "value": {
+    "company": 0.15,
+    "other": 0.1
+   },
+   "unit": "rate",
+   "effective_from": "2025-10-06",
+   "effective_to": null,
+   "conditions": "ITA 2023 s.106 (tax deducted at source on discount, interest or profit on Government securities, incl. treasury bills and bonds, and securities approved by the Government or BSEC): company taxpayers 15%, other taxpayers 10%. Table substituted by s.69 of the Finance (2025-2026 Financial Year) Act 2026 (Act No. 89 of 2026), which enacted the Finance-related Laws (Second Amendment) Ordinance 2025 (No. 52 of 2025; press reports dated 6-7 Oct 2025). Consolidated official text read on bdlaws 23 Nov 2026.",
+   "source": "BDLAWS-ITA-2023",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23",
+   "todo": "Confirm the commencement date of Ordinance No. 52 of 2025 from its gazette (press: 6 Oct 2025)."
+  },
+  {
+   "id": "BD-WHT-NO-PSR",
+   "jurisdiction": "BD",
+   "item": "wht_no_psr_uplift",
+   "value": {
+    "uplift": 0.5
+   },
+   "unit": "share of the rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.142(1) (consolidated text, bdlaws): where the payee fails to show proof of submission of return, the rate is 50% higher than the applicable rate (not for persons exempt from filing under s.166(2) or from PSR under s.264(4)); s.142(2): also 50% higher where the payee does not receive the payment by bank transfer.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-PROFESSIONAL-INDIVIDUAL",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "professional_individual",
+    "rate": 0.15
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 1-2 (ITA 2023 s.90): advisory / consultancy and professional service fees, individual 15%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-PROFESSIONAL-OTHER",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "professional_other",
+    "rate": 0.075
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table items 1-2 (ITA 2023 s.90): advisory / consultancy and professional service fees, other than individual 7.5%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-TECHNICAL-INDIVIDUAL",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "technical_individual",
+    "rate": 0.15
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 3 (ITA 2023 s.90): technical service / know-how / assistance fees, individual 15%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-TECHNICAL-OTHER",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "technical_other",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 3 (ITA 2023 s.90): technical service / know-how / assistance fees, other than individual 10%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-RENT",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "rent",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.109(1) (consolidated text, bdlaws): rent of house property, hotel or guest house, vacant space, plant or machinery, a non-government water body, or a building used wholly as a warehouse (added by Finance Act 2026): 10% of the rent payable; s.109(3): no deduction where the owner holds a DCT certificate of no taxable income.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-SUPPLY-GENERAL",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "supply_general",
+    "rate": 0.05
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 3 table item 20 (ITA 2023 s.89, rate at most 10%): supply of goods not listed elsewhere and all other s.89 cases 5%, on any amount of the base value (no threshold); items 1-19 set lower or higher rates for specific goods (e.g. agricultural produce 0.5%, cement / iron 2%, tobacco raw materials 10%).",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-SUPPLY-RAW-PACKING",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "supply_raw_packing",
+    "rate": 0.03
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 3 table item 17 (ITA 2023 s.89): raw materials and packing materials used in industrial production 3%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-WORKS-CONTRACT",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "works_contract",
+    "rate": 0.05
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 3 table item 18 (ITA 2023 s.89): manufacturing, process or conversion, civil works, construction, engineering or similar work 5%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-CATERING-EVENTS-COURIER",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "catering_events_courier",
+    "rate": 0.02
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 5 (ITA 2023 s.90): catering, public relations, event management, training / workshop, courier, packing and shifting, collection and recovery agencies and similar services 2% of the gross bill.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-ADVERTISEMENT-MEDIA",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "advertisement_media",
+    "rate": 0.05
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.92 (consolidated text, bdlaws): payments to a newspaper, magazine, private TV channel, private radio station or other person (other than a media-buying agent) for advertisement or promotion 5%. Creative-media and media-agency services are under the Tax at Source Rules 2026 rule 4 item 4 instead (10% of commission, or 1% of the gross bill, whichever gives more tax).",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-INTERNET",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "internet",
+    "rate": 0.05
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 16 (ITA 2023 s.90): internet service bills 5%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-MOTOR-WORKSHOP",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "motor_workshop",
+    "rate": 0.05
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 10 (ITA 2023 s.90): motor garage or workshop bills 5%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-COMMISSION",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "commission",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.94(1) (consolidated text, bdlaws): commission, discount, fees, incentives or performance bonus paid by a company or firm to a distributor or other person for distribution or marketing of goods or services 10%; s.94(2): payments for promotion to persons distributing / marketing the company's goods 1.5%. Indenting commission: Tax at Source Rules 2026 rule 4 item 6, 7.5%.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-ROYALTY",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "royalty",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.91 as amended by the Finance (2025-2026 FY) Act 2026 s.63 (Act 89 of 2026; consolidated text, bdlaws): royalty, franchise, licence, trademark, patent, copyright, industrial design, plant variety, GI product or other intangible: a flat 10% of the base value (the earlier 10% / 12% table on Tk 25 lakh was deleted).",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-CREDIT-RATING",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "credit_rating",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 9 (ITA 2023 s.90): credit-rating agency bills 10%.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-OTHER-SERVICES",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "other_services",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026, in force 1 July 2026) rule 4 table item 19 (ITA 2023 s.90): any other service not listed in items 1-18 and not covered by another section 10%; not applicable to services of banks, insurers, financial institutions or MFS providers outside items 1-18.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-NONRESIDENT-PROFESSIONAL-INDIVIDUAL",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "nonresident_professional_individual",
+    "rate": 0.2
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 rule 5 table (SRO 273 of 5 July 2026; the same rates as the repealed SRO 210 of 8 June 2026), ITA 2023 s.119. Tax deducted at source on payments: non-resident: advisory / consultancy / professional, individual -- 20.0%",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-NONRESIDENT-PROFESSIONAL-OTHER",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "nonresident_professional_other",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 rule 5 table (SRO 273 of 5 July 2026; the same rates as the repealed SRO 210 of 8 June 2026), ITA 2023 s.119. Tax deducted at source on payments: non-resident: advisory / consultancy / professional, other than individual -- 10.0%",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-NONRESIDENT-TECHNICAL-OTHER",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "nonresident_technical_other",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 rule 5 table (SRO 273 of 5 July 2026; the same rates as the repealed SRO 210 of 8 June 2026), ITA 2023 s.119. Tax deducted at source on payments: non-resident: technical services, other than individual -- 10.0%",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-NONRESIDENT-ROYALTY",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "nonresident_royalty",
+    "rate": 0.2
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 rule 5 table (SRO 273 of 5 July 2026; the same rates as the repealed SRO 210 of 8 June 2026), ITA 2023 s.119. Tax deducted at source on payments: non-resident: royalty, licence fee, intangibles -- 20.0%",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-NONRESIDENT-INTEREST",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "nonresident_interest",
+    "rate": 0.1
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 rule 5 table (SRO 273 of 5 July 2026; the same rates as the repealed SRO 210 of 8 June 2026), ITA 2023 s.119. Tax deducted at source on payments: non-resident: interest -- 10.0%",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-NONRESIDENT-OTHER",
+   "jurisdiction": "BD",
+   "item": "wht_rate",
+   "value": {
+    "category": "nonresident_other",
+    "rate": 0.2
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 rule 5 table (SRO 273 of 5 July 2026; the same rates as the repealed SRO 210 of 8 June 2026), ITA 2023 s.119. Tax deducted at source on payments: non-resident: any other payment -- 20.0%",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-DEPOSIT",
+   "jurisdiction": "BD",
+   "item": "wht_deposit_rule",
+   "value": {
+    "jul_to_may": "within 2 weeks after the end of the month of deduction",
+    "june_1_to_20_days": 7,
+    "june_other": "the next day",
+    "june_last_working_day": "the same day",
+    "manner": "A-challan or NBR e-payment",
+    "late_interest_per_month": 0.02,
+    "late_interest_max_months": 24
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "Tax at Source Rules 2026 (SRO 273 of 5 July 2026) rule 9, unchanged from the 2024 Rules: July-May deductions within the next 2 weeks after the end of the month of deduction; deductions on 1-20 June within 7 days; other June deductions the next day; the last working day of June the same day. Rule 10: deposit by A-challan or e-payment. Not amended by SROs 157, 269 or 362 of 2025. Late or no deduction / deposit: the person is an assessee-in-default, liable for the tax plus an additional 2% a month from the date fixed for deduction to the date of deposit, for at most 24 months (ITA 2023 s.143(2)-(4), NBR authentic English text SRO 404).",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-WHT-RETURN",
+   "jurisdiction": "BD",
+   "item": "wht_return_rule",
+   "value": {
+    "frequency": "quarterly",
+    "due_day_of_following_month": 25
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "ITA 2023 s.177(1) and (3) (s.177(3) substituted by the Finance (2025-2026 FY) Act 2026 s.102; consolidated text, bdlaws): companies (other than government ministries etc. and MPO schools), firms, AOPs, private hospitals, clinics, diagnostic centres, PPPs and (from 1 July 2026) larger e-commerce, hospitality and tobacco businesses file a withholding return for each quarter by 25 October, 25 January, 25 April and 25 July (next working day if a holiday). Tax at Source Rules 2026 rule 13: form in Schedule 4.",
+   "source": "BDLAWS-ITA-2023-CONS",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  },
+  {
+   "id": "BD-VDS-RULES",
+   "jurisdiction": "BD",
+   "item": "vds_rules",
+   "value": {
+    "registered": "increasing adjustment in the withholder's own VAT return for the period of payment; Mushak 6.6 within 3 working days of filing the return",
+    "unregistered_deposit_days_after_payment": 15,
+    "certificate_working_days": 3,
+    "certificate_retention_years": 5,
+    "withholding_entity": "government bodies and ministries, semi-government / autonomous bodies, state enterprises, local authorities, approved NGOs, banks, insurers and similar financial institutions, secondary and higher educational institutions, limited companies, and any VAT-registered person with annual turnover above Tk 10 crore",
+    "no_vds": [
+     "goods from a manufacturer with Mushak 6.3 (15%, reduced or specific rate)",
+     "goods from a trader with Mushak 6.3 at 15% plus the eVAT return-filing certificate",
+     "services not in the rule 3(1) schedule supplied with Mushak 6.3",
+     "fuel, gas, WASA water, electricity, telephone and mobile bills",
+     "supplies exempt under the First Schedule",
+     "zero-rated supplies under s.21",
+     "advertising agency / TV programme supplier with a Mushak 6.3 certified by the VAT office",
+     "furniture manufacturer at 15% with a certified Mushak 6.3",
+     "EFD / SDC / PKI / POS invoices showing the buyer's name and BIN",
+     "local medicines bought from a trader",
+     "any supply by a registered start-up (from 1 Jul 2026)"
+    ]
+   },
+   "unit": "rule",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 (SRO 182, in force 1 Jul 2025): rule 2(1)(b) withholding entity; rule 3 schedule; rule 4 procurement provider; rule 5 no-VDS cases; rule 6(2) registered withholder: increasing adjustment in the return of the period of payment, Mushak 6.6 within 3 working days of filing, kept 5 years; rule 6(3) unregistered: deposit within 15 days of payment, Mushak 6.6 within 3 working days. SRO 140 (from 1 Jul 2026): S083.00 added; import of services by registered persons shown as output and input tax; rent VAT paid by challan; a trader charging 15% on Mushak 6.3 is not a procurement provider; IVAS -> eVAT; registered start-ups exempt.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00110-AC",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S001.10_ac",
+    "rate": 0.15,
+    "description": "AC hotel"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S001.10 AC hotel -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00110-NONAC",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S001.10_nonac",
+    "rate": 0.1,
+    "description": "non-AC hotel"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S001.10 non-AC hotel -- VDS 10.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00120",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S001.20",
+    "rate": 0.05,
+    "description": "restaurant (other than in 3-star+ hotels, with a bar, or attached to a bar)"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S001.20 restaurant (other than in 3-star+ hotels, with a bar, or attached to a bar) -- VDS 5.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00200",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S002.00",
+    "rate": 0.15,
+    "description": "decorators and caterers"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S002.00 decorators and caterers -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00310",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S003.10",
+    "rate": 0.1,
+    "description": "motor garage and workshop"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S003.10 motor garage and workshop -- VDS 10.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00320",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S003.20",
+    "rate": 0.15,
+    "description": "dockyard"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S003.20 dockyard -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00400",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S004.00",
+    "rate": 0.1,
+    "description": "construction firm"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S004.00 construction firm -- VDS 10.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00700",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S007.00",
+    "rate": 0.15,
+    "description": "advertising agency"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S007.00 advertising agency -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00810",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S008.10",
+    "rate": 0.15,
+    "description": "printing press"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S008.10 printing press -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S00900",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S009.00",
+    "rate": 0.15,
+    "description": "auctioneer"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S009.00 auctioneer -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S01010",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S010.10",
+    "rate": 0.02,
+    "description": "land developer"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S010.10 land developer -- VDS 2.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S01020-UPTO1600",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S010.20_upto1600",
+    "rate": 0.02,
+    "description": "building constructor, up to 1,600 sq ft"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S010.20 building constructor, up to 1,600 sq ft -- VDS 2.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S01020-OVER1600",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S010.20_over1600",
+    "rate": 0.045,
+    "description": "building constructor, 1,601 sq ft and above"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S010.20 building constructor, 1,601 sq ft and above -- VDS 4.5% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S01020-REREGISTRATION",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S010.20_reregistration",
+    "rate": 0.02,
+    "description": "building constructor, re-registration of any size"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S010.20 building constructor, re-registration of any size -- VDS 2.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S01400",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S014.00",
+    "rate": 0.15,
+    "description": "indenting firm"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S014.00 indenting firm -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S01510",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S015.10",
+    "rate": 0.15,
+    "description": "freight forwarder"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S015.10 freight forwarder -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S01700",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S017.00",
+    "rate": 0.15,
+    "description": "community centre"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S017.00 community centre -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S02000",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S020.00",
+    "rate": 0.15,
+    "description": "survey firm"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S020.00 survey firm -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S02100",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S021.00",
+    "rate": 0.15,
+    "description": "plant or capital machinery rental"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S021.00 plant or capital machinery rental -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S02400-MANUFACTURER",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S024.00_manufacturer",
+    "rate": 0.075,
+    "description": "furniture: manufacturer's sales outlet (15% if supplied direct from the factory to the consumer)"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S024.00 furniture: manufacturer's sales outlet (15% if supplied direct from the factory to the consumer) -- VDS 7.5% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S02400-OUTLET",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S024.00_outlet",
+    "rate": 0.075,
+    "description": "furniture: marketing outlet (7.5% with an invoice showing 7.5% paid at production, else 15%)"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S024.00 furniture: marketing outlet (7.5% with an invoice showing 7.5% paid at production, else 15%) -- VDS 7.5% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S02800",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S028.00",
+    "rate": 0.15,
+    "description": "courier and express mail"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S028.00 courier and express mail -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S03100",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S031.00",
+    "rate": 0.15,
+    "description": "repair and servicing of taxable goods"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S031.00 repair and servicing of taxable goods -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S03200",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S032.00",
+    "rate": 0.15,
+    "description": "consultancy and supervisory firm"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S032.00 consultancy and supervisory firm -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S03300",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S033.00",
+    "rate": 0.15,
+    "description": "lessee (ijaradar)"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S033.00 lessee (ijaradar) -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S03400",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S034.00",
+    "rate": 0.15,
+    "description": "audit and accounting firm"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S034.00 audit and accounting firm -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S03700",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S037.00",
+    "rate": 0.1,
+    "description": "procurement provider"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S037.00 procurement provider -- VDS 10.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S04000",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S040.00",
+    "rate": 0.15,
+    "description": "security services"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S040.00 security services -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S04300",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S043.00",
+    "rate": 0.15,
+    "description": "programme supplier via TV and online broadcast"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S043.00 programme supplier via TV and online broadcast -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S04500",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S045.00",
+    "rate": 0.15,
+    "description": "legal adviser"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S045.00 legal adviser -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S04800-PETROLEUM",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S048.00_petroleum",
+    "rate": 0.05,
+    "description": "transport contractor: petroleum products"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S048.00 transport contractor: petroleum products -- VDS 5.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S04800-OTHER",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S048.00_other",
+    "rate": 0.15,
+    "description": "transport contractor: other goods"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S048.00 transport contractor: other goods -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S04900",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S049.00",
+    "rate": 0.15,
+    "description": "vehicle rental"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S049.00 vehicle rental -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S05010",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S050.10",
+    "rate": 0.15,
+    "description": "architect, interior designer or interior decorator"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S050.10 architect, interior designer or interior decorator -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S05020",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S050.20",
+    "rate": 0.15,
+    "description": "graphic designer"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S050.20 graphic designer -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S05100",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S051.00",
+    "rate": 0.15,
+    "description": "engineering firm"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S051.00 engineering firm -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S05200",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S052.00",
+    "rate": 0.15,
+    "description": "sound and lighting equipment rental"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S052.00 sound and lighting equipment rental -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S05300",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S053.00",
+    "rate": 0.15,
+    "description": "board-meeting attendee"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S053.00 board-meeting attendee -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S05400",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S054.00",
+    "rate": 0.15,
+    "description": "advertising via satellite channel"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S054.00 advertising via satellite channel -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S05800",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S058.00",
+    "rate": 0.15,
+    "description": "chartered aircraft or helicopter rental"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S058.00 chartered aircraft or helicopter rental -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S06000",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S060.00",
+    "rate": 0.15,
+    "description": "buyer of auctioned goods"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S060.00 buyer of auctioned goods -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S06500",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S065.00",
+    "rate": 0.15,
+    "description": "building, floor and premises cleaning or maintenance"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S065.00 building, floor and premises cleaning or maintenance -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S06600",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S066.00",
+    "rate": 0.15,
+    "description": "lottery ticket buyer"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S066.00 lottery ticket buyer -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S06700",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S067.00",
+    "rate": 0.15,
+    "description": "immigration adviser"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S067.00 immigration adviser -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S07100",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S071.00",
+    "rate": 0.15,
+    "description": "event organiser"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S071.00 event organiser -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S07200",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S072.00",
+    "rate": 0.15,
+    "description": "manpower supply or management"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S072.00 manpower supply or management -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S08300",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S083.00",
+    "rate": 0.15,
+    "description": "semiconductor assembly, testing and packaging (from 1 Jul 2026)"
+   },
+   "unit": "rate",
+   "effective_from": "2026-07-01",
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S083.00 semiconductor assembly, testing and packaging (from 1 Jul 2026) -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S09910",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S099.10",
+    "rate": 0.05,
+    "description": "information-technology-enabled services"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S099.10 information-technology-enabled services -- VDS 5.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S09920",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S099.20",
+    "rate": 0.15,
+    "description": "other miscellaneous services"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S099.20 other miscellaneous services -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S09930",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S099.30",
+    "rate": 0.15,
+    "description": "sponsorship services"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S099.30 sponsorship services -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-S09950",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "S099.50",
+    "rate": 0.15,
+    "description": "credit rating agency"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: S099.50 credit rating agency -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued.",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-VDS-RENT-PREMISES",
+   "jurisdiction": "BD",
+   "item": "vds_rate",
+   "value": {
+    "category": "rent_premises",
+    "rate": 0.15,
+    "description": "rent of a place or establishment: the tenant pays 15% (from 1 Jul 2026 by A-challan / e-payment, shown in the return)"
+   },
+   "unit": "rate",
+   "effective_from": null,
+   "effective_to": null,
+   "conditions": "VDS Rules 2025 rule 3(1) schedule: rent rent of a place or establishment: the tenant pays 15% (from 1 Jul 2026 by A-challan / e-payment, shown in the return) -- VDS 15.0% deducted by a withholding entity whether or not a VAT invoice is issued (rule 3(5) as substituted by SRO 140/2026).",
+   "source": "NBR-VDS-2025",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-22"
+  },
+  {
+   "id": "BD-WHT-NONRESIDENT",
+   "jurisdiction": "BD",
+   "item": "wht_nonresident",
+   "value": {
+    "interest": 0.1,
+    "dividend_company_fund_trust": 0.2,
+    "dividend_other": 0.25,
+    "royalty_licence_intangibles": 0.2,
+    "technical_fee_company": 0.1,
+    "technical_fee_individual": 0.2,
+    "professional_fee_company": 0.1,
+    "professional_fee_individual": 0.2,
+    "capital_gain": 0.15,
+    "certification_rating_fee": 0.15,
+    "legal_service_fee": 0.2
+   },
+   "unit": "rate",
+   "effective_from": "2026-07-01",
+   "effective_to": null,
+   "conditions": "ITA 2023 s.119 (payments to non-residents; rates prescribed, at most 30%), Tax at Source Rules 2026 (SRO 273 of 5 July 2026, which repealed SRO 210) rule 5 table, read from the Gazette page image: interest 10%; dividends 20% to a company, fund or trust and 25% to others; royalty / licence fee / intangibles 20%; technical and professional service fees 10% (non-individual) / 20% (individual); capital gains 15%. A lower treaty rate needs an NBR certificate (ITA ss.244-246). Other items in the table (e.g. 20% on any other payment) are in the research file.",
+   "source": "NBR-TSR-2026",
+   "source_quality": "official",
+   "status": "enacted",
+   "verified_on": "2026-11-23"
+  }
+ ]
+}

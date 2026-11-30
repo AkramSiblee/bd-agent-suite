@@ -1,0 +1,178 @@
+{
+ "_meta": {
+  "title": "Bangladesh Bank rules for a project term loan (bank project proposal)",
+  "verified_on": "2026-11-22",
+  "note": "Read from the circular texts (bb.org.bd PDFs, text extracted). Bank-specific policy (minimum equity share, minimum DSCR, tenor caps) is NOT regulation: it comes from the lending bank's credit policy or term sheet and is an input on the Proposal Info file.",
+  "sources": {
+   "BRPD-01-2022": {
+    "title": "BRPD Circular No. 01, 16 Jan 2022: Single Borrower and Large Loan Exposure Limit",
+    "url": "https://www.bb.org.bd/mediaroom/circulars/brpd/jan162022brpd01e.pdf"
+   },
+   "BRPD1-L18-2026": {
+    "title": "BRPD-1 Circular Letter No. 18, 14 May 2026: Single Borrower and Large Loan Exposure Limit (Aggregate Exposure and Applicable Conversion Factor)",
+    "url": "https://www.bb.org.bd/mediaroom/circulars/brpd/may142026brpd-1l18e.pdf"
+   },
+   "CRM-2016": {
+    "title": "Guidelines on Credit Risk Management (CRM) for Banks, revised by BRPD Circular No. 04, 08 Mar 2016",
+    "url": "https://www.bb.org.bd/mediaroom/circulars/brpd/mar082016brpd04.pdf"
+   },
+   "CRM-2005": {
+    "title": "Credit Risk Management guidelines (2005), section 1.2.1 Credit Assessment (contents of a credit application; principles carried into the 2016 revision)",
+    "url": "https://www.bb.org.bd/aboutus/regulationguideline/corerisks/creditrisks_old.pdf"
+   },
+   "ESRM-2022": {
+    "title": "Guidelines on Environmental & Social Risk Management (ESRM) for Banks and Financial Institutions in Bangladesh, Sustainable Finance Department, June 2022",
+    "url": "https://data.sbfnetwork.org/sites/default/files/jun262022sfd03e.pdf"
+   },
+   "ECR-2023": {
+    "title": "Environment Conservation Rules 2023 (SRO 53-Ain/2023, 5 Mar 2023): Green / Yellow / Orange / Red categories, location clearance and ECC",
+    "url": "https://leap.unep.org/en/countries/bd/national-legislation/environment-conservation-rules-2023-sro-no-53",
+    "quality": "categories and rule 23 confirmed from DOE-ENF-2023; location-clearance sequence and IEE / EIA requirements still from secondary sources"
+   },
+   "DOE-ENF-2023": {
+    "title": "Department of Environment, Enforcement Guidelines (December 2023): English paraphrase of the Environment Conservation Rules 2023, rules 5 and 23",
+    "url": "https://faolex.fao.org/docs/pdf/BGD234326.pdf",
+    "quality": "official (DoE publication; paraphrased translation of the Bangla rules)"
+   }
+  }
+ },
+ "exposure": {
+  "capital_definition": "capital held as per Section 13(1) of the Bank Company Act 1991 (BRPD-01-2022 para 1A)",
+  "single_borrower_total_pct": 0.25,
+  "single_borrower_funded_pct": 0.15,
+  "funded_limit_postponed_until": "2028-06-30",
+  "large_loan_pct": 0.1,
+  "non_funded_conversion_factor": [
+   {
+    "until": "2027-06-30",
+    "factor": 0.25
+   },
+   {
+    "until": "2027-12-31",
+    "factor": 0.3
+   },
+   {
+    "until": "2028-12-31",
+    "factor": 0.4
+   },
+   {
+    "until": "2029-12-31",
+    "factor": 0.5
+   },
+   {
+    "until": null,
+    "factor": 0.5
+   }
+  ],
+  "conversion_factor_note": "0.25 until 30 Jun 2027; banks raise it to 0.30 by 31 Dec 2027, 0.40 by 31 Dec 2028 and 0.50 by 31 Dec 2029 (BRPD1-L18-2026 para 3(b)-(c)). The model applies each higher step from the start of its period, which is conservative.",
+  "syndication": "Under a syndicated loan the limits apply to each bank's pro rata share (BRPD-01-2022 para 4F).",
+  "exempt": "credit to the government, against a government guarantee or an AAA-rated MDB guarantee (BRPD-01-2022 para 3A)",
+  "large_loan_norms": [
+   "CIB report from Bangladesh Bank's Credit Information Bureau before sanction (para 4A; applies to every loan)",
+   "Internal Credit Risk Rating System (ICRRS) rating (para 4B)",
+   "repayment capacity assessed including the borrower's liabilities with other banks and FIs (para 4C)",
+   "audited financial statements examined (para 4D)",
+   "approval by the bank's Board of Directors (local banks) (para 4E)"
+  ],
+  "group_economic_interdependence": "a group exists if at least 50% of a counterparty's gross receipts or expenditures, or 50% of its output, is with one counterparty (BRPD-01-2022 para 1E(ii)(a)): the two are one borrower for the exposure limit",
+  "sources": [
+   "BRPD-01-2022",
+   "BRPD1-L18-2026"
+  ]
+ },
+ "credit_application": {
+  "contents": [
+   "amount and type of loan",
+   "purpose",
+   "loan structure (tenor, covenants, repayment schedule, interest)",
+   "security arrangements",
+   "borrower analysis (shareholders, management, group companies)",
+   "industry analysis",
+   "supplier / buyer analysis (concentration)",
+   "historical financial analysis: at least 3 years of statements (cash flow, leverage, profitability)",
+   "projected financial performance for term facilities over 1 year: sufficiency of cash flow to service debt",
+   "account conduct (existing borrowers)",
+   "adherence to the bank's lending guidelines",
+   "mitigating factors for identified risks",
+   "loan structure justified by repayment ability and purpose",
+   "security: current valuation, priority, insurance",
+   "no name lending"
+  ],
+  "key_rule": "Loans should not be granted if projected cash flow is insufficient to repay debts (CRM-2005 s.1.2.1).",
+  "general_documents_2016": [
+   "Demand promissory note",
+   "Letter of authority",
+   "Letter of arrangement",
+   "Letter of disbursement",
+   "Letter of revival",
+   "Personal net worth statement (sponsors)",
+   "Copies of National ID",
+   "Credit application in the bank's prescribed format",
+   "Up-to-date CIB report",
+   "Liability declaration and undertaking (no other bank liabilities except as declared)",
+   "Undertaking: no further borrowing without the bank's consent",
+   "Undertaking: no relationship as director or sponsor of the bank",
+   "Undertaking: no sale or transfer of the business or factory until repaid",
+   "Credit risk grading / ICRRS score sheet",
+   "Post-dated cheques",
+   "Accepted sanction letter",
+   "Proper stamping"
+  ],
+  "term_loan_documents_2016": [
+   "Term loan agreement",
+   "Letter of instalment",
+   "Letter of undertaking",
+   "Amortisation schedule",
+   "Insurance policy cover note"
+  ],
+  "sources": [
+   "CRM-2005",
+   "CRM-2016"
+  ]
+ },
+ "esrm": {
+  "large_enterprise": "Financing of all large manufacturing and service enterprises: exclusion-list screen and the ESDD checklist (ESRM-2022 s.3.5)",
+  "infrastructure": "Infrastructure projects (power, transport, economic zones, telecom, land development / real estate, tourism): third-party ESIA as well (s.3.6)",
+  "medium_enterprise_threshold_bdt": 5000000,
+  "small_enterprise_threshold_bdt": 3000000,
+  "rating_approval": {
+   "Low": "usual approval tier",
+   "Medium": "Credit Risk Management Committee",
+   "High": "Board, after review by the MD"
+  },
+  "loan_file": "completed E&S checklist, copies of all permits and clearances (DoE clearance certificate, fire licence), E&S action plan, E&S covenants in the loan agreement, supervision reports (s.E step 3)",
+  "conditions_precedent": "proof of valid permits and licences and completion of agreed mitigation actions before disbursement (Annex covenants)",
+  "sources": [
+   "ESRM-2022"
+  ]
+ },
+ "doe": {
+  "categories": [
+   "Green",
+   "Yellow",
+   "Orange",
+   "Red"
+  ],
+  "location_clearance_needed": [
+   "Yellow",
+   "Orange",
+   "Red"
+  ],
+  "study": {
+   "Orange": "initial environmental examination (IEE)",
+   "Red": "environmental impact assessment (EIA)"
+  },
+  "utilities_withheld": "gas, electricity and water are not connected to a new Yellow / Orange / Red unit without location clearance",
+  "sources": [
+   "DOE-ENF-2023",
+   "ECR-2023"
+  ],
+  "categories_definition": {
+   "Green": "relatively little impact",
+   "Yellow": "moderate impact; mitigation needed",
+   "Orange": "considerable impact; appropriate mitigation",
+   "Red": "severe impact; significant mitigation"
+  },
+  "operating_without_clearance": "show-cause notice (10 working days), hearing, then the DoE asks the authorities to stop operation and disconnect electricity, water and gas; damage assessed and compensation payable (ECR 2023 rule 23)"
+ }
+}

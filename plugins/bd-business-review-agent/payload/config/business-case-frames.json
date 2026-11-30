@@ -1,0 +1,121 @@
+{
+ "_meta": {
+  "title": "Business case frameworks: master sections, case types, interview questions and audience cuts",
+  "note": "The master business case is the single source of truth. Audience cuts reuse its sections; they never restate the story differently. Narrative is drafted by the agent from the interview, the client's evidence and cited research; every figure comes from the verified model ({{tokens}}) or a cited source ([S#])."
+ },
+ "sections": [
+  {"id": "summary", "title": "Executive summary", "purpose": "The decision in one page: what we ask, why, what it returns, what could go wrong.", "min_words": 120},
+  {"id": "company", "title": "The company today", "purpose": "Who we are: history, products, customers, market position, financial track record, management.", "min_words": 120},
+  {"id": "opportunity", "title": "The opportunity and why now", "purpose": "The problem or opportunity in plain words and the trigger that makes now the right time.", "min_words": 120},
+  {"id": "market", "title": "Market analysis", "purpose": "Size, growth, demand drivers, segments, prices, regulation: every figure cited.", "min_words": 200, "needs_citations": true},
+  {"id": "competition", "title": "Competition and our right to win", "purpose": "Who else serves this demand, how they compete, and the specific advantages that let us win.", "min_words": 150, "needs_citations": true},
+  {"id": "options", "title": "Options considered", "purpose": "The alternatives, including doing nothing, and why the recommended option is best.", "min_words": 80},
+  {"id": "project", "title": "The project", "purpose": "Scope, capacity, technology and supplier, location, timetable.", "min_words": 120},
+  {"id": "commercial", "title": "Customers, sales plan and ramp-up", "purpose": "Who will buy the output, on what terms, and the evidence behind the ramp-up.", "min_words": 120},
+  {"id": "operations", "title": "Operations, supply chain and people", "purpose": "Raw materials, utilities, staffing, management capacity.", "min_words": 80},
+  {"id": "financials", "title": "The financial case", "purpose": "Cost and funding, returns, debt service, break-even: figures only from the verified model.", "min_words": 120},
+  {"id": "risks", "title": "Risks and mitigants", "purpose": "The risks that matter, quantified with the model's sensitivities where possible, and what we do about them.", "min_words": 80},
+  {"id": "esg", "title": "Environment, social and compliance", "purpose": "Permits, environmental category, workers, community, governance.", "min_words": 60},
+  {"id": "implementation", "title": "Implementation and governance", "purpose": "Milestones, who is responsible, how progress will be reported, KPIs.", "min_words": 60},
+  {"id": "ask", "title": "Recommendation and the ask", "purpose": "The decision requested from this audience and its conditions.", "min_words": 50}
+ ],
+ "types": {
+  "expansion": {
+   "label": "Expansion of an existing line",
+   "core_question": "Why add capacity to a business we already run, and why now?",
+   "must_prove": ["demand already exceeds or will soon exceed current capacity (utilisation, unfilled orders, lost sales)",
+                  "the market keeps growing over the loan / payback period",
+                  "the company can sell the extra output at the planned prices (customer evidence)",
+                  "the expansion keeps or improves margins (scale, newer technology)"],
+   "emphasis": {"market": "growth and our share", "competition": "capacity and cost position versus competitors", "commercial": "existing customers asking for more"},
+   "typical_risks": ["new competitor capacity depresses prices", "ramp-up slower than planned", "raw-material price and taka depreciation", "capex overrun"]
+  },
+  "diversification": {
+   "label": "New product / diversification",
+   "core_question": "Why should a company without a track record in this market win in it?",
+   "must_prove": ["the market is attractive (size, growth, margins) on independent evidence",
+                  "the company has transferable advantages (customers, distribution, technology, cost, brand)",
+                  "the capability gaps are filled (hires, technical partner, licence)",
+                  "the downside is survivable for the existing business"],
+   "emphasis": {"competition": "right to win in a market we have not served", "operations": "capability gaps and how they are filled", "risks": "execution risk and protection of the core business"},
+   "typical_risks": ["no track record: slower customer acceptance", "management stretched across two businesses", "technology or quality learning curve", "incumbents react on price"]
+  },
+  "market_entry": {
+   "label": "New market entry / exports",
+   "core_question": "Why will customers in a new market or country buy from us?",
+   "must_prove": ["demand and import data for the target market", "our landed cost and quality are competitive",
+                  "market access: tariffs, certification, buyers, distribution", "export incentives and foreign-exchange rules are understood"],
+   "emphasis": {"market": "target-market demand and import trends", "competition": "landed-cost comparison with other suppliers", "commercial": "buyers, agents, certifications"},
+   "typical_risks": ["tariff or certification barriers", "exchange-rate movements", "buyer concentration", "export repatriation and retention-quota rules"]
+  },
+  "bmre": {
+   "label": "Replacement / modernisation (BMRE)",
+   "core_question": "What does the company lose if it does not modernise, and what does it gain if it does?",
+   "must_prove": ["the condition and cost of the existing assets (breakdowns, downtime, energy use, scrap)",
+                  "the savings or quality gains of the new assets, measured",
+                  "the do-nothing case: what happens to output, cost and customers", "the business keeps running during the changeover"],
+   "emphasis": {"opportunity": "cost of the status quo", "options": "do-nothing versus modernise in stages versus full replacement", "operations": "changeover plan"},
+   "typical_risks": ["savings smaller than measured", "disruption during installation", "skills for the new equipment", "old assets' residual value"]
+  }
+ },
+ "interview": [
+  {"section": "company", "q": "Briefly, how did the company start, what does it make or sell today, and who are its main customers?", "why": "the company story and track record"},
+  {"section": "company", "q": "Revenue, profit and capacity utilisation for the last three years (or attach the audited statements).", "why": "track record and starting point"},
+  {"section": "company", "q": "Who runs the business? Key people, their experience and what they are responsible for.", "why": "management quality is the first thing a bank or investor judges"},
+  {"section": "opportunity", "q": "In your own words, why do you want to make this investment?", "why": "the core story"},
+  {"section": "opportunity", "q": "What has changed recently that makes now the right time (orders, a competitor's exit, a new regulation, a customer request)?", "why": "why now"},
+  {"section": "opportunity", "q": "What happens to the business if you do not make this investment?", "why": "the do-nothing case"},
+  {"section": "market", "q": "How big do you think the market is and how fast is it growing? What is your source?", "why": "starting point for research"},
+  {"section": "market", "q": "What drives demand for your product (end industries, consumers, exports, government projects)?", "why": "demand drivers"},
+  {"section": "market", "q": "What are current selling prices and how have they moved in the last three years?", "why": "price assumptions"},
+  {"section": "competition", "q": "Who are your main competitors (local and imported), their capacity and how they compete?", "why": "competitive landscape"},
+  {"section": "competition", "q": "Why do customers buy from you rather than competitors? Give examples.", "why": "right to win"},
+  {"section": "competition", "q": "Is anyone else adding capacity or entering the market?", "why": "price-pressure risk"},
+  {"section": "options", "q": "What alternatives did you consider (smaller project, buying a competitor, outsourcing, second-hand machinery, a different location)?", "why": "options considered"},
+  {"section": "project", "q": "Describe the project: capacity, technology, machinery supplier and country, location, land status.", "why": "project description"},
+  {"section": "project", "q": "Timetable: land, civil works, LC opening, shipment, installation, trial run, commercial operation.", "why": "implementation plan"},
+  {"section": "commercial", "q": "Which customers will buy the new output? Do you have orders, contracts or letters of intent?", "why": "ramp-up evidence"},
+  {"section": "commercial", "q": "What share of sales goes to your largest customer?", "why": "concentration"},
+  {"section": "operations", "q": "Main raw materials: suppliers, import share, price history, lead times.", "why": "supply risk"},
+  {"section": "operations", "q": "Power, gas and water: source, connection status, backup.", "why": "utility risk"},
+  {"section": "operations", "q": "How many people will you hire, which skills are hard to find, and who will train them?", "why": "people"},
+  {"section": "risks", "q": "What worries you most about this project?", "why": "management's own view of the risks"},
+  {"section": "esg", "q": "Environmental category, clearances, fire licence, effluent or emissions issues, any community concerns.", "why": "permits and E&S risk"},
+  {"section": "implementation", "q": "Who will lead the project, and how will the board track progress?", "why": "governance"},
+  {"section": "ask", "q": "What do you want from each audience (board approval, bank loan amount, investor equity and terms)?", "why": "the ask"}
+ ],
+ "type_questions": {
+  "expansion": [{"section": "opportunity", "q": "Current capacity utilisation by month, and orders you could not accept last year (volume and value).", "why": "proof that demand exceeds capacity"}],
+  "diversification": [{"section": "competition", "q": "Which of your existing strengths (customers, distribution, technology, brand) carry into the new business? What do you lack and how will you get it?", "why": "right to win without a track record"},
+                      {"section": "risks", "q": "If the new business fails, how much can the existing business absorb?", "why": "protection of the core"}],
+  "market_entry": [{"section": "market", "q": "Target countries or regions, import volumes there, and the buyers or agents you have talked to.", "why": "target-market evidence"},
+                   {"section": "competition", "q": "Your landed price (FOB, freight, duty) versus competing suppliers into that market.", "why": "cost competitiveness"}],
+  "bmre": [{"section": "opportunity", "q": "Age and condition of the existing machinery: breakdowns, downtime hours, energy use, scrap rate in the last three years.", "why": "the cost of the status quo"},
+           {"section": "operations", "q": "How will production continue during installation?", "why": "changeover risk"}]
+ },
+ "audiences": {
+  "board": {"label": "Board / shareholders", "sections": ["summary", "opportunity", "market", "competition", "options", "project", "financials", "risks", "implementation", "ask"],
+            "focus": "the decision: strategic fit, options, value created (NPV, IRR), risks and the conditions of approval"},
+  "bank": {"label": "Lending bank", "sections": ["summary", "company", "opportunity", "market", "competition", "project", "commercial", "operations", "financials", "risks", "esg", "ask"],
+           "focus": "repayment: cash flow cover (DSCR), break-even, security, sponsors' commitment; attach the bank project proposal"},
+  "investor": {"label": "Equity investors", "sections": ["summary", "company", "opportunity", "market", "competition", "project", "commercial", "financials", "risks", "implementation", "ask"],
+               "focus": "growth and returns: market opportunity, right to win, equity IRR, management, use of funds"}
+ },
+ "tokens": {
+  "project_cost": ["metrics.project_cost", "tk"], "gross_capex": ["metrics.gross_capex", "tk"], "loan": ["metrics.loan", "tk"],
+  "equity": ["metrics.equity", "tk"], "idc": ["metrics.idc", "tk"], "npv": ["metrics.npv", "tk"], "irr": ["metrics.irr", "pct2"],
+  "mirr": ["metrics.mirr", "pct2"], "eq_irr": ["metrics.eq_irr", "pct2"], "eq_npv": ["metrics.eq_npv", "tk"],
+  "payback": ["metrics.payback", "years"], "dscr_min": ["metrics.dscr_min", "x"], "dscr_avg": ["metrics.dscr_avg", "x"],
+  "llcr": ["metrics.llcr", "x"], "bep": ["metrics.bep", "pct1"], "cash_bep": ["metrics.cash_bep", "pct1"], "roi": ["metrics.roi", "pct1"],
+  "pi": ["metrics.pi", "x"], "debt_equity": ["metrics.debt_equity", "x"],
+  "down_npv": ["downside.npv", "tk"], "down_irr": ["downside.irr", "pct2"], "down_dscr_min": ["downside.dscr_min", "x"],
+  "up_npv": ["upside.npv", "tk"], "up_irr": ["upside.irr", "pct2"],
+  "be_price_npv": ["breakeven.price_npv0", "drop"], "be_volume_npv": ["breakeven.volume_npv0", "drop"],
+  "be_capex_npv": ["breakeven.capex_npv0", "rise"], "be_var_npv": ["breakeven.var_npv0", "rise"],
+  "be_price_dscr": ["breakeven.price_dscr1", "drop"], "be_volume_dscr": ["breakeven.volume_dscr1", "drop"],
+  "wacc": ["terms.wacc", "pct1"], "ke": ["terms.ke", "pct1"], "tl_rate": ["terms.tl_rate", "pct2"], "debt_share": ["terms.debt_share", "pct0"],
+  "repay_years": ["terms.repay_years", "int"], "grace": ["terms.grace", "int"], "nc": ["nc", "int"], "N": ["N", "int"],
+  "first_fy": ["first_fy", "int"], "cod_fy": ["cod_fy", "int"], "peak_revenue": ["peak_revenue", "tk"], "peak_ebitda": ["peak_ebitda", "tk"],
+  "year1_revenue": ["year1_revenue", "tk"], "peak_util": ["peak_util", "pct0"], "year1_util": ["year1_util", "pct0"]
+ }
+}

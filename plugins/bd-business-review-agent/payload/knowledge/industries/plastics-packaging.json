@@ -1,0 +1,264 @@
+{
+ "id": "plastics-packaging",
+ "name": "Plastics and packaging",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh plastics and packaging: market, exports, consumption and policy",
+ "question": "How large is Bangladesh's plastics market, how fast is it growing and what rules shape it?",
+ "scope": {
+  "sector": "Plastics and packaging",
+  "definition": "plastic products (HS chapter 39), PET bottles and preforms, packaging",
+  "period": "2005-2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Export Promotion Bureau",
+   "title": "Export statistics FY2024-25 (annual: commodity groups FY2021-FY2025, destinations, targets vs actual)",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-epb/2026/6/ee66f3c3-4c91-403c-853e-9e68158df5a8.pdf",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "The Daily Star",
+   "title": "Plastic industry policy aims to expand domestic market (BPGMEA figures; Plastic Industry Development Policy 2023)",
+   "url": "https://www.thedailystar.net/business/economy/industries/news/plastic-industry-policy-aims-expand-domestic-market-3421461",
+   "date": "2023-09-18",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S2"
+  },
+  {
+   "publisher": "World Bank",
+   "title": "Meeting Bangladesh's plastic challenge through a multisectoral approach",
+   "url": "https://www.worldbank.org/en/news/feature/2021/12/23/meeting-bangladesh-s-plastic-challenge-through-a-multisectoral-approach",
+   "date": "2021-12-23",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S3"
+  },
+  {
+   "publisher": "IEOM Society (BUET / RUET authors)",
+   "title": "PET Recycling in Bangladesh: Current Status and Future Sustainability Prospects (citing BTTC via TBS)",
+   "url": "https://ieomsociety.org/proceedings/bangladesh2024/148.pdf",
+   "date": "2024-12-21",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S4"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Plastic product exports were $284.05 million in FY2024-25, up 16.21% (FY2020-21: $115.28 million).",
+   "subject": "plastic product exports",
+   "value": 284.05,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "EPB: goods exports, million US$, fiscal years July-June."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "The plastic products market is worth around $4 billion according to BPGMEA, 83.4% supplied by local manufacturers (2023).",
+   "subject": "plastic products market",
+   "value": 4.0,
+   "unit": "USD billion",
+   "year": "2023",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "demand",
+   "claim": "Urban per-capita plastic consumption tripled from 3.0 kg in 2005 to 9.0 kg in 2020; Bangladesh consumed about 977,000 tons of plastic in 2020.",
+   "subject": "urban per-capita plastic consumption",
+   "value": 9.0,
+   "unit": "kg",
+   "year": "2020",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "segments",
+   "claim": "Dhaka's per-capita plastic consumption was 22.25 kg (2020).",
+   "subject": "Dhaka per-capita plastic consumption",
+   "value": 22.25,
+   "unit": "kg",
+   "year": "2020",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "value_chain",
+   "claim": "About 100,000 tons of raw material is imported a year to make PET bottles (BTTC, cited by BUET / RUET researchers).",
+   "subject": "PET bottle raw material imports",
+   "value": 100000,
+   "unit": "tons a year",
+   "year": "2021",
+   "sources": [
+    "S4"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "regulation",
+   "claim": "The Plastic Industry Development Policy 2023 targets a $10 billion plastics and packaging market and 15% annual growth by 2028; it offers a 10-year income-tax exemption in plastic parks and backward-linkage industries.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "challenges",
+   "claim": "Only 31% of plastic was recycled in 2020; the national action plan targets 50% recycling by 2025 and a 90% phase-out of targeted single-use plastics by 2026.",
+   "subject": "plastic recycling rate",
+   "value": 31,
+   "unit": "%",
+   "year": "2020",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "opportunities",
+   "claim": "Recycled PET and import substitution: local makers already supply 83% of demand and exports grow about 16% a year.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "prospects",
+   "claim": "Policy targets imply rapid growth to 2028, but these are targets, not forecasts.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [
+  {
+   "incentive": "10-year income-tax exemption in plastic parks and backward-linkage industries",
+   "legal_basis": "Plastic Industry Development Policy 2023 (as reported); implementing SRO not read",
+   "conditions": "location in plastic parks / backward linkage",
+   "value": "10-year tax exemption",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Policy targets imply rapid growth.",
+   "findings": [
+    "F6",
+    "F9"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Low recycling and single-use phase-outs.",
+   "findings": [
+    "F7"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Recycling, import substitution and exports.",
+   "findings": [
+    "F1",
+    "F8"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Company market shares are not published (makers are mostly unlisted SMEs).",
+  "The Plastic Industry Development Policy 2023 and the single-use plastic rules were not read from the official texts.",
+  "Competitive landscape and market share: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "The market is about $4 billion (BPGMEA, 2023), 83% supplied locally; exports are small ($284 million, FY2025) but growing 16% a year.",
+  "Urban consumption per head tripled to 9 kg (2020); recycling is only 31%.",
+  "Policy targets a $10 billion market by 2028 with tax holidays in plastic parks, alongside single-use phase-out targets."
+ ],
+ "source_map": [
+  {
+   "name": "Export Promotion Bureau export statistics",
+   "what": "exports by commodity, destination, targets",
+   "quality": "official",
+   "access": "epb.gov.bd (annual PDF on government object storage)",
+   "used": true
+  },
+  {
+   "name": "BPGMEA",
+   "what": "market size, members, exports",
+   "quality": "association",
+   "access": "bpgmea.org.bd; press",
+   "used": true
+  },
+  {
+   "name": "Ministry of Industries: Plastic Industry Development Policy 2023",
+   "what": "targets, incentives",
+   "quality": "official",
+   "access": "moind.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Department of Environment / World Bank plastic action plan",
+   "what": "single-use bans, recycling targets",
+   "quality": "official",
+   "access": "doe.gov.bd; worldbank.org",
+   "used": true
+  },
+  {
+   "name": "BTTC sector studies",
+   "what": "raw material imports, tariffs",
+   "quality": "official",
+   "access": "bttc.gov.bd",
+   "used": false
+  },
+  {
+   "name": "NBR customs tariff, ITA 2023",
+   "what": "duties on inputs, tax holidays, export tax rates",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  }
+ ]
+}

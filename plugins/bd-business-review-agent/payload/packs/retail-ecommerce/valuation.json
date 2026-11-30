@@ -1,0 +1,34 @@
+{
+  "pack": "retail-ecommerce",
+  "version": "1.0",
+  "owner_module": "Value",
+  "methods": {
+    "dcf": {"label": "Discounted cash flow (FCFF, mid-year)", "default_weight": 0.4,
+            "note": "Short explicit horizon (plan years only), so the terminal value dominates. Disclose its share of value."},
+    "ccf": {"label": "Capitalized cash flow (maintainable EBITDA, tax-depreciation shields)", "default_weight": 0.4,
+            "note": "Common in private-company valuation practice (IVS income approach). Maintainable EBITDA defaults to the average of the plan years (Base)."},
+    "market": {"label": "Market approach: EV / EBITDA of comparables", "default_weight": 0.2,
+               "note": "Only with firm-supplied comparables, each cited. Without them the method is excluded and its weight redistributed."}
+  },
+  "scorecard": [
+    {"id": "S1", "type": "must",   "test": "base_covenant_ok",          "text": "Base: DSCR covenant met at every test date",
+     "fix": "Reduce debt service, improve EBITDA, or renegotiate the covenant before relying on the plan"},
+    {"id": "S2", "type": "must",   "test": "base_no_funding_gap",       "text": "Base: cash never below the minimum with the revolver fully drawn",
+     "fix": "Increase the committed facility, defer expansion capex, or reduce the seasonal inventory build"},
+    {"id": "S3", "type": "must",   "test": "positive_equity",           "text": "Indicated enterprise value exceeds net debt",
+     "fix": "The business does not support its debt at the indicated value; restructuring advice needed"},
+    {"id": "S4", "type": "should", "test": "base_revolver_headroom",    "param": 0.85, "text": "Base: peak revolver at or below 85% of the limit",
+     "fix": "Seek a larger facility or a seasonal over-advance; agree headroom with the lender"},
+    {"id": "S5", "type": "should", "test": "downside_survives",         "text": "Downside: covenant met and no funding gap",
+     "fix": "Prepare a contingency plan (cost actions, deferral of expansion) and discuss covenant waivers in advance"},
+    {"id": "S6", "type": "should", "test": "no_material_placeholders",  "text": "No material assumption rests on a placeholder",
+     "fix": "Replace placeholder assumptions with client data or cited benchmarks, then re-run Plan"},
+    {"id": "S7", "type": "should", "test": "terminal_share_reasonable", "param": 0.85, "text": "Terminal value is at most 85% of the DCF value",
+     "fix": "Extend the explicit forecast horizon or give the DCF less weight"}
+  ],
+  "verdicts": {
+    "GO": "All criteria met.",
+    "GO WITH CONDITIONS": "All must-criteria met; one or more should-criteria not met (see conditions).",
+    "NO-GO AS STRUCTURED": "At least one must-criterion not met. The plan is not supportable as currently structured; the fixes listed would need to be made and the plan re-run."
+  }
+}

@@ -1,0 +1,232 @@
+{
+ "id": "restaurants",
+ "name": "Restaurants and food service",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh restaurants and food service: size, taxes and operating rules",
+ "question": "How large is Bangladesh's restaurant sector, how is it taxed and what makes it hard to operate?",
+ "scope": {
+  "sector": "Accommodation and food service activities; restaurants",
+  "definition": "BBS accommodation and food service value added; restaurant taxation and licensing",
+  "geography": "Bangladesh",
+  "period": "FY2021-2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "The Business Standard",
+   "title": "Restaurant owners seek lower taxes, gas connections and end to bureaucratic harassment (BROA press conference)",
+   "url": "https://www.tbsnews.net/bangladesh/restaurant-owners-seek-lower-taxes-gas-connections-and-end-bureaucratic-harassment",
+   "date": "2026-05-10",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S2"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Accommodation and food service activities were 1.10% of GDP in FY2024-25.",
+   "subject": "accommodation and food share of GDP",
+   "value": 1.1,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "The sector grew 5.69% in FY2024-25, steady at 5.6-5.8% for three years - faster than GDP.",
+   "subject": "accommodation and food growth",
+   "value": 5.69,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F3",
+   "dimension": "regulation",
+   "claim": "VAT on restaurants was cut from 15% to 5%; restaurants still face a 10% supplementary duty, source tax and other levies, while catering is charged 15% VAT (BROA, May 2026).",
+   "subject": "restaurant VAT rate",
+   "value": 5,
+   "unit": "%",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "share",
+   "claim": "About 80% of restaurants are not registered for tax, according to the Bangladesh Restaurant Owners Association.",
+   "subject": "unregistered share of restaurants",
+   "value": 80,
+   "unit": "%",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "challenges",
+   "claim": "Opening a restaurant needs 10-12 approvals (RAJUK, fire service, Department of Environment and others) and can take up to six months.",
+   "subject": "approvals to open a restaurant",
+   "value": 11,
+   "unit": "approvals",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "challenges",
+   "claim": "New pipeline gas connections are suspended and LPG is short, raising cooking-energy costs.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "opportunities",
+   "claim": "A largely informal market growing faster than GDP favours organised chains and delivery platforms that can meet licensing and VAT rules.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "prospects",
+   "claim": "Steady growth of about 5.7% a year in national accounts.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "incentives": [],
+ "regulations": [
+  {
+   "instrument": "VAT and Supplementary Duty Act 2012 (restaurant VAT 5%; supplementary duty 10%)",
+   "issuer": "NBR",
+   "date": "2026 as reported",
+   "effect": "restaurant VAT 5%, catering 15%",
+   "applies_to": "restaurants, catering",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "prospects": [
+  {
+   "text": "Steady growth.",
+   "findings": [
+    "F2",
+    "F8"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Many approvals, gas shortages and taxes beyond VAT.",
+   "findings": [
+    "F3",
+    "F5",
+    "F6"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Formal chains and delivery in an informal market.",
+   "findings": [
+    "F4",
+    "F7"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Number of restaurants and employment: no official count found (BBS Economic Census not read).",
+  "Segments (street food, casual dining, quick-service chains, hotels, delivery) are not measured in the sources read.",
+  "Market share of chains and delivery platforms (Foodpanda, Pathao Food) not published.",
+  "Value chain (food input costs, rent) and demand drivers beyond growth were not researched.",
+  "The VAT rate and supplementary duty were not read from the NBR schedule (press report of the owners' association).",
+  "Incentives: none apply to restaurants as far as found; the owners' association seeks a uniform 5% VAT for catering."
+ ],
+ "summary": [
+  "Accommodation and food service is 1.1% of GDP and grows about 5.7% a year.",
+  "Restaurants pay 5% VAT plus a 10% supplementary duty; about 80% are unregistered and opening one needs 10-12 approvals.",
+  "Gas connections are suspended, raising energy costs."
+ ],
+ "source_map": [
+  {
+   "name": "BBS national accounts and Economic Census 2024",
+   "what": "value added; number of food-service establishments and workers",
+   "quality": "official",
+   "access": "bbs.gov.bd",
+   "used": false
+  },
+  {
+   "name": "NBR VAT schedules",
+   "what": "VAT and supplementary duty on restaurants",
+   "quality": "official",
+   "access": "nbr.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Restaurant Owners Association",
+   "what": "sector estimates, demands",
+   "quality": "association",
+   "access": "press conferences reported by TBS, Dhaka Tribune",
+   "used": true
+  },
+  {
+   "name": "BSTI / Bangladesh Food Safety Authority",
+   "what": "food safety licensing and inspections",
+   "quality": "official",
+   "access": "bfsa.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Delivery platforms' disclosures",
+   "what": "order volumes (rarely published)",
+   "quality": "secondary",
+   "access": "press",
+   "used": false
+  }
+ ]
+}

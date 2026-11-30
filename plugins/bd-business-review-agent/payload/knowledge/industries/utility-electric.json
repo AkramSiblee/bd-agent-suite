@@ -1,0 +1,391 @@
+{
+ "id": "utility-electric",
+ "name": "Electricity generation and distribution",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh electricity: capacity, ownership, demand, costs and rules",
+ "question": "How much generating capacity does Bangladesh have, who owns it, how much is used, and what drives costs and policy?",
+ "scope": {
+  "sector": "Electricity",
+  "definition": "grid generation capacity, imports, captive and off-grid; demand; fuel and finance",
+  "geography": "Bangladesh",
+  "period": "2024-2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Bangladesh Power Development Board",
+   "title": "Key statistics: present installed generation capacity as on 31 October 2026; maximum demand served",
+   "url": "https://bpdb.gov.bd/pages/static-pages/6922db6e933eb65569e0a1bc",
+   "date": "2026-11-18",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "Centre for Policy Dialogue",
+   "title": "Currents of Change: Quarterly Brief of the Power & Energy Sector of Bangladesh, Vol. 3 No. 3 (January-March 2026)",
+   "url": "https://cpd.org.bd/resources/2026/04/Currents-of-Change-Quarterly-Brief-of-Power-Energy_v3b3.pdf",
+   "date": "2026-04",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S2"
+  },
+  {
+   "publisher": "Centre for Policy Dialogue",
+   "title": "Renewable Energy in the National Budget 2026-27: Overshadowed by Fossil Fuels? (presentation; data from SREDA, NBR tariff, government decisions)",
+   "url": "https://cpd.org.bd/resources/2026/05/PPT_Renewable-Energy-in-the-National-Budget-2026-27.pdf",
+   "date": "2026-05",
+   "accessed": "2026-11-23",
+   "quality": "research",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Grid installed generation capacity was 29,143 MW on 31 October 2026 (136 plants).",
+   "subject": "grid installed capacity",
+   "value": 29143,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Including captive power (2,800 MW), off-grid renewables (865 MW) and off-grid HFO (7 MW), total capacity was 32,815 MW.",
+   "subject": "total installed capacity incl. captive and off-grid",
+   "value": 32815,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "Maximum demand served was 17,201 MW on 20 May 2026, about 59% of grid capacity (firm's arithmetic).",
+   "subject": "maximum demand served",
+   "value": 17201,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "share",
+   "claim": "By ownership of grid capacity: public sector 42% (12,302 MW), private 36% (10,423 MW, of which IPPs 10,152 MW in 64 plants), joint ventures 13% (3,722 MW), imports 9% (2,696 MW).",
+   "subject": "private share of grid capacity",
+   "value": 36,
+   "unit": "%",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "segments",
+   "claim": "Imports of 2,696 MW: Adani's Jharkhand plant 1,496 MW, Bheramara HVDC 1,000 MW, Tripura 160 MW, Nepal 40 MW.",
+   "subject": "power imports capacity",
+   "value": 2696,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "share",
+   "claim": "The three joint-venture coal plants (Payra 1,244 MW, Rampal 1,234 MW, Rampal-Norinco RNPL 1,244 MW) make up 3,722 MW.",
+   "subject": "joint-venture capacity",
+   "value": 3722,
+   "unit": "MW",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "challenges",
+   "claim": "The government cleared more than Tk 20,000 crore of arrears owed to IPPs in January-March 2026 to avoid generation disruption.",
+   "subject": "IPP arrears cleared",
+   "value": 20000,
+   "unit": "Tk crore",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "value_chain",
+   "claim": "LNG imports cost Tk 42,000 crore for 114 cargoes in FY2024-25; the FY2025-26 estimate was Tk 60,582 crore, and Tk 97,000 crore was said to be needed after the Middle East crisis.",
+   "subject": "LNG import cost",
+   "value": 42000,
+   "unit": "Tk crore",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "value_chain",
+   "claim": "Gas supply ran at 2,550-2,680 mmcfd with LNG 32-36% in early 2026; LNG's share fell to 28-33% after mid-March 2026 as cargoes were disrupted.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "prospects",
+   "claim": "The 25-year power and energy master plan (EPSMP-2026) projects peak demand of 40,836 MW in 2040 and 59,351 MW in 2050; CPD warns this risks more excess capacity.",
+   "subject": "projected peak demand 2040",
+   "value": 40836,
+   "unit": "MW",
+   "year": "2040",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "regulation",
+   "claim": "The Merchant Power Policy 2025 allows corporate PPAs and direct sales, replacing capacity payments with energy-based payments and wheeling charges.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "regulation",
+   "claim": "Power projects are now procured under the Public Procurement Act 2006 and Rules 2008 after the repeal of the Special Provisions Act; 12 solar plants (918 MW) were awarded by competitive bidding below Tk 10/kWh.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "demand",
+   "claim": "A 20% tariff rebate was introduced for marginal agricultural and livestock producers in early 2026.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F14",
+   "dimension": "opportunities",
+   "claim": "Excess capacity and costly imported fuel make efficiency, cheaper renewables and transmission the main openings; the government targets 20% renewables by 2030 and 30% by 2040.",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Grid generation capacity by ownership, 31 October 2026",
+   "metric": "capacity",
+   "year": "2026",
+   "unit": "MW",
+   "rows": [
+    {
+     "company": "Public sector (BPDB, APSCL, EGCB, NWPGCL, RPCL, CPGCBL, B-R Power)",
+     "value": 12302,
+     "share": 0.42,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Private (IPPs, SIPPs, rental)",
+     "value": 10423,
+     "share": 0.36,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Joint ventures (Payra, Rampal, RNPL)",
+     "value": 3722,
+     "share": 0.13,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Imports (India, Nepal)",
+     "value": 2696,
+     "share": 0.09,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "total": 29143,
+   "total_sources": [
+    "S1"
+   ]
+  }
+ ],
+ "regulations": [
+  {
+   "instrument": "Power and Energy Sector Master Plan (EPSMP-2026)",
+   "issuer": "Interim government",
+   "date": "2026",
+   "effect": "25-year roadmap: less import dependence, domestic gas exploration, renewables; demand projections",
+   "applies_to": "power and energy sector",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "instrument": "Merchant Power Policy 2025",
+   "issuer": "Power Division",
+   "date": "2025",
+   "effect": "corporate PPAs, energy-based payments instead of capacity payments, wheeling charges",
+   "applies_to": "new private generators",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "instrument": "Repeal of the Quick Enhancement of Electricity and Energy Supply (Special Provisions) Act; Public Procurement Act 2006",
+   "issuer": "Government",
+   "date": "2024-2025",
+   "effect": "power projects tendered competitively, not by direct negotiation",
+   "applies_to": "new generation projects",
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Demand growth is planned for, but the master plan's projections may overstate it.",
+   "findings": [
+    "F10"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Peak demand uses about 59% of grid capacity; capacity payments and IPP arrears strain BPDB.",
+   "findings": [
+    "F3",
+    "F7"
+   ]
+  },
+  {
+   "text": "Dependence on costly imported LNG and fuel exposed by the 2026 Middle East crisis.",
+   "findings": [
+    "F8",
+    "F9"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Competitive procurement, merchant power and renewables targets open room for cheaper private generation.",
+   "findings": [
+    "F11",
+    "F12",
+    "F14"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Capacity by fuel type, generation (GWh), system loss and tariffs were not on the BPDB page read; the BPDB annual report and BERC tariff orders were not read.",
+  "Capacity-payment amounts and IPP tax exemptions (incentives) were not read from a primary source.",
+  "Bulk and retail tariff levels (BERC orders) not read."
+ ],
+ "summary": [
+  "Grid capacity is 29,143 MW (32,815 MW with captive and off-grid), but peak demand reached only 17,201 MW: roughly 41% headroom even at the peak.",
+  "Private IPPs own 36% of grid capacity, public companies 42%, joint-venture coal plants 13% and imports 9% (Adani alone 1,496 MW).",
+  "Fuel imports are the pressure point: LNG cost Tk 42,000 crore in FY2025 and the 2026 Middle East crisis cut LNG supply.",
+  "Policy has turned to competitive procurement, merchant power without capacity payments, and renewables (20% by 2030)."
+ ],
+ "source_map": [
+  {
+   "name": "BPDB key statistics and annual report",
+   "what": "installed capacity by owner and fuel, generation, demand, system loss, consumers",
+   "quality": "official",
+   "access": "bpdb.gov.bd (Bangla page with English tables); annual report PDF",
+   "used": true
+  },
+  {
+   "name": "Power Cell / Power Division",
+   "what": "policies (Merchant Power Policy, master plan), monthly reports",
+   "quality": "official",
+   "access": "powerdivision.gov.bd, powercell.gov.bd",
+   "used": false
+  },
+  {
+   "name": "BERC",
+   "what": "bulk and retail tariff orders, licensing",
+   "quality": "official",
+   "access": "berc.org.bd",
+   "used": false
+  },
+  {
+   "name": "PGCB (listed) and listed generators' annual reports",
+   "what": "transmission, company capacity, PPAs: PGCB, Summit Power, United Power, Doreen, Baraka",
+   "quality": "filing",
+   "access": "DSE and company websites",
+   "used": false
+  },
+  {
+   "name": "CPD 'Currents of Change' quarterly briefs and IEEFA",
+   "what": "sector analysis, fuel costs, arrears, policy changes",
+   "quality": "research",
+   "access": "cpd.org.bd PDFs (download directly); IEEFA blocks automated fetch",
+   "used": true
+  },
+  {
+   "name": "Bangladesh Bank / Finance Division",
+   "what": "power subsidy, budget allocations",
+   "quality": "official",
+   "access": "mof.gov.bd budget documents",
+   "used": false
+  }
+ ]
+}

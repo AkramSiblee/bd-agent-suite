@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "description": "Bangladesh rules on how payments are made, used by scripts/treasury/controls.py. Read from English reproductions of the statutes (NBR English versions published under SRO No. 404-Law/2025 of 8 Oct 2025 for the Income Tax Act 2023, as updated to the Finance Act 2024, and SRO No. 440-Law/2025/326-Mushak of 5 Nov 2025 for the VAT Act 2012, as updated to the Finance Ordinance 2025). Source quality: secondary until checked against the Gazette / NBR text; check for Finance Act 2026 changes.",
+    "verified_on": "2026-11-22",
+    "source_quality": "secondary",
+    "sources": {
+      "ITA2023-S55": "Income Tax Act 2023, section 55 (deduction not admissible in certain cases), as reproduced at https://www.taxvatpoint.com/income-tax-act-2023-section-55/",
+      "VAT2012-S46": "VAT and Supplementary Duty Act 2012, section 46(1)(a) as substituted by the Finance Act 2022, as reproduced at https://www.taxvatpoint.com/vat-act-2012-english-section-46/"
+    }
+  },
+  "bank_channel_modes": ["bank transfer", "beftn", "rtgs", "npsb", "account payee cheque", "pay order", "mfs"],
+  "_bank_channel_note": "Income tax section 55 says 'bank transfer'; account-payee cheques and pay orders settle through the banking channel and are treated here as bank transfer (confirm with the tax specialist). Mobile banking (MFS) counts for VAT section 46 explicitly; for income tax it is treated as a bank channel here -- flagged for review.",
+  "income_tax": [
+    {"clause": "55(k)", "category": "salary", "threshold": 0, "source": "ITA2023-S55",
+     "text": "any payment made under the head income from employment by any means other than bank transfer"},
+    {"clause": "55(l)", "category": "rent", "threshold": 0, "source": "ITA2023-S55",
+     "text": "any payment made under the head income from rent by any means other than bank transfer"},
+    {"clause": "55(m)", "category": "raw material", "threshold": 500000, "source": "ITA2023-S55",
+     "text": "any sum exceeding Taka 5 lakh on account of purchase of raw materials, if paid by any means other than bank transfer"},
+    {"clause": "55(n)", "category": "other", "threshold": 50000, "source": "ITA2023-S55",
+     "text": "any sum exceeding Taka 50 thousand (except clauses (k), (l) and (m)), if paid by any means other than bank transfer"}
+  ],
+  "_income_tax_consequence": "Not admissible as a deduction from business income: tax at the corporate rate on the amount (KPMG's handbook: such amounts are treated as special business income taxed at the regular rate).",
+  "vat_input_credit": {"threshold": 100000, "source": "VAT2012-S46",
+    "text": "no input tax credit where the value of a taxable supply exceeds Taka 1,00,000 and the full consideration is paid other than through a banking or mobile banking channel (except buy-sale of inputs between registered supplier and recipient under the same ownership)"}
+}

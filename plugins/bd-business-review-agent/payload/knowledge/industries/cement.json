@@ -1,0 +1,587 @@
+{
+ "id": "cement",
+ "name": "Cement",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh cement industry: market, competition, prospects and rules",
+ "question": "How large and how concentrated is Bangladesh's cement market, who leads it, where is it heading, and which rules and costs shape it?",
+ "scope": {
+  "sector": "Cement (grey cement, all types)",
+  "definition": "domestic sales and exports of cement by manufacturers in Bangladesh; clinker as the main imported input",
+  "geography": "Bangladesh",
+  "period": "2014-2026",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "The Daily Star",
+   "title": "Bangladesh's cement producers reject US 'overcapacity' claims (figures attributed to the Bangladesh Cement Manufacturers Association; quotes from BCMA, Fresh, LafargeHolcim and Akij executives)",
+   "url": "https://www.thedailystar.net/business/economy/news/bangladeshs-cement-producers-reject-us-overcapacity-claims-4130441",
+   "date": "2026-03-17",
+   "accessed": "2026-11-23",
+   "quality": "press"
+  },
+  {
+   "id": "S2",
+   "publisher": "Crown Cement PLC",
+   "title": "Annual Report 2024-2025 (directors' report: industry outlook, market share, sales volume; notes 26.4 and 43)",
+   "url": "https://crowncement.com/wp-content/uploads/2025/12/Annual-Report-2024-25.pdf",
+   "date": "2025-12",
+   "accessed": "2026-11-23",
+   "quality": "filing"
+  },
+  {
+   "id": "S3",
+   "publisher": "EBL Securities Ltd",
+   "title": "Bangladesh Cement Industry Overview: A Look into the Concurrent Scenario (equity research sector update)",
+   "url": "https://research.eblsecurities.com/Content/EBSLAdmin/images/ResearchFeature/03bb628a-bad9-42f2-9daa-39bd3006392924042023094557.pdf",
+   "date": "2023-04",
+   "accessed": "2026-11-23",
+   "quality": "research"
+  },
+  {
+   "id": "S4",
+   "publisher": "National Board of Revenue",
+   "title": "Income Tax Act 2023, authentic English text (SRO 404, Gazette 16 Oct 2025), ss.120 and 163",
+   "url": "https://nbr.gov.bd/uploads/acts/Income_tax_act_2023.pdf",
+   "date": "2025-10-16",
+   "accessed": "2026-11-23",
+   "quality": "official"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Domestic cement demand was 39.75 million tonnes in 2025, up 5.55% on the previous year (BCMA).",
+   "subject": "domestic demand",
+   "value": 39.75,
+   "unit": "million tonnes",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "note": "Association figure as reported by the press; the article attributes the capacity sentence to BCMA and gives demand in the next sentence.",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Consumption was about 38 million tonnes in 2024, nearly double the roughly 20 million tonnes of 2014.",
+   "subject": "domestic demand",
+   "value": 38,
+   "unit": "million tonnes",
+   "year": "2024",
+   "sources": [
+    "S2",
+    "S1"
+   ],
+   "confidence": "high",
+   "note": "Crown's directors' report gives 38 Mt for 2024; BCMA's 2025 figure and growth rate imply 37.7 Mt for 2024 (firm's arithmetic): within 1%.",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "Installed capacity is about 86 million tonnes a year across 41 plants (BCMA, 2026).",
+   "subject": "installed capacity",
+   "value": 86.02,
+   "unit": "million tonnes a year",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "note": "Crown's report puts it at about 84 Mt across around 28 manufacturers (plants vs companies).",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "size",
+   "claim": "Capacity of about 84 million tonnes a year is more than double domestic demand.",
+   "subject": "installed capacity",
+   "value": 84,
+   "unit": "million tonnes a year",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "size",
+   "claim": "Capacity was about 58 million tonnes in 2022 against demand of 33 million tonnes.",
+   "subject": "installed capacity",
+   "value": 58,
+   "unit": "million tonnes a year",
+   "year": "2022",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "size",
+   "claim": "The industry used about 46% of its capacity in 2025 (39.75 Mt demand over 86.02 Mt capacity, firm's arithmetic).",
+   "subject": "capacity utilisation",
+   "value": 46,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "demand",
+   "claim": "Industry leaders put long-run demand growth at about 8-10% a year.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "note": "Quotes from the BCMA president (8-10%) and Fresh Cement (about 8%).",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "size",
+   "claim": "Per-capita cement consumption is about 210 kg, far below India and China.",
+   "subject": "per-capita consumption",
+   "value": 210,
+   "unit": "kg per person",
+   "year": "2025",
+   "sources": [
+    "S2",
+    "S1"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "segments",
+   "claim": "Exports are small: Crown, the leading exporter, shipped 85,001 tonnes in FY2024-25, and the industry's exports fell by more than 20% that year; 60-80% of exports go to north-eastern India.",
+   "subject": "Crown exports",
+   "value": 85001,
+   "unit": "tonnes",
+   "year": "FY2025",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "share",
+   "claim": "Crown Cement estimates its own market share at 10.90% in FY2024-25, up from 9.27% a year earlier and 7.01% in FY2020-21.",
+   "subject": "Crown market share",
+   "value": 10.9,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "note": "Company estimate; sales 4.08 Mt, capacity 5.74 Mt, utilisation 71%.",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "share",
+   "claim": "Crown's share was about 8.2-8.3% around 2022-23: 8.26% (EBL Securities, 2022) and 8.20% (Crown, FY2022-23).",
+   "subject": "Crown market share",
+   "value": 8.26,
+   "unit": "%",
+   "year": "2022",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "share",
+   "claim": "The market is moderately concentrated: in 2022 the top five brands held about half the market and local companies over 80%.",
+   "subject": "top-5 brand share",
+   "value": 50.1,
+   "unit": "%",
+   "year": "2022",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "share",
+   "claim": "The three multinationals (LafargeHolcim, Heidelberg Materials, INSEE) account for around a quarter of production.",
+   "subject": "multinationals' share of production",
+   "value": 25,
+   "unit": "%",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "note": "Quote from Akij Resource's chief executive; the article separately says multinationals hold 20-25% of capacity.",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F14",
+   "dimension": "value_chain",
+   "claim": "The industry imports almost all its raw materials; about 90% of clinker is imported.",
+   "subject": "clinker import share",
+   "value": 90,
+   "unit": "%",
+   "year": "2022",
+   "sources": [
+    "S3",
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F15",
+   "dimension": "value_chain",
+   "claim": "Customs duty on clinker changed from Tk 700 a tonne to 15% of value, raising costs.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F16",
+   "dimension": "demand",
+   "claim": "Demand tracks GDP and public infrastructure spending; FY2024-25 sales were held back by delayed public projects.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F17",
+   "dimension": "prospects",
+   "claim": "A gradual recovery is expected as macroeconomic stability returns and infrastructure spending resumes, with consolidation, backward integration into clinker and blended cements shaping the next phase.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F18",
+   "dimension": "prospects",
+   "claim": "If demand grows about 8% a year, today's capacity would be fully used in eight to nine years.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F19",
+   "dimension": "challenges",
+   "claim": "Overcapacity drives price competition and margin compression; Crown's profit after tax fell 33% in FY2024-25 although its volume rose 17%.",
+   "subject": "Crown profit after tax change",
+   "value": -33,
+   "unit": "% change in Crown profit after tax",
+   "year": "FY2025",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F20",
+   "dimension": "challenges",
+   "claim": "Energy and transport costs rose sharply: industrial gas tariffs up about 150% in January 2023 and transport costs up about 20% in 2022.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F21",
+   "dimension": "opportunities",
+   "claim": "Low per-capita consumption leaves long-run room for growth as urbanisation and infrastructure continue.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F22",
+   "dimension": "opportunities",
+   "claim": "Proximity to north-eastern India gives an export opening, though price competition there has intensified.",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "confidence": "high",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F23",
+   "dimension": "regulation",
+   "claim": "For cement makers, advance income tax collected on imports (including clinker) is minimum tax: the general exception for industrial importers in s.163(3)(b) excludes cement.",
+   "sources": [
+    "S4"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Brand shares of the cement market, 2022 (EBL Securities)",
+   "metric": "sales",
+   "year": "2022",
+   "unit": "share of market",
+   "rows": [
+    {
+     "company": "Shah Cement",
+     "share": 0.13,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Bashundhara (King Brand)",
+     "share": 0.12,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Fresh (Meghna Group)",
+     "share": 0.0862,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Crown",
+     "share": 0.0826,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Seven Rings",
+     "share": 0.0821,
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "company": "Others (remainder, firm's arithmetic)",
+     "share": 0.4991,
+     "sources": [
+      "S3"
+     ]
+    }
+   ]
+  }
+ ],
+ "regulations": [
+  {
+   "instrument": "Income Tax Act 2023, s.120 and s.163(3)(b)",
+   "issuer": "Government / NBR",
+   "date": "2023 (as amended to 2024)",
+   "effect": "Advance income tax collected on imports (rate prescribed, up to 20% of value) is minimum tax for cement manufacturers: it cannot be refunded or adjusted against a lower final tax.",
+   "applies_to": "cement manufacturers importing clinker and other inputs",
+   "sources": [
+    "S4"
+   ]
+  },
+  {
+   "instrument": "Customs duty on clinker (Finance Ordinance 2025 tariff)",
+   "issuer": "Government / NBR",
+   "date": "FY2025-26",
+   "effect": "Duty changed from Tk 700 a tonne to 15% ad valorem.",
+   "applies_to": "clinker imports",
+   "sources": [
+    "S2"
+   ]
+  }
+ ],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Gradual recovery with consolidation and backward integration into clinker.",
+   "findings": [
+    "F17"
+   ]
+  },
+  {
+   "text": "Capacity absorbed in eight to nine years if demand grows about 8% a year: an industry view, not a forecast.",
+   "findings": [
+    "F18",
+    "F7"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Overcapacity (about 46% utilisation) and price competition squeeze margins.",
+   "findings": [
+    "F6",
+    "F19"
+   ]
+  },
+  {
+   "text": "Dependence on imported clinker, a heavier duty and minimum-tax treatment of import tax raise costs.",
+   "findings": [
+    "F14",
+    "F15",
+    "F23"
+   ]
+  },
+  {
+   "text": "Energy and freight costs.",
+   "findings": [
+    "F20"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Long-run per-capita growth from a low base.",
+   "findings": [
+    "F8",
+    "F21"
+   ]
+  },
+  {
+   "text": "Exports to north-eastern India.",
+   "findings": [
+    "F22",
+    "F9"
+   ]
+  },
+  {
+   "text": "Backward integration into clinker and blended or specialty cements.",
+   "findings": [
+    "F17"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Industry growth in FY2024-25 / 2025",
+   "detail": "Crown's directors' report says FY2024-25 sales volumes declined, yet also that the domestic industry grew 2.57%; BCMA puts calendar-2025 demand growth at 5.55%. Different periods (July-June vs calendar year) and possibly different measures (sales vs demand).",
+   "findings": [
+    "F1",
+    "F16"
+   ]
+  },
+  {
+   "topic": "Installed capacity",
+   "detail": "BCMA: 86.02 Mt across 41 plants (2026); Crown: about 84 Mt across around 28 manufacturers (FY2025). The counts differ because one counts plants and the other companies.",
+   "findings": [
+    "F3",
+    "F4"
+   ]
+  }
+ ],
+ "gaps": [
+  "Current market shares for all major players: the leaders by volume (Shah, Bashundhara, Fresh, Seven Rings) are not listed and publish no volumes; the latest verifiable all-player split is EBL Securities' 2022 figure. Volumes from the listed companies (LafargeHolcim, Heidelberg, Premier, Confidence) were not obtained in this run.",
+  "Incentives: no tax holiday, export cash incentive or other incentive specific to cement was found in a legal text; BCMA is lobbying for incentives for domestic clinker production.",
+  "The advance income tax rate on clinker imports is set in the rules (not the Act) and was not read.",
+  "BBS production statistics, EPB export figures and BCMA's own publications were not read directly.",
+  "The environmental category of cement and clinker plants under the Environment Conservation Rules 2023 was not verified."
+ ],
+ "summary": [
+  "Demand is about 38-40 million tonnes a year and has roughly doubled in a decade, but capacity (84-86 Mt) is more than twice demand, so the industry runs at under half its capacity.",
+  "Competition is fierce and margins thin: Crown grew volume 17% in FY2024-25 while its profit fell a third.",
+  "The market is moderately concentrated: the top five brands held about half of it in 2022 (Shah and Bashundhara lead); current shares are not public for the unlisted leaders.",
+  "Crown, the largest listed producer, puts its own share at 10.9% (FY2024-25), up from 7.0% four years earlier.",
+  "Costs depend on imported clinker (about 90% imported); the duty moved to 15% of value and import tax is minimum tax for cement makers.",
+  "Per-capita use (about 210 kg) is low by regional standards, so long-run growth is credible, but near-term recovery depends on public infrastructure spending."
+ ],
+ "source_map": [
+  {
+   "name": "Bangladesh Cement Manufacturers Association (BCMA)",
+   "what": "industry capacity, demand / sales, number of plants; lobbying positions",
+   "quality": "association",
+   "access": "figures mostly via press (Daily Star, TBS, FE); no public statistics portal found",
+   "used": true
+  },
+  {
+   "name": "Listed producers' annual reports (DSE / CSE)",
+   "what": "sales volume, capacity, utilisation, own market-share estimate, industry outlook: Crown Cement, LafargeHolcim Bangladesh, Heidelberg Materials Bangladesh, Premier Cement, Confidence Cement, Meghna Cement, Aramit Cement",
+   "quality": "filing",
+   "access": "company websites (investor relations) and dsebd.org; PDFs readable with pdfplumber",
+   "used": true
+  },
+  {
+   "name": "Brokerage / rating sector reports",
+   "what": "brand shares, capacity tables, cost drivers (EBL Securities, IDLC, LankaBangla; CRISL / ECRL sector notes)",
+   "quality": "research",
+   "access": "PDFs on broker sites; some served as HTML pages",
+   "used": true
+  },
+  {
+   "name": "NBR customs tariff and Finance Acts",
+   "what": "duty on clinker (HS 2523.10), limestone, slag, gypsum; advance income tax on imports",
+   "quality": "official",
+   "access": "nbr.gov.bd (customs tariff), bdlaws.minlaw.gov.bd (Acts), dpp.gov.bd (gazette)",
+   "used": false
+  },
+  {
+   "name": "Income Tax Act 2023 (NBR authentic English text)",
+   "what": "s.120 advance tax on imports; s.163(3)(b) minimum-tax treatment for cement",
+   "quality": "official",
+   "access": "nbr.gov.bd/uploads/acts/Income_tax_act_2023.pdf",
+   "used": true
+  },
+  {
+   "name": "Bangladesh Bureau of Statistics",
+   "what": "cement production in the Statistical Yearbook / quantum index of industrial production",
+   "quality": "official",
+   "access": "bbs.gov.bd (PDF yearbooks)",
+   "used": false
+  },
+  {
+   "name": "Export Promotion Bureau",
+   "what": "cement exports (HS 2523.29) by destination",
+   "quality": "official",
+   "access": "epb.gov.bd export statistics",
+   "used": false
+  },
+  {
+   "name": "BSTI",
+   "what": "mandatory cement standards (BDS EN 197-1) and certification",
+   "quality": "official",
+   "access": "bsti.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Department of Environment",
+   "what": "ECR 2023 category and clearance for cement / clinker plants",
+   "quality": "official",
+   "access": "doe.gov.bd; Enforcement Guidelines 2023",
+   "used": false
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "telecom",
+ "name": "Telecommunications",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh telecoms: subscribers, operators and internet",
+ "question": "How many mobile and internet subscribers does Bangladesh have and how is the market shared?",
+ "scope": {
+  "sector": "Telecommunications",
+  "definition": "mobile operators, mobile and fixed internet (BTRC data)",
+  "period": "2025-2026",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "The Financial Express",
+   "title": "Internet subscriber growth outpaces mobile connections in H1 (BTRC data, end-June 2026)",
+   "url": "https://thefinancialexpress.com.bd/trade/internet-subscriber-growth-outpaces-mobile-connections-in-h1",
+   "date": "2026-08-03",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S1"
+  },
+  {
+   "publisher": "AMTOB (Association of Mobile Telecom Operators of Bangladesh)",
+   "title": "Industry statistics: subscribers by operator, end-July 2026 (source: BTRC)",
+   "url": "https://www.amtob.org.bd/home/industrystatics",
+   "date": "2026-07",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S2"
+  },
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Active mobile subscribers were 189.83 million at end-June 2026 (BTRC).",
+   "subject": "mobile subscribers",
+   "value": 189.83,
+   "unit": "million",
+   "year": "2026",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "share",
+   "claim": "Grameenphone had 86.59 million subscribers (about 45.6%), Robi 58.57 million (30.9%), Banglalink 37.86 million (19.9%) and state-owned Teletalk 6.80 million (3.6%) at end-June 2026 (firm's arithmetic for shares).",
+   "subject": "Grameenphone subscriber share",
+   "value": 45.6,
+   "unit": "%",
+   "year": "2026",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "Internet subscribers were 135.94 million (June 2026): 120.84 million mobile internet and 15.10 million ISP / PSTN broadband.",
+   "subject": "internet subscribers",
+   "value": 135.94,
+   "unit": "million",
+   "year": "2026",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "demand",
+   "claim": "In January-June 2026 internet subscriptions grew 5.4% (+6.95 million) and mobile 2.2% (+4.03 million); Grameenphone took more than half of mobile net additions.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "challenges",
+   "claim": "The mobile market was largely flat in 2025 and internet subscriptions fell sharply in late 2024 and much of 2025.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "segments",
+   "claim": "Fixed broadband (ISP / PSTN) is about 11% of internet subscriptions; mobile data dominates.",
+   "subject": "fixed broadband share of internet subscriptions",
+   "value": 11.1,
+   "unit": "%",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "size",
+   "claim": "Information and communication was 1.25% of GDP in FY2024-25 (growth 2.91%).",
+   "subject": "information and communication share of GDP",
+   "value": 1.25,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F8",
+   "dimension": "prospects",
+   "claim": "Internet growth is resuming faster than mobile; the government targets ICT at 10% of the economy within five years (a target).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "opportunities",
+   "claim": "Fixed broadband and data services are the growth areas, with most of the population already on mobile.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Mobile subscribers by operator, end-June 2026 (BTRC)",
+   "metric": "volume",
+   "year": "2026",
+   "unit": "million subscribers",
+   "rows": [
+    {
+     "company": "Grameenphone",
+     "value": 86.59,
+     "share": 0.4561,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Robi Axiata",
+     "value": 58.57,
+     "share": 0.3085,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Banglalink",
+     "value": 37.86,
+     "share": 0.1994,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Teletalk",
+     "value": 6.8,
+     "share": 0.0358,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "total": 189.83,
+   "total_sources": [
+    "S1"
+   ]
+  }
+ ],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Internet growth resuming.",
+   "findings": [
+    "F4",
+    "F8"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Flat 2025.",
+   "findings": [
+    "F5"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Fixed broadband and data.",
+   "findings": [
+    "F6",
+    "F9"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "BTRC's own subscriber release was not read directly (figures via FE and AMTOB, which cite BTRC).",
+  "Revenue market shares, ARPU and spectrum holdings (operators' annual reports, e.g. Grameenphone, Robi on DSE) were not read.",
+  "Regulation: the Telecommunication Act 2001, the new telecom licensing policy and tax rates (SIM tax, supplementary duty on services) were not read.",
+  "Incentives: none researched.",
+  "Government rules and regulations: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "Bangladesh has about 190 million active mobile subscriptions and 136 million internet subscriptions (June 2026).",
+  "Grameenphone leads with about 46% of subscribers, then Robi (31%), Banglalink (20%) and Teletalk (4%).",
+  "After a weak 2025, internet subscriptions are growing again; fixed broadband is only about 11% of internet subscriptions."
+ ],
+ "source_map": [
+  {
+   "name": "BTRC",
+   "what": "subscribers by operator, internet, licences",
+   "quality": "official",
+   "access": "btrc.gov.bd (monthly)",
+   "used": false
+  },
+  {
+   "name": "AMTOB",
+   "what": "operator statistics (BTRC-sourced)",
+   "quality": "association",
+   "access": "amtob.org.bd",
+   "used": true
+  },
+  {
+   "name": "Listed operators' filings",
+   "what": "revenue, ARPU, capex: Grameenphone, Robi",
+   "quality": "filing",
+   "access": "DSE; company websites",
+   "used": false
+  },
+  {
+   "name": "ISPAB",
+   "what": "ISP market",
+   "quality": "association",
+   "access": "ispab.org",
+   "used": false
+  },
+  {
+   "name": "Posts and Telecommunications Division",
+   "what": "policy, licensing reform",
+   "quality": "official",
+   "access": "ptd.gov.bd",
+   "used": false
+  }
+ ]
+}

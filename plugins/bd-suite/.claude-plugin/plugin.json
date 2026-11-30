@@ -1,7 +1,7 @@
 {
   "name": "bd-suite",
   "displayName": "BD Agent Suite (start here)",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Enter the firm's licence key and install every licensed agent in one step; includes the BD Agent Suite Dashboard.",
   "author": { "name": "AkramSiblee" },
   "homepage": "https://github.com/AkramSiblee/bd-agent-suite",

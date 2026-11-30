@@ -1,0 +1,109 @@
+{
+  "_comment": "Firm rule: every number in an Excel deliverable is linked or formula-driven, except input data. scripts/qa/xlsx_audit.py allows a typed number only on the input / data tabs declared here for that workbook, or in an input-styled cell (blue 0000CC text, pale-yellow FFF7D6 fill). Data tabs hold raw records (statement lines, registers, a trial balance) or figures imported from another verified model, each with its source. Any change here needs a reason in _changes.",
+  "allowed_literals": [
+    "0",
+    "1",
+    "2",
+    "0.5"
+  ],
+  "_changes": [
+    {
+      "date": "2026-11-24",
+      "change": "created",
+      "reason": "user rule: all numbers linked or formula-driven except input data"
+    }
+  ],
+  "workbooks": [
+    {
+      "match": [
+        "*_Capex_Appraisal_*.xlsx"
+      ],
+      "input_tabs": [
+        "Project",
+        "Capex Inputs",
+        "Products",
+        "Annual Inputs",
+        "Tax Rates",
+        "Scenarios"
+      ]
+    },
+    {
+      "match": [
+        "*_5Y_Model_*.xlsx"
+      ],
+      "input_tabs": [
+        "Company",
+        "Opening BS",
+        "Assumptions",
+        "Tax",
+        "Valuation Inputs"
+      ]
+    },
+    {
+      "match": [
+        "*_Financing_Options_*.xlsx"
+      ],
+      "input_tabs": [
+        "Inputs",
+        "Issuer",
+        "Options"
+      ]
+    },
+    {
+      "match": [
+        "*_Value_Model_*.xlsx"
+      ],
+      "input_tabs": [
+        "Inputs"
+      ],
+      "data_tabs": [
+        "Plan Data"
+      ],
+      "note": "Plan Data = figures carried from the verified Plan module hand-off (projection.json)"
+    },
+    {
+      "match": [
+        "*_Cash13_Model_*.xlsx"
+      ],
+      "input_tabs": [
+        "Setup",
+        "Opening AR",
+        "Opening AP",
+        "Sales and Purchases",
+        "Scheduled Items",
+        "VAT Opening"
+      ]
+    },
+    {
+      "match": [
+        "*_Cash_Position_*.xlsx"
+      ],
+      "data_tabs": [
+        "Transactions"
+      ],
+      "note": "Transactions = bank statement lines"
+    },
+    {
+      "match": [
+        "*_Plan_Model_*.xlsx"
+      ],
+      "input_tabs": [
+        "Setup",
+        "Assumptions"
+      ],
+      "note": "Assumptions = the monthly driver inputs (Base / Downside / Upside blocks); the LIVE block on it is formulas"
+    },
+    {
+      "match": [
+        "*_TB_standard.xlsx",
+        "*TB_standard*.xlsx"
+      ],
+      "data_tabs": [
+        "00_Company_Config",
+        "01_GL_TrialBalance",
+        "TB_Import_Checks"
+      ],
+      "note": "tb_import.py output: the client's trial balance in the standard input layout (input data, not a calculation)"
+    }
+  ]
+}

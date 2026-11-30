@@ -1,0 +1,243 @@
+{
+ "id": "insurance",
+ "name": "Insurance",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh insurance: penetration, premium and governance",
+ "question": "How large is Bangladesh's insurance market and why is penetration so low?",
+ "scope": {
+  "sector": "Insurance",
+  "definition": "life and non-life insurers regulated by IDRA",
+  "period": "2021-2026",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "The Financial Express (November 2026)",
+   "title": "Push for sweeping reforms to revive insurance industry (University of Dhaka roundtable; IDRA chairman)",
+   "url": "https://today.thefinancialexpress.com.bd/trade-market/push-for-sweeping-reforms-to-revive-insurance-industry-1794675210",
+   "date": "2026-11-15",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S1"
+  },
+  {
+   "publisher": "The Business Standard",
+   "title": "Why insurance penetration in Bangladesh remains low and what must change (opinion, former CEO of Chartered Life)",
+   "url": "https://www.tbsnews.net/supplement/why-insurance-penetration-bangladesh-remains-low-and-what-must-change-1340566",
+   "date": "2026-01-22",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S2"
+  },
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Insurance penetration was 0.34% of GDP in 2025, down from 0.42% in 2021 (keynote at a University of Dhaka roundtable, November 2026).",
+   "subject": "insurance penetration",
+   "value": 0.34,
+   "unit": "% of GDP",
+   "year": "2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Total premium income was about Tk 18,700-18,800 crore in 2024, growing about 7%, the lowest in three years; life insurance is 60-70% of premiums.",
+   "subject": "gross premium",
+   "value": 18750,
+   "unit": "Tk crore",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "share",
+   "claim": "There are about 81 insurers: 35 life and 46 non-life.",
+   "subject": "number of insurers",
+   "value": 81,
+   "unit": "insurers",
+   "year": "2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "challenges",
+   "claim": "Delayed claim settlement, complex policy wording, weak management and price undercutting undermine trust; the IDRA chairman said the industry has not published a single comprehensive report.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "challenges",
+   "claim": "Professional depth is thin: three FCII and 18 ACII professionals and four actuaries were cited for the whole industry.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "segments",
+   "claim": "Penetration is far below peers: India about 4%, Thailand 5.3%, Malaysia 5% (2023).",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "regulation",
+   "claim": "IDRA is the regulator; industry experts and the IDRA chairman called for sweeping reform of claims settlement, management and reporting (November 2026).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "size",
+   "claim": "Financial and insurance activities together were 2.91% of GDP in FY2024-25.",
+   "subject": "finance and insurance share of GDP",
+   "value": 2.91,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F9",
+   "dimension": "opportunities",
+   "claim": "Very low penetration means large untapped demand (health, life, crop and SME cover) if claims practice and trust improve.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "prospects",
+   "claim": "Without governance reform, penetration has been falling; reform proposals target training, claim settlement and reporting.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Reform-dependent.",
+   "findings": [
+    "F10"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Claims, governance, skills.",
+   "findings": [
+    "F4",
+    "F5"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Untapped demand.",
+   "findings": [
+    "F6",
+    "F9"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "The IDRA (Amendment) Bill 2026 was not read. IDRA's own annual report and Bangladesh Bank's Financial Stability Report insurance chapter were not read (press figures differ: Tk 18,534-19,587 crore for 2025).",
+  "Company market shares (Delta Life, MetLife, Green Delta, Pragati, etc.) were not read from filings.",
+  "Incentives (tax rebate on life premiums under ITA 2023) not read.",
+  "Demand drivers: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "Insurance penetration is only 0.34% of GDP (2025) and falling; premiums are about Tk 18,700-19,600 crore across about 81 insurers.",
+  "Trust is low because of delayed claims; the regulator says the industry cannot even produce a comprehensive report.",
+  "The gap to peers (India 4%) is the opportunity if governance improves."
+ ],
+ "source_map": [
+  {
+   "name": "IDRA (Insurance Development and Regulatory Authority)",
+   "what": "premium, companies, claims",
+   "quality": "official",
+   "access": "idra.org.bd",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Bank Financial Stability Report",
+   "what": "insurance chapter: premium, penetration",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "Listed insurers' filings",
+   "what": "premium, claims, solvency by company",
+   "quality": "filing",
+   "access": "DSE",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Insurance Association",
+   "what": "industry positions",
+   "quality": "association",
+   "access": "bia.org.bd",
+   "used": false
+  },
+  {
+   "name": "Press and academic roundtables",
+   "what": "figures quoted from IDRA / BB",
+   "quality": "press",
+   "access": "FE, TBS",
+   "used": true
+  }
+ ]
+}

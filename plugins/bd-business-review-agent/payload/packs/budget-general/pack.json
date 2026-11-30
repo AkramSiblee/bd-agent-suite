@@ -1,0 +1,58 @@
+{
+  "id": "budget-general",
+  "name": "General budget (from Review history)",
+  "version": "1.0",
+  "owner_module": "Plan",
+  "description": "Annual budget or rolling forecast for any business, built from the Review module's history. Each line is last year's same month grown by a rate (or a % of revenue), using the same categories the Review module reports on (Revenue, COGS, S&M, R&D, G&A), so budget and actual compare line by line in the next review.",
+
+  "drivers": {
+    "revenue_py":        {"label": "Revenue, same month last year (Review history)", "unit": "CCY", "fmt": "money"},
+    "revenue_growth":    {"label": "Revenue growth vs same month last year", "unit": "rate", "fmt": "pct"},
+    "cogs_pct":          {"label": "Cost of sales as % of revenue", "unit": "rate", "fmt": "pct"},
+    "sm_py":             {"label": "Sales & marketing, same month last year (Review history)", "unit": "CCY", "fmt": "money"},
+    "sm_growth":         {"label": "Sales & marketing growth", "unit": "rate", "fmt": "pct"},
+    "rd_py":             {"label": "R&D, same month last year (Review history)", "unit": "CCY", "fmt": "money"},
+    "rd_growth":         {"label": "R&D growth", "unit": "rate", "fmt": "pct"},
+    "ga_py":             {"label": "G&A excluding depreciation, same month last year (Review history)", "unit": "CCY", "fmt": "money"},
+    "ga_growth":         {"label": "G&A growth", "unit": "rate", "fmt": "pct"},
+    "maintenance_capex": {"label": "Capex per month, equipment, furniture and fixtures (Third Schedule PM, 10%)", "unit": "CCY", "fmt": "money"},
+    "it_capex":          {"label": "Capex per month, computer hardware (Third Schedule COMP, 25%)", "unit": "CCY", "fmt": "money"},
+    "seasonality":       {"label": "Seasonality index (1.00 when last year's months already carry the season)", "unit": "index", "fmt": "ratio"}
+  },
+
+  "lines": [
+    {"name": "revenue",      "label": "Revenue",                      "expr": "revenue_py * (1 + revenue_growth) * seasonality", "section": "Revenue", "kind": "flow", "bold": true},
+    {"name": "cogs_product", "label": "Cost of sales",                "expr": "revenue * cogs_pct", "section": "Cost of sales", "kind": "flow"},
+    {"name": "cogs",         "label": "Cost of sales, total",         "expr": "cogs_product", "section": "Cost of sales", "kind": "flow", "bold": true},
+    {"name": "sm",           "label": "Sales & marketing",            "expr": "sm_py * (1 + sm_growth)", "section": "Operating expenses", "kind": "flow"},
+    {"name": "rd",           "label": "Research & development",       "expr": "rd_py * (1 + rd_growth)", "section": "Operating expenses", "kind": "flow"},
+    {"name": "ga",           "label": "General & administrative (excl. depreciation)", "expr": "ga_py * (1 + ga_growth)", "section": "Operating expenses", "kind": "flow"},
+    {"name": "opex",         "label": "Operating expenses (excl. depreciation)", "expr": "sm + rd + ga", "section": "Operating expenses", "kind": "flow", "bold": true}
+  ],
+
+  "map": {"revenue": "revenue", "cogs": "cogs", "opex": "opex", "ar_base": "revenue", "inventory_base": "cogs_product", "ap_base": "cogs_product"},
+
+  "capex": {
+    "PM":   {"expr": "maintenance_capex", "label": "Equipment, furniture and fixtures (class PM)", "book_life_years": 7},
+    "COMP": {"expr": "it_capex", "label": "Computer hardware (class COMP)", "book_life_years": 3}
+  },
+
+  "kpis": [
+    {"name": "kpi_gross_margin",  "label": "Gross margin %",  "expr": "SAFEDIV(gross_profit, revenue)", "fmt": "pct"},
+    {"name": "kpi_ebitda_margin", "label": "EBITDA margin %", "expr": "SAFEDIV(ebitda, revenue)", "fmt": "pct"}
+  ],
+
+  "budget_map": {
+    "_comment": "How Plan lines become 05_Budget_Forecast rows for the next Review (export_budget.py). Depreciation is reported inside G&A in the GL, so the G&A budget adds the engine's book depreciation.",
+    "Revenue":   {"code": "PLAN-REV", "name": "Revenue (Plan)", "lines": ["revenue"]},
+    "COGS":      {"code": "PLAN-COGS", "name": "Cost of sales (Plan)", "lines": ["cogs"]},
+    "OpEx-S&M":  {"code": "PLAN-SM", "name": "Sales & marketing (Plan)", "lines": ["sm"]},
+    "OpEx-R&D":  {"code": "PLAN-RD", "name": "Research & development (Plan)", "lines": ["rd"]},
+    "OpEx-G&A":  {"code": "PLAN-GA", "name": "General & administrative incl. depreciation (Plan)", "lines": ["ga", "depreciation"]}
+  },
+
+  "history_map": {
+    "_comment": "How Review history (history.json monthly lines) fills the *_py drivers (plan_from_history.py).",
+    "revenue_py": "revenue", "sm_py": "sm", "rd_py": "rd", "ga_py": "ga_ex_da"
+  }
+}

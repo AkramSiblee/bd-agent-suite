@@ -1,0 +1,317 @@
+{
+ "id": "jute",
+ "name": "Jute and jute goods",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh jute: exports and trends",
+ "question": "How are Bangladesh's jute exports moving?",
+ "scope": {
+  "sector": "Jute and jute goods",
+  "definition": "raw jute and jute goods (yarn, twine, sacks, bags, diversified products)",
+  "period": "FY2021-FY2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Export Promotion Bureau",
+   "title": "Export statistics FY2024-25 (annual: commodity groups FY2021-FY2025, destinations, targets vs actual)",
+   "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-epb/2026/6/ee66f3c3-4c91-403c-853e-9e68158df5a8.pdf",
+   "date": "2026-06",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S1"
+  },
+  {
+   "publisher": "The Financial Express (bdnews24)",
+   "title": "Jute exports rise 37 per cent as Bangladesh plans to double earnings by 2031 (EPB data; Department of Jute)",
+   "url": "https://thefinancialexpress.com.bd/trade/jute-exports-rise-37-per-cent-as-bangladesh-plans-to-double-earnings-by-2031",
+   "date": "2026-09-28",
+   "quality": "press",
+   "id": "S2",
+   "accessed": "2026-11-23"
+  },
+  {
+   "publisher": "Mongabay",
+   "title": "Jute loses ground to plastic despite Bangladesh's packaging law (Department of Jute, minister in Parliament)",
+   "url": "https://news.mongabay.com/2026/08/jute-loses-ground-to-plastic-despite-bangladeshs-packaging-law/",
+   "date": "2026-08-06",
+   "quality": "press",
+   "id": "S3",
+   "accessed": "2026-11-23"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Jute goods exports were $671.68 million in FY2024-25 and raw jute $148.48 million: $820 million in total, down 4.1%.",
+   "subject": "jute and jute goods exports",
+   "value": 820.16,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "EPB: goods exports, million US$, fiscal years July-June."
+  },
+  {
+   "id": "F2",
+   "dimension": "challenges",
+   "claim": "Jute goods exports have fallen every year since FY2020-21 ($1,023 million) to $672 million; they missed the FY2024-25 target ($795 million) by 15.5%.",
+   "subject": "jute goods exports",
+   "value": 671.68,
+   "unit": "USD million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "segments",
+   "claim": "Jute sacks and bags grew 18.51% in FY2024-25, while yarn and twine fell 6.22% and raw jute 7.94%.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "prospects",
+   "claim": "Exports are in long decline except sacks and bags.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "opportunities",
+   "claim": "Sacks, bags and diversified jute products (substitutes for plastic packaging) are the only growing lines.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "size",
+   "claim": "Jute and jute goods exports recovered to $883.7 million in FY2025-26 (+7.75%) from $820.8 million, the lowest in 12 years; July-August 2026 exports rose 37% (EPB data).",
+   "subject": "jute and jute goods exports",
+   "value": 883.7,
+   "unit": "USD million",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "segments",
+   "claim": "In FY2025-26 jute yarn earned $545.8 million (+18%), sacks and bags $132.3 million (+5%), raw jute $131.2 million (-11.6%, volume down 77% after export limits) and diversified products $74.4 million (-11%).",
+   "subject": "jute yarn exports",
+   "value": 545.8,
+   "unit": "USD million",
+   "year": "FY2026",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "value_chain",
+   "claim": "Raw jute production was more than 8 million bales (1.44 million tonnes) in 2025-26 and more than 7.5 million bales in 2024-25 (Department of Jute); domestic mills needed about 5.4 million bales; about 3 million farm households grow jute.",
+   "subject": "raw jute production",
+   "value": 8.0,
+   "unit": "million bales",
+   "year": "FY2026",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "regulation",
+   "claim": "The Mandatory Jute Packaging Act 2010 requires 19 commodities - including paddy, rice, wheat, maize, fertiliser, sugar, pulses, onion, potato, flour and poultry and fish feed - to be packed in jute; 1,093 mobile courts filed 1,399 cases in July 2025-June 2026, but most of about 5,000 automatic rice mills still use plastic bags.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "challenges",
+   "claim": "A 50 kg plastic bag costs about Tk 20 against Tk 80 for a jute sack, so enforcement fights a fourfold price gap.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "challenges",
+   "claim": "State-owned mills were shut in 2020 (25 per the minister, of which 14 were leased to private operators and 9 produce); about 193 private mills operate; a BJSA leader put state mill closures at 35.",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "prospects",
+   "claim": "The Jute Sector Development Strategy and Action Plan 2026-31 targets $1.64 billion of exports by 2031 (the Department of Jute speaks of $2 billion), raw jute output of 11.5-12 million bales and a value-added share rising from 45% to 70%.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F13",
+   "dimension": "opportunities",
+   "claim": "Domestic demand for jute sacks under the packaging law (a 2023 survey put need at about 1,200 million bags) and yarn exports are the growth openings.",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [
+  {
+   "instrument": "Mandatory Jute Packaging Act 2010",
+   "issuer": "Parliament / Ministry of Textiles and Jute",
+   "date": "2010",
+   "effect": "19 commodities must be packed in jute bags; enforced by mobile courts",
+   "applies_to": "traders and millers of the listed commodities",
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Long decline.",
+   "findings": [
+    "F4"
+   ]
+  },
+  {
+   "text": "2026-31 export plan.",
+   "findings": [
+    "F6",
+    "F12"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Falling exports and missed targets.",
+   "findings": [
+    "F2"
+   ]
+  },
+  {
+   "text": "Plastic price gap and closed mills.",
+   "findings": [
+    "F10",
+    "F11"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Sacks, bags and diversified products.",
+   "findings": [
+    "F3",
+    "F5"
+   ]
+  },
+  {
+   "text": "Packaging-law demand and yarn.",
+   "findings": [
+    "F13",
+    "F7"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "State jute mill closures",
+   "detail": "The minister (via Mongabay) says 25 state-owned mills were shut in 2020; a BJSA leader (via FE) says 35. Probably different scope (BJMC mills only vs all state mills).",
+   "findings": [
+    "F11"
+   ]
+  }
+ ],
+ "gaps": [
+  "Competitive landscape and market share: not researched from a primary source for this baseline.",
+  "Demand drivers: not researched from a primary source for this baseline.",
+  "Production estimates differ by agency (BBS, DAE, Department of Jute); only the Department of Jute figure was read.",
+  "Mill-level shares (Janata, Akij, Sonali Aansh and others) were not found.",
+  "Incentives: cash incentives on jute goods exports (Bangladesh Bank FE circulars) were not read."
+ ],
+ "summary": [
+  "Jute exports bottomed at $821 million in FY2025 and recovered to $884 million in FY2026, led by yarn (+18%).",
+  "Raw jute output is about 7.5-8 million bales; raw jute exports collapsed 77% in volume after export limits.",
+  "The 2010 packaging law covers 19 commodities but jute sacks cost four times plastic bags; the 2026-31 plan targets $1.6-2 billion of exports."
+ ],
+ "source_map": [
+  {
+   "name": "Export Promotion Bureau export statistics",
+   "what": "exports by commodity, destination, targets",
+   "quality": "official",
+   "access": "epb.gov.bd (annual PDF on government object storage)",
+   "used": true
+  },
+  {
+   "name": "Bangladesh Bank",
+   "what": "export receipts, import payments (raw materials), cash incentives (FE circulars)",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  },
+  {
+   "name": "NBR customs tariff, ITA 2023",
+   "what": "duties on inputs, tax holidays, export tax rates",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  },
+  {
+   "name": "BJMA / BJSA / BJMC",
+   "what": "mill output, exports by mill",
+   "quality": "association",
+   "access": "press",
+   "used": true
+  },
+  {
+   "name": "Ministry of Textiles and Jute / Department of Jute",
+   "what": "jute production, Mandatory Jute Packaging Act enforcement",
+   "quality": "official",
+   "access": "motj.gov.bd; dj.gov.bd",
+   "used": true
+  }
+ ]
+}

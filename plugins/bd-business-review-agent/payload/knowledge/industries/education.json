@@ -1,0 +1,218 @@
+{
+ "id": "education",
+ "name": "Education (private)",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh private education: universities, students and regulation",
+ "question": "How large is private higher education in Bangladesh and how is it regulated?",
+ "scope": {
+  "sector": "Private education",
+  "definition": "private universities (UGC-approved); schools and edtech noted as gaps",
+  "period": "1992-2026",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Prothom Alo",
+   "title": "Private universities: 54 of 117 move to own campuses, yet questions over quality (UGC data)",
+   "url": "https://en.prothomalo.com/youth/education/g52ftuayog",
+   "date": "2026-09-29",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S1"
+  },
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S2"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "There are 117 private universities in 28 districts (59 in Dhaka district), with more than 350,000 students and over 17,500 teachers (UGC data, September 2026).",
+   "subject": "private universities",
+   "value": 117,
+   "unit": "universities",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Education was 2.82% of GDP in FY2024-25 and grew 7.53%, one of the fastest-growing services.",
+   "subject": "education share of GDP",
+   "value": 2.82,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F3",
+   "dimension": "segments",
+   "claim": "Sixty private universities were approved between 2012 and 2024, more than in the previous 20 years combined (55 in 1992-2006).",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "regulation",
+   "claim": "Under the Private University Act 2010, temporary approval needs a board of at least nine trustees, 25,000 sq ft of space, three faculties and six departments and a reserve fund of Tk 1.5-5 crore; a permanent certificate needs an own campus (1 acre in Dhaka / Chattogram, 2 acres elsewhere) within the set period.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "challenges",
+   "claim": "Only 54 of 117 teach on their own campuses and 22 hold permanent certificates; 30 have no vice-chancellor, 89 no pro-vice-chancellor and 40 no treasurer (September 2026).",
+   "subject": "private universities on own campus",
+   "value": 54,
+   "unit": "universities",
+   "year": "2026",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "challenges",
+   "claim": "Some universities set up for business or political reasons are criticised for 'selling certificates' rather than teaching and research.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "demand",
+   "claim": "Demand comes from school leavers who do not get public university seats; enrolment trends were not measured in the sources read.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "opportunities",
+   "claim": "Quality and compliance gaps favour established universities that meet campus, governance and research requirements.",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "prospects",
+   "claim": "Growth continues in national accounts (7.5% in FY2025); regulatory enforcement on campuses and leadership is tightening.",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Growth with tighter enforcement.",
+   "findings": [
+    "F9"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Campus and governance compliance.",
+   "findings": [
+    "F5",
+    "F6"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Compliant, quality universities.",
+   "findings": [
+    "F8"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "UGC's annual report (student numbers, public vs private enrolment, tuition) was not read; it is mostly in Bangla.",
+  "Schools (English-medium), coaching and edtech were not researched.",
+  "Market shares of private universities (enrolment by university) are not published in the source read.",
+  "Incentives: private universities' income-tax treatment was not read.",
+  "Competitive landscape and market share: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "117 private universities teach more than 350,000 students; education is 2.8% of GDP and grows about 7.5% a year.",
+  "Compliance is weak: only 54 have their own campus and many lack a vice-chancellor.",
+  "Well-governed universities stand to gain as enforcement tightens."
+ ],
+ "source_map": [
+  {
+   "name": "University Grants Commission (UGC)",
+   "what": "annual report: universities, students, teachers, finances",
+   "quality": "official",
+   "access": "ugc.gov.bd (PDF, largely Bangla)",
+   "used": false
+  },
+  {
+   "name": "Ministry of Education / BANBEIS",
+   "what": "education statistics",
+   "quality": "official",
+   "access": "banbeis.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Private University Act 2010",
+   "what": "approval and permanent-certificate conditions",
+   "quality": "official",
+   "access": "bdlaws.minlaw.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Private universities' disclosures",
+   "what": "enrolment, fees",
+   "quality": "secondary",
+   "access": "university websites",
+   "used": false
+  },
+  {
+   "name": "Press (Prothom Alo, Daily Star)",
+   "what": "UGC data as reported",
+   "quality": "press",
+   "access": "news sites",
+   "used": true
+  }
+ ]
+}

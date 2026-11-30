@@ -1,0 +1,327 @@
+{
+ "id": "steel",
+ "name": "Steel",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh steel: capacity, demand, market shares and the 2025 slump",
+ "question": "How big is Bangladesh's steel (MS rod) market, who leads it and how has demand moved?",
+ "scope": {
+  "sector": "Steel",
+  "definition": "long steel / MS rod and billets; melting and re-rolling",
+  "period": "2023-2025",
+  "geography": "Bangladesh",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "BSRM Steels Ltd",
+   "title": "Directors' Report 2024-25",
+   "url": "https://bsrm.com/wp-content/uploads/2025/12/BSRMSTEEL-DIRECTORS-REPORT-2024-25.pdf",
+   "date": "2025-12",
+   "accessed": "2026-11-23",
+   "quality": "filing",
+   "id": "S1"
+  },
+  {
+   "publisher": "The Daily Star",
+   "title": "Four steelmakers control 53% of the market: study (BigMint data)",
+   "url": "https://www.thedailystar.net/business/news/four-steelmakers-control-53-the-market-study-3613811",
+   "date": "2024-05-19",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S2"
+  },
+  {
+   "publisher": "The Financial Express",
+   "title": "Steelmakers struggle amid demand slump (BSMA estimates, TCB prices)",
+   "url": "https://thefinancialexpress.com.bd/home/steelmakers-struggle-amid-demand-slump",
+   "date": "2025-09-02",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "share",
+   "claim": "BSRM supplied about 25% of domestic demand, AKS 14%, GPH 8% and KSRM 6% - together about 53% (BigMint, 2024).",
+   "subject": "BSRM market share",
+   "value": 25,
+   "unit": "%",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Capacity was about 9 million tonnes a year across around 40 steelmakers against demand of about 8.5 million tonnes (2024).",
+   "subject": "steel demand",
+   "value": 8.5,
+   "unit": "million tonnes",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F3",
+   "dimension": "size",
+   "claim": "BSMA estimates installed capacity at 11-12 million tonnes a year across nearly 200 mills (40 large); demand fell from usually above 6.0 million to about 5.0 million tonnes in 2025.",
+   "subject": "steel demand",
+   "value": 5.0,
+   "unit": "million tonnes",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F4",
+   "dimension": "challenges",
+   "claim": "Mills ran at 50-70% of capacity in 2025 and nearly 40% of mills had suspended operations; several closed (RSRM, SS Steel, Golden Ispat, Islam Steel).",
+   "subject": "steel capacity utilisation (upper)",
+   "value": 70,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F5",
+   "dimension": "demand",
+   "claim": "Public works largely halted after July 2024 and ADP execution was 68% in FY2024-25 - the lowest in 20 years; over 80% of the ADP is physical infrastructure.",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "value_chain",
+   "claim": "MS rod prices fell about 14% in a year to Tk 83,500-86,000 per tonne in Dhaka (TCB, September 2025).",
+   "subject": "MS rod price (Dhaka, upper)",
+   "value": 86000,
+   "unit": "Tk per tonne",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "share",
+   "claim": "BSRM Steels' net sales reached a record Tk 103,665 million in FY2024-25 (+25.3%), with profit after tax of Tk 5,176 million (+36.3%).",
+   "subject": "BSRM Steels revenue",
+   "value": 103665,
+   "unit": "Tk million",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "segments",
+   "claim": "BSRM Steels has 1.0 million tonnes a year of melting capacity (billets) and 1.3 million tonnes of re-rolling, plus a new 600,000-tonne rolling mill.",
+   "subject": "BSRM Steels re-rolling capacity",
+   "value": 1.3,
+   "unit": "million tonnes",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "prospects",
+   "claim": "BigMint projected consumption to rise about 25% to 10.6 million tonnes by 2027 and capacity to 13 million tonnes (2024 projection, made before the 2025 slump).",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "segments",
+   "claim": "Chattogram holds about 62% of steel-melting capacity and Dhaka 32% (BigMint).",
+   "subject": "Chattogram share of melting capacity",
+   "value": 62,
+   "unit": "%",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "opportunities",
+   "claim": "Leaders with efficient melting capacity and quality brands (e.g. BSRM's B500 DWR) gained volume in 2025 while smaller mills closed - a consolidating market.",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Steel (MS rod) market shares, 2024 (BigMint)",
+   "metric": "sales",
+   "year": "2024",
+   "unit": "share of domestic demand",
+   "rows": [
+    {
+     "company": "BSRM",
+     "share": 0.25,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "company": "AKS (Abul Khair Steel)",
+     "share": 0.14,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "company": "GPH Ispat",
+     "share": 0.08,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "company": "KSRM",
+     "share": 0.06,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "company": "Others (remainder)",
+     "share": 0.47,
+     "sources": [
+      "S2"
+     ]
+    }
+   ]
+  }
+ ],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "Pre-slump projections of growth to 10.6 Mt by 2027.",
+   "findings": [
+    "F9"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Overcapacity and the 2025 demand slump.",
+   "findings": [
+    "F3",
+    "F4",
+    "F5"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Consolidation favours efficient leaders.",
+   "findings": [
+    "F7",
+    "F11"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Steel demand",
+   "detail": "BigMint (via Daily Star, 2024) puts demand at about 8.5 Mt; BSMA estimates (via FE, 2025) put normal demand above 6.0 Mt and 2025 demand at about 5.0 Mt. Different years and probably different scope (all steel vs MS rod).",
+   "findings": [
+    "F2",
+    "F3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Market shares are from a 2024 BigMint estimate reported in the press; no official share data.",
+  "Scrap and billet import dependence, and duties on scrap, were not researched.",
+  "Regulation (BSTI rod standards BDS ISO 6935) and incentives were not read.",
+  "Government rules and regulations: not researched from a primary source for this baseline."
+ ],
+ "summary": [
+  "Four makers (BSRM about 25%, AKS 14%, GPH 8%, KSRM 6%) supply about half the market.",
+  "Capacity (9-12 Mt) far exceeds demand, which slumped to about 5 Mt in 2025 as public works stalled; many small mills closed.",
+  "Leaders grew anyway: BSRM Steels' revenue rose 25% in FY2025 - the industry is consolidating."
+ ],
+ "source_map": [
+  {
+   "name": "BSMA (Bangladesh Steel Manufacturers Association)",
+   "what": "capacity, demand estimates",
+   "quality": "association",
+   "access": "via press",
+   "used": false
+  },
+  {
+   "name": "Listed steel makers' filings",
+   "what": "volumes, capacity, outlook: BSRM, GPH Ispat, Appollo Ispat, RSRM",
+   "quality": "filing",
+   "access": "company websites; DSE",
+   "used": true
+  },
+  {
+   "name": "BigMint",
+   "what": "market shares, prices, projections",
+   "quality": "secondary",
+   "access": "subscription; quoted in press",
+   "used": false
+  },
+  {
+   "name": "TCB price data",
+   "what": "MS rod retail prices",
+   "quality": "official",
+   "access": "tcb.gov.bd",
+   "used": false
+  },
+  {
+   "name": "World Steel Association",
+   "what": "crude steel production",
+   "quality": "association",
+   "access": "worldsteel.org",
+   "used": false
+  },
+  {
+   "name": "NBR customs tariff, ITA 2023",
+   "what": "duties on inputs, tax holidays, export tax rates",
+   "quality": "official",
+   "access": "nbr.gov.bd; bdlaws",
+   "used": false
+  }
+ ]
+}

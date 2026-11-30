@@ -1,0 +1,158 @@
+{
+ "_meta": {
+  "title": "BSEC rules for corporate bonds and sukuk (private offer and public issue)",
+  "verified_on": "2026-11-23",
+  "note": "Read from the gazette texts: BSEC (Debt Securities) Rules 2021 (notification BSEC/CMRRCD/2020-373/13/Admin/119, Gazette 31 May 2021) as amended by notification No. 53.02.0000.000.201.22.0373.20.99.272.161 of 7 April 2026 (Gazette 5 May 2026). Sukuk also follow the BSEC (Investment Sukuk) Rules 2019. Fees other than BSEC's (arranger, trustee, rating, legal) are market quotes: inputs, not rules.",
+  "sources": {
+   "BSEC-DSR-2021": {
+    "title": "Bangladesh Securities and Exchange Commission (Debt Securities) Rules, 2021, Gazette 31 May 2021, pp. 7913-7959",
+    "url": "https://sec.gov.bd/storage/laws/Notification_01.06.2021.pdf"
+   },
+   "BSEC-DSR-AMD-2026": {
+    "title": "Amendment to the BSEC (Debt Securities) Rules, 2021, notification of 7 April 2026, Gazette 5 May 2026, pp. 17513 ff.",
+    "url": "https://sec.gov.bd/storage/laws/amendment-to-the-bsec-debt-securities-rules-2021_2026_05_13_112206.pdf"
+   },
+   "BSEC-SUKUK-2019": {
+    "title": "Bangladesh Securities and Exchange Commission (Investment Sukuk) Rules, 2019",
+    "url": "https://sec.gov.bd/storage/laws/Investment_Sukuk_Rules,_2019.pdf"
+   },
+   "BDLAWS-ITA-2023": {
+    "title": "Income Tax Act 2023 s.106 (consolidated official text)",
+    "url": "http://bdlaws.minlaw.gov.bd/act-print-1429/section-print-51936.html"
+   }
+  }
+ },
+ "all_issues": {
+  "rule": "3(1)",
+  "conditions": [
+   {
+    "id": "track_record",
+    "text": "good track record of profitability and liquidity from net operating cash flows; for a new or green-field project, a forecast with a reasonable basis showing significant profitability, liquidity and ability to repay from net operating cash flows",
+    "rule": "3(1)(a)"
+   },
+   {
+    "id": "rated",
+    "text": "the issue is rated by a BSEC-registered credit rating company, with surveillance ratings until full redemption",
+    "rule": "3(1)(b)"
+   },
+   {
+    "id": "charge",
+    "text": "valid enforceable interest over its assets and the right to create charges",
+    "rule": "3(1)(c)"
+   },
+   {
+    "id": "trustee",
+    "text": "a trustee registered with BSEC appointed for the issue",
+    "rule": "3(1)(d)"
+   },
+   {
+    "id": "min_rating",
+    "text": "rating not below BBB long term / ST-3 short term (SME: BSEC may allow one notch lower, with SME Foundation recognition or NOC)",
+    "rule": "3(1)(e); amendment 2026 item 08"
+   },
+   {
+    "id": "ifrs_isa",
+    "text": "financial statements under IFRS, audited under ISA (sukuk: AAOIFI standards)",
+    "rule": "3(1)(f)"
+   },
+   {
+    "id": "board",
+    "text": "issue approved by the board of directors",
+    "rule": "3(1)(g)"
+   },
+   {
+    "id": "no_related_lending",
+    "text": "proceeds not used to lend to, or buy shares of, entities under common control (parent, subsidiaries, associates, sister concerns)",
+    "rule": "3(1)(i)"
+   },
+   {
+    "id": "cib_clean",
+    "text": "issuer, directors, sponsors and CEO not bank defaulters per the latest CIB report",
+    "rule": "3(1)(j)"
+   },
+   {
+    "id": "trustee_dd",
+    "text": "trustee's due diligence certificate (Annexure-II) and issue manager's (Annexure-III, if appointed)",
+    "rule": "3(1)(m); 4(1)(c) as amended"
+   }
+  ],
+  "min_rating_long": "BBB",
+  "application_fee_bdt": 10000,
+  "application_fee_sme_bdt": 5000,
+  "consent_fee": 0.001,
+  "consent_fee_sustainable": 0.0003,
+  "consent_fee_note": "0.10% of face value, 0.03% for sustainable (green, blue, social, gender, orange) bonds; partial sustainable: each portion at its rate; paid within 5 working days of the letter of consent (rule 10 as replaced 2026)",
+  "im": "information memorandum as per Schedule B; trust deed as per Schedule C",
+  "sustainable": "use-of-proceeds framework (eligible green projects: Schedule E Part-01), external reviewer (rule 4(3A)), impact reporting throughout the tenure"
+ },
+ "private_offer": {
+  "subscription_days": [
+   30,
+   180
+  ],
+  "issue_manager_optional_up_to_bdt": 1000000000,
+  "issue_manager_note": "issue manager optional for a private offer up to Tk 100 crore; the trustee then reports use of proceeds (rule 5(1) as replaced 2026)",
+  "underwriting": "optional; best-efforts by agreement (rule 6(7))",
+  "issue_management_fee": "by agreement (rule 5(4) proviso)"
+ },
+ "public_issue": {
+  "rule": "3(2)",
+  "min_equity_bdt": 300000000,
+  "min_equity_sme_bdt": 50000000,
+  "min_equity_note": "public limited company with shareholders' equity (excluding revaluation reserve) of at least Tk 30 crore; SME Tk 5 crore paid-up capital (amendment 2026 item 09); trusts, statutory bodies and PPP projects exempt",
+  "max_debt_to_tangible_assets": 0.7,
+  "debt_note": "total debt incl. the proposed issue and redeemable preference shares <= 70% of total tangible assets (not for banks, FIs, insurers, trusts; BSEC may vary by industry)",
+  "prior_funds_used": 0.9,
+  "parent_guarantee_if_subsidiary": true,
+  "panel_auditor": "latest financial statements audited by a BSEC panel auditor",
+  "min_rating_long": "A",
+  "min_rating_sme_long": "BBB",
+  "underwriting_firm_min": 0.2,
+  "underwriting_fee_max": 0.001,
+  "issue_management_fee_max": 0.005,
+  "cancel_if_undersubscribed_over": 0.5,
+  "subscription_working_days": [
+   5,
+   15
+  ]
+ },
+ "trustee": {
+  "min_paid_up_bdt": 100000000,
+  "independence": "no relation with the issuer, issue manager or adviser (rule 13(3)(e) as replaced 2026)",
+  "application_fee_bdt": 50000,
+  "application_fee_rule": "13(2)",
+  "registration_fee_bdt": 100000,
+  "registration_fee_rule": "13(5)",
+  "annual_fee_to_bsec_bdt": 50000,
+  "annual_fee_rule": "13(5) proviso",
+  "max_trustee_fee_pct_outstanding": 0.003,
+  "max_trustee_fee_rule": "14(8)",
+  "corrected_on": "2026-11-23",
+  "correction_note": "earlier value 50,000 labelled registration fee was the application fee (rule 13(2)); registration fee is Tk 1,00,000 (rule 13(5))"
+ },
+ "investor_tax": {
+  "tds_s106": {
+   "company": 0.15,
+   "other": 0.1
+  },
+  "note": "The issuer deducts tax at source on interest / discount / profit on securities approved by BSEC under ITA 2023 s.106 (company payees 15%, others 10%, from 6 Oct 2025) and deposits it; this affects the yield investors ask for, not the issuer's cost directly."
+ },
+ "rating_order": [
+  "AAA",
+  "AA+",
+  "AA",
+  "AA-",
+  "A+",
+  "A",
+  "A-",
+  "BBB+",
+  "BBB",
+  "BBB-",
+  "BB+",
+  "BB",
+  "BB-",
+  "B+",
+  "B",
+  "B-"
+ ]
+}

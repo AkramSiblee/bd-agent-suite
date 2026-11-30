@@ -1,0 +1,337 @@
+{
+ "id": "manufacturing",
+ "name": "Manufacturing (overall)",
+ "last_reviewed": "2026-11-23",
+ "title": "Bangladesh manufacturing: size, growth, structure and drivers",
+ "question": "How big is manufacturing in Bangladesh, how fast is it growing, and what drives it?",
+ "scope": {
+  "sector": "Manufacturing",
+  "definition": "BBS manufacturing value added (large, small / medium / micro, cottage); quantum index of industrial production",
+  "geography": "Bangladesh",
+  "period": "FY2021-FY2025",
+  "as_of": "2026-11-23"
+ },
+ "sources": [
+  {
+   "publisher": "Metropolitan Chamber of Commerce and Industry, Dhaka",
+   "title": "Bangladesh's Economy During FY2024-25 (sector growth and shares of GDP, FY21-FY25, source BBS; ADP implementation, source IMED)",
+   "url": "https://mccibd.org/wp-content/uploads/2025/10/Bangladesh-Economy-during-FY-2024-25_2.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "association",
+   "id": "S1"
+  },
+  {
+   "publisher": "General Economics Division, Bangladesh Planning Commission",
+   "title": "Bangladesh State of the Economy 2025",
+   "url": "https://gedkp.gov.bd/wp-content/uploads/2025/12/Bangladesh-State-of-the-Economy-2025-Final.pdf",
+   "date": "2025-10",
+   "accessed": "2026-11-23",
+   "quality": "official",
+   "id": "S2"
+  },
+  {
+   "publisher": "The Financial Express",
+   "title": "Large manufacturing sector grows 7.8pc in May, but textiles slump (BBS quantum index data)",
+   "url": "https://thefinancialexpress.com.bd/economy/large-manufacturing-sector-grows-78pc-in-may-but-textiles-slump",
+   "date": "2025-07-27",
+   "accessed": "2026-11-23",
+   "quality": "press",
+   "id": "S3"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "dimension": "size",
+   "claim": "Manufacturing was 24.99% of GDP in FY2024-25, up from 24.62% in FY2023-24 and 23.36% in FY2020-21.",
+   "subject": "manufacturing share of GDP",
+   "value": 24.99,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F2",
+   "dimension": "size",
+   "claim": "Manufacturing value added grew 5.68% in FY2024-25, after 3.16% in FY2023-24 and 8.89% in FY2022-23.",
+   "subject": "manufacturing growth",
+   "value": 5.68,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F3",
+   "dimension": "segments",
+   "claim": "Large industry was 12.84% of GDP in FY2024-25 (growth 6.17%), small, medium and micro industry 7.61% (4.92%) and cottage industry 4.53% (5.62%).",
+   "subject": "large industry share of GDP",
+   "value": 12.84,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F4",
+   "dimension": "size",
+   "claim": "Industry as a whole (manufacturing, construction, utilities, mining) was 37.44% of GDP in FY2024-25, growing 4.34%.",
+   "subject": "industry share of GDP",
+   "value": 37.44,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23",
+   "note": "BBS national accounts (constant 2015-16 prices; FY25 provisional) as tabulated by MCCI; BBS's final FY25 GDP growth was later revised down."
+  },
+  {
+   "id": "F5",
+   "dimension": "demand",
+   "claim": "Manufacturing growth recovered to 8.49% in the second quarter of FY2024-25 after a weak first quarter hit by political instability (industry grew 2.44% in Q1).",
+   "subject": "manufacturing growth Q2",
+   "value": 8.49,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F6",
+   "dimension": "size",
+   "claim": "The general index of industrial production ranged from 182 to 256 points between July 2024 and April 2025, with year-on-year growth in nine of ten months.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F7",
+   "dimension": "segments",
+   "claim": "Clothing and textiles carry over 72% of the weight in the large-manufacturing production index.",
+   "subject": "clothing and textiles index weight",
+   "value": 72,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F8",
+   "dimension": "segments",
+   "claim": "In May 2025 large manufacturing grew 7.8% year on year: clothing up about 12%, textiles down 9.48%; 17 of 23 divisions grew, while petroleum products (-5.7%), chemicals (-5.3%) and leather (-4.5%) fell.",
+   "subject": "large manufacturing growth (May)",
+   "value": 7.8,
+   "unit": "%",
+   "year": "2025",
+   "sources": [
+    "S3"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F9",
+   "dimension": "challenges",
+   "claim": "Private investment fell to 22.48% of GDP in FY2024-25 from 23.96%; public investment was 6.90%.",
+   "subject": "private investment share of GDP",
+   "value": 22.48,
+   "unit": "%",
+   "year": "FY2025",
+   "sources": [
+    "S1"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F10",
+   "dimension": "challenges",
+   "claim": "Employment conditions weakened: unemployment rose to 3.66% in 2024 from 3.35%, and about 84% of workers are informally employed (LFS 2024).",
+   "subject": "unemployment rate",
+   "value": 3.66,
+   "unit": "%",
+   "year": "2024",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F11",
+   "dimension": "prospects",
+   "claim": "GED reads the FY2024-25 data as a gradual recovery: GDP growth rebounded to 4.5% and 4.9% in the second and third quarters after 2.0% in the first.",
+   "sources": [
+    "S2"
+   ],
+   "confidence": "medium",
+   "review_by": "2027-11-23"
+  },
+  {
+   "id": "F12",
+   "dimension": "opportunities",
+   "claim": "Growth is concentrated in export garments; diversification away from the 72% clothing-and-textile weight (electrical equipment grew over 30% in May 2025) is the main structural opening.",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "low",
+   "review_by": "2027-11-23"
+  }
+ ],
+ "market_share": [
+  {
+   "table": "Industry value added by sub-sector, FY2024-25 (share of industry's 37.44% of GDP)",
+   "metric": "production",
+   "year": "FY2025",
+   "unit": "share of industry value added",
+   "rows": [
+    {
+     "company": "Manufacturing",
+     "share": 0.6675,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Construction",
+     "share": 0.2532,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Electricity, gas, steam",
+     "share": 0.031,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Water, sewerage",
+     "share": 0.0027,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "company": "Others (mining and quarrying; remainder, firm's arithmetic)",
+     "share": 0.0457,
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "regulations": [],
+ "incentives": [],
+ "prospects": [
+  {
+   "text": "A gradual recovery after the FY2025 first-quarter shock.",
+   "findings": [
+    "F5",
+    "F11"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "text": "Falling private investment and weak job creation.",
+   "findings": [
+    "F9",
+    "F10"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Diversification beyond garments.",
+   "findings": [
+    "F7",
+    "F12"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Regulation: the Industrial Policy 2022, BIDA / BEZA / BEPZA rules and the Factories Act were not read for this baseline.",
+  "Incentives: tax holidays (ITA 2023 Sixth Schedule), economic-zone and export incentives were not read from legal texts.",
+  "BBS's own national-accounts release was not read directly (figures via MCCI); the final FY25 figures differ from the provisional ones.",
+  "Value chain: imported inputs and energy costs for manufacturing overall were not researched.",
+  "Competitive landscape and market share: company shares are not meaningful for manufacturing as a whole; see the industry baselines (RMG, pharmaceuticals, steel, cement, plastics...)."
+ ],
+ "summary": [
+  "Manufacturing is a quarter of GDP (24.99% in FY2025) and grew 5.68% that year, recovering from 3.16% in FY2024.",
+  "Large industry is about half of manufacturing value added; clothing and textiles dominate its production index (over 72% weight).",
+  "Private investment is falling (22.5% of GDP) and job creation weak, the main risks to manufacturing growth."
+ ],
+ "source_map": [
+  {
+   "name": "BBS national accounts and quantum index of industrial production",
+   "what": "value added by sub-sector, growth, QIIP monthly",
+   "quality": "official",
+   "access": "bbs.gov.bd (PDF releases); often reported by FE / TBS",
+   "used": false
+  },
+  {
+   "name": "Finance Division, Bangladesh Economic Review",
+   "what": "chapter on industry and SMEs, policies",
+   "quality": "official",
+   "access": "mof.gov.bd (released with the budget, June)",
+   "used": false
+  },
+  {
+   "name": "Planning Commission GED: State of the Economy",
+   "what": "growth, industrial production, employment",
+   "quality": "official",
+   "access": "gedkp.gov.bd PDFs",
+   "used": true
+  },
+  {
+   "name": "MCCI economy reviews",
+   "what": "BBS tables compiled (shares and growth by sub-sector)",
+   "quality": "association",
+   "access": "mccibd.org PDFs",
+   "used": true
+  },
+  {
+   "name": "BIDA, BEZA, BEPZA, Ministry of Industries",
+   "what": "Industrial Policy 2022, investment incentives, zones",
+   "quality": "official",
+   "access": "bida.gov.bd refuses automated access; beza.gov.bd; bepza.gov.bd; moind.gov.bd",
+   "used": false
+  },
+  {
+   "name": "Bangladesh Bank",
+   "what": "capital machinery imports, industrial term lending",
+   "quality": "official",
+   "access": "bb.org.bd",
+   "used": false
+  }
+ ]
+}
