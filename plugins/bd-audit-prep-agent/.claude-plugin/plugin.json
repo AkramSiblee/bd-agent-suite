@@ -1,7 +1,7 @@
 {
   "name": "bd-audit-prep-agent",
   "displayName": "BD Audit Prep Agent",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "External audit preparation for Bangladesh audit firms in eight modules: ISA 315 risk memo, ISA 240 fraud brainstorming, PBC list and client chase, confirmations, IFRS 16 leases, IFRS 15 revenue contracts, journal-entry testing and the indexed audit binder, with Bangladesh holidays, BDT and the 30 June year-end.",
   "author": {
     "name": "AkramSiblee"

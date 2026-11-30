@@ -33,6 +33,7 @@ import datetime as dt
 import importlib
 import json
 import os
+import re
 import sys
 
 import openpyxl
@@ -967,6 +968,10 @@ def style_tiles(c):
 
 
 # ---------------------------------------------------------------------------------------------- main
+class EngagementIdError(ValueError):
+    """The input file's Engagement ID is blank or not usable as a folder name (it would write to Output/None)."""
+
+
 def build(input_path, client=None, as_of=None, out_root=None):
     as_of = as_of or dt.date.today().isoformat()
     probe = openpyxl.load_workbook(input_path, read_only=True)
@@ -978,6 +983,12 @@ def build(input_path, client=None, as_of=None, out_root=None):
     v = read_inputs(input_path, spec)
     co = v["company"]
     eng, ccy, cname = co["engagement_id"], co["currency"], co["client_name"]
+    eng = str(eng).strip() if eng is not None else ""
+    if not eng or eng.lower() == "none" or re.search(r'[<>:"/\\|?*]', eng) or eng in (".", ".."):
+        raise EngagementIdError(f"the Engagement ID on the Company tab of {os.path.basename(input_path)} is "
+                         + (f"not a valid folder name ({eng!r})" if eng else "blank")
+                         + ": enter one (e.g. 2027-5Y-Plan), save the file and run again. It names the output folder.")
+    co["engagement_id"] = eng
     firm = load_firm()
     tax_tab_category_check(v)
 
@@ -1088,7 +1099,11 @@ def main(argv=None):
     a = ap.parse_args(argv)
     if a.client:
         os.environ["BR_CLIENT"] = a.client
-    saved, root = build(a.input, a.client, a.as_of)
+    try:
+        saved, root = build(a.input, a.client, a.as_of)
+    except EngagementIdError as ex:
+        print(f"[Plan] FAIL: {ex}")
+        return 2
     print(f"[Plan] 5-year model: {saved}")
     return 0
 

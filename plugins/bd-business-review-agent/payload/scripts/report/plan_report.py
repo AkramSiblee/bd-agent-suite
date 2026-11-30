@@ -45,6 +45,7 @@ from stamp import firm_profile, reporting_stamp  # noqa: E402
 
 SC = ("Base", "Downside", "Upside")
 LABELS = {}
+FORMATS = {}   # driver -> {"unit", "fmt"} from the pack / the engine's core drivers
 
 
 def label(driver):
@@ -59,6 +60,25 @@ def _load_labels(pj):
     pack = json.load(open(os.path.join(root, "packs", pj["pack"].split(" v")[0], "pack.json"), encoding="utf-8"))
     for k, v in {**pack["drivers"], **CORE_DRIVERS}.items():
         LABELS[k] = v["label"].split(" (")[0]
+        FORMATS[k] = {"unit": v.get("unit"), "fmt": v.get("fmt")}
+
+
+def driver_value(driver, value, unit, ccy):
+    """An assumption value as a reader expects it: 18% not 0.18, Tk 45,000,000 not 45000000, 45 days."""
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return str(value if value is not None else "")
+    meta = FORMATS.get(driver, {})
+    fmt, unit = meta.get("fmt"), (unit or meta.get("unit") or "")
+    if fmt == "pct" or unit == "rate":
+        s = f"{value * 100:,.2f}".rstrip("0").rstrip(".")
+        return f"{s}%"
+    if fmt in ("money", "money2") or unit in ("CCY", ccy, "BDT"):
+        dec = 2 if fmt == "money2" and value != int(value) else 0
+        amt = f"{abs(value):,.{dec}f}"
+        cur = "Tk" if ccy == "BDT" else ccy
+        return f"({cur} {amt})" if value < 0 else f"{cur} {amt}"
+    s = f"{value:,.2f}".rstrip("0").rstrip(".")
+    return f"{s} {unit}" if unit and unit not in ("rate", "CCY") else s
 MON = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
@@ -184,7 +204,8 @@ def build(root, as_of=None):
         by[r["source"]] = by.get(r["source"], 0) + 1
     para("Every driver in the plan carries a source tag. Count of assumption rows by source: "
          + ", ".join(f"{k} {v}" for k, v in sorted(by.items())) + ".")
-    keyrows = [[label(r["driver"]), r["scenario"], str(r["from"] or "all")[:7], str(r["value"]), r["source"], r["confidence"],
+    keyrows = [[label(r["driver"]), r["scenario"], str(r["from"] or "all")[:7],
+                driver_value(r["driver"], r["value"], r.get("unit"), ccy), r["source"], r["confidence"],
                 (r["citation"] or r["engine_note"] or "")[:60]]
                for r in reg if r["source"] in ("MANAGEMENT", "PLACEHOLDER") and r["scenario"] in ("All", "Base")]
     table(["Driver", "Scenario", "From", "Value", "Source", "Confidence", "Citation / note"], keyrows,

@@ -43,6 +43,31 @@ RULES = {
 }
 
 
+
+def _v(x) -> str:
+    """A cell value for the report: blanks (None, NaN, 'nan', '') print as an em dash, never as 'nan'."""
+    if x is None:
+        return "\u2014"
+    t = str(x).strip()
+    return "\u2014" if t == "" or t.lower() in ("nan", "nat", "none") else t
+
+
+def _grouped_issues(issues: list, limit: int = 5) -> list:
+    """(code, je_id, message): population-level issues first; per-entry issues of one code listed one by one up to
+    `limit`, otherwise collapsed into one line with the count and the first entry IDs."""
+    out = [(i.get("error_code", ""), None, i.get("message", "")) for i in issues if not i.get("je_id")]
+    by_code = {}
+    for i in issues:
+        if i.get("je_id"):
+            by_code.setdefault(i.get("error_code", ""), []).append(i)
+    for code, items in by_code.items():
+        if len(items) <= limit:
+            out += [(code, i["je_id"], i.get("message", "")) for i in items]
+        else:
+            ids = ", ".join(str(i["je_id"]) for i in items[:limit])
+            out.append((code, None, f"{len(items)} entries, e.g. {ids}. First: {items[0].get('message', '')}"))
+    return out
+
 def _register_basis() -> str:
     try:
         from audit_suite.core.report_docx import register_basis
@@ -209,13 +234,11 @@ def build_report(payload: dict, output_path: str):
             "The following items were identified during validation and may "
             "affect the reliability of specific rule results. They are "
             "disclosed here rather than silently resolved:"), size=10.5)
-        for issue in validation_issues:
+        for code, je, message in _grouped_issues(validation_issues):
             p = doc.add_paragraph(style="List Bullet")
-            code = issue.get("error_code", "")
-            je = issue.get("je_id")
             prefix = f"[{code}]" + (f" {je} -- " if je else " ")
             _set_font(p.add_run(prefix), size=10, bold=True, color=NAVY)
-            _set_font(p.add_run(issue.get("message", "")), size=10)
+            _set_font(p.add_run(message), size=10)
 
     # -- Key Findings (entries selected for review) ---------------------------
     reviewed = [e for e in entries if e.get("Selected_For_Review")]
@@ -233,8 +256,8 @@ def build_report(payload: dict, output_path: str):
         _add_kv_table(doc, [
             ("Date", e.get("Date", "")),
             ("Entity", e.get("Entity", "")),
-            ("Preparer / Approver", f"{e.get('Preparer', '')} / {e.get('Approver', '')}"),
-            ("Accounts (Dr / Cr)", f"{e.get('Debit_Account', '')} / {e.get('Credit_Account', '')}"),
+            ("Preparer / Approver", f"{_v(e.get('Preparer'))} / {_v(e.get('Approver'))}"),
+            ("Accounts (Dr / Cr)", f"{_v(e.get('Debit_Account'))} / {_v(e.get('Credit_Account'))}"),
             ("Amount", _fmt_amount(e.get("Amount", 0), e.get("Currency", ""))),
             ("Description", e.get("Description", "")),
             ("Rules triggered", e.get("Rules_Triggered", "")),

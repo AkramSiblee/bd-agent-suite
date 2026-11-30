@@ -1,13 +1,13 @@
 # Red-flag thresholds (materiality-scaled, not fixed-dollar)
 
-Confirm once in Phase 0; reuse every cycle. All thresholds here are expressed as percentages or standard deviations rather than fixed currency amounts \u2014 a fixed dollar/euro/rupee threshold breaks the moment this is used for a business of a different size, which defeats the purpose for a tool meant to serve users of any scale, anywhere. Tune sensitivity if the business consistently trips a threshold on normal, explainable seasonality.
+Confirm once in Phase 0; reuse every cycle. All thresholds here are expressed as percentages or standard deviations rather than fixed currency amounts — a fixed dollar/euro/rupee threshold breaks the moment this is used for a business of a different size, which defeats the purpose for a tool meant to serve users of any scale, anywhere. Tune sensitivity if the business consistently trips a threshold on normal, explainable seasonality.
 
 ## Fixed materiality-scaled defaults
 
 | Metric | Default trigger | Notes |
 |---|---|---|
 | Revenue vs. budget | \|variance\| > 10% of budgeted revenue | Tighten to 5% for a mature, predictable business; loosen for an early-stage one |
-| Opex line vs. budget | \|variance\| > 15% of that category's budget, for any single category | Category-level, not just total \u2014 a big miss in one line can hide inside an on-budget total |
+| Opex line vs. budget | \|variance\| > 15% of that category's budget, for any single category | Category-level, not just total — a big miss in one line can hide inside an on-budget total |
 | Gross margin | Move of > 2 percentage points MoM or > 3 points QoQ | Points, not percent-of-percent, and independent of absolute revenue scale |
 | Headcount | Net change > 5% in a single month, or any department > 10% QoQ | Also flag any month with more departures than hires in a department expected to be growing |
 | Cash runway | Falls below 12 months at current burn | Escalate further below 6 months |
@@ -29,15 +29,15 @@ Confirm once in Phase 0; reuse every cycle. All thresholds here are expressed as
 | Organic vs reported gap | Reported growth exceeds organic growth by > 5 pts | Growth is acquisition-driven. Lead with the organic figure. |
 | Industry pack thresholds | Per `industry-kpi-packs.md` | Only for the pack(s) selected in Phase 0 |
 
-## Statistical (trend-based) detection \u2014 the complement to fixed thresholds
+## Statistical (trend-based) detection — the complement to fixed thresholds
 
-Fixed percentage thresholds have a blind spot: they under-flag on metrics that are normally very stable (where even a 6% move is unusual and meaningful) and over-flag on metrics that are normally volatile (where a 12% move is unremarkable). Once roughly 6+ periods of history exist for a metric, compute the trailing mean and standard deviation and flag any value more than **~2 standard deviations** from trend, in addition to the fixed thresholds above. Report both triggers when they disagree \u2014 a metric that trips the statistical check but not the fixed one (or vice versa) is itself informative about how the business's normal variability is changing.
+Fixed percentage thresholds have a blind spot: they under-flag on metrics that are normally very stable (where even a 6% move is unusual and meaningful) and over-flag on metrics that are normally volatile (where a 12% move is unremarkable). Once roughly 6+ periods of history exist for a metric, compute the trailing mean and standard deviation and flag any value more than **~2 standard deviations** from trend, in addition to the fixed thresholds above. Report both triggers when they disagree — a metric that trips the statistical check but not the fixed one (or vice versa) is itself informative about how the business's normal variability is changing.
 
-Before ~6 periods of history exist (e.g., the first two quarters of using this system), rely on the fixed thresholds alone and say so explicitly \u2014 don't compute a standard deviation off two or three data points and present it as meaningful.
+Before ~6 periods of history exist (e.g., the first two quarters of using this system), rely on the fixed thresholds alone and say so explicitly — don't compute a standard deviation off two or three data points and present it as meaningful.
 
 ## Scaling movers by relative size, not absolute size
 
-When ranking the "top movers" for the insight-generation phase, rank by the variance's size **relative to its own base** (e.g., % of revenue, % of the relevant budget line) rather than by raw currency magnitude \u2014 otherwise a large business's routine rounding noise crowds out a smaller business's genuinely significant swings, and the reverse.
+When ranking the "top movers" for the insight-generation phase, rank by the variance's size **relative to its own base** (e.g., % of revenue, % of the relevant budget line) rather than by raw currency magnitude — otherwise a large business's routine rounding noise crowds out a smaller business's genuinely significant swings, and the reverse.
 
 ## How thresholds are used
 

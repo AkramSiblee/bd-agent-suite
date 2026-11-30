@@ -1,6 +1,6 @@
 # Deliverable templates
 
-Follow these structures in Phase 6, scaled per Phase 7. All three deliverables are generated from the same consolidated workbook \u2014 never re-type a figure for the memo or deck that the workbook already computed.
+Follow these structures in Phase 6, scaled per Phase 7. All three deliverables are generated from the same consolidated workbook — never re-type a figure for the memo or deck that the workbook already computed.
 
 ## Global formatting rules (apply to every deliverable, every cadence)
 
@@ -9,7 +9,7 @@ Follow these structures in Phase 6, scaled per Phase 7. All three deliverables a
 - Format numbers per the Phase 0 locale configuration, not per whatever convention a source file happened to use.
 - If multiple currencies/entities are consolidated, state the FX methodology and rates used in the workbook and reference it (don't re-derive it) in the memo/deck.
 
-## Workbook (.xlsx) \u2014 same tab set every cadence, always fully updated
+## Workbook (.xlsx) — same tab set every cadence, always fully updated
 
 **Formula-driven, always (firm rule).** The only typed numbers are input data: the raw records as received (trial
 balance / GL lines, FX rates, bank positions, bookings, the headcount roster, budget lines) on data tabs or in blue
@@ -19,24 +19,24 @@ Constants (days per month, months per year, look-back windows) are named input c
 `verify_workbook.py` runs `scripts/qa/xlsx_audit.py` and fails on any violation; `scripts/reference/meridian_fy2025/
 build_workbook.py` shows the pattern (Data, Bookings, Roster and GL Detail tabs feeding every statement and KPI).
 
-0. **Config & Setup** \u2014 the confirmed Phase 0 decisions in one compact block: reporting currency, fiscal year convention, accounting standard, materiality thresholds, and (if multi-entity) consolidation methodology, each with the date first confirmed. Append a dated line each time a later cycle logs a structural change. This tab is what lets a future cycle skip re-reading the Phase 0 reference files \u2014 read this tab instead when it's already present and no structural change is flagged (see `SKILL.md` Phase 0).
-1. **File Log & Lineage** \u2014 every file received this cycle, its triage classification and confidence tier, and any flags raised (unclassified files, missing categories, continuity gaps)
-2. **Assumptions & Judgment Log** \u2014 every MEDIUM- and LOW-confidence call made this cycle (locale/date/currency assumptions, taxonomy placements, consolidation judgment calls), each with its confidence tier and resolution status. This is the audit trail that lets a human reviewer trust an autonomously-run cycle without redoing the work.
-3. **Taxonomy Map** \u2014 the agreed chart of accounts / KPI taxonomy, with each source file's line items mapped to it, and the accounting standard noted per entity if more than one is in play
-4. **Income Statement** \u2014 full history + current period + budget, with variance columns, in the reporting currency
-5. **Balance Sheet** \u2014 full history + current period, with an articulation check row (Assets = Liabilities + Equity, must read TRUE)
-6. **Cash Flow** \u2014 full history + current period, ending cash linked to the Balance Sheet cash line
-7. **FX & Consolidation** (only if multi-entity/currency) \u2014 rates used, translation method, intercompany eliminations applied and any that couldn't be applied, entity changes mid-period
-8. **Revenue Drivers** \u2014 the new/expansion/churn/price-volume bridge
-9. **Headcount & Opex Detail** \u2014 by department, with hiring/attrition detail and cost-per-head
-10. **KPI Dashboard** \u2014 every metric from the taxonomy's KPI list in one view, trended
-11. **Red Flags & Variance Log** \u2014 every threshold trip (fixed and statistical) this cycle, with the driver-based explanation, and whether it's new or carried over. Add a storyline ID and a priority score (playbook \u00a710), so the memo and deck pull the top 5 from here.
+0. **Config & Setup** — the confirmed Phase 0 decisions in one compact block: reporting currency, fiscal year convention, accounting standard, materiality thresholds, and (if multi-entity) consolidation methodology, each with the date first confirmed. Append a dated line each time a later cycle logs a structural change. This tab is what lets a future cycle skip re-reading the Phase 0 reference files — read this tab instead when it's already present and no structural change is flagged (see `SKILL.md` Phase 0).
+1. **File Log & Lineage** — every file received this cycle, its triage classification and confidence tier, and any flags raised (unclassified files, missing categories, continuity gaps)
+2. **Assumptions & Judgment Log** — every MEDIUM- and LOW-confidence call made this cycle (locale/date/currency assumptions, taxonomy placements, consolidation judgment calls), each with its confidence tier and resolution status. This is the audit trail that lets a human reviewer trust an autonomously-run cycle without redoing the work.
+3. **Taxonomy Map** — the agreed chart of accounts / KPI taxonomy, with each source file's line items mapped to it, and the accounting standard noted per entity if more than one is in play
+4. **Income Statement** — full history + current period + budget, with variance columns, in the reporting currency
+5. **Balance Sheet** — full history + current period, with an articulation check row (Assets = Liabilities + Equity, must read TRUE)
+6. **Cash Flow** — full history + current period, ending cash linked to the Balance Sheet cash line
+7. **FX & Consolidation** (only if multi-entity/currency) — rates used, translation method, intercompany eliminations applied and any that couldn't be applied, entity changes mid-period
+8. **Revenue Drivers** — the new/expansion/churn/price-volume bridge
+9. **Headcount & Opex Detail** — by department, with hiring/attrition detail and cost-per-head
+10. **KPI Dashboard** — every metric from the taxonomy's KPI list in one view, trended
+11. **Red Flags & Variance Log** — every threshold trip (fixed and statistical) this cycle, with the driver-based explanation, and whether it's new or carried over. Add a storyline ID and a priority score (playbook §10), so the memo and deck pull the top 5 from here.
 
 **Conditional tabs.** Add each one when its trigger applies, and keep it in every later cycle once added,
 for comparability:
 
 12. **Adjustments & Non-GAAP Bridge.** Trigger: any one-time item or add-back. Reported operating
-    income \u2192 EBITDA \u2192 Adjusted EBITDA, one row per add-back, with its source (GL account / note),
+    income → EBITDA → Adjusted EBITDA, one row per add-back, with its source (GL account / note),
     category, and how many of the last 6 periods the category has appeared in.
 13. **Liquidity, Debt & Covenants.** Trigger: any borrowing, or runway < 24 months.
     - Facility register: limit, drawn, undrawn, maturity, rate.
@@ -57,7 +57,7 @@ for comparability:
 16. **Industry KPIs.** Trigger: a pack was selected in Phase 0. Show the pack's KPIs, trended, and mark
     any whose input data was missing as "not available".
 
-## Executive memo (.docx) \u2014 depth scales with cadence
+## Executive memo (.docx) — depth scales with cadence
 
 **Monthly (flash):** Executive Summary + KPI table + Top Movers + Red Flags. Two to three pages.
 
@@ -87,9 +87,9 @@ trigger applies:
 
 The Executive Summary leads with at most 5 ranked storylines (playbook §10).
 
-## Board deck (.pptx) \u2014 slide count scales with cadence
+## Board deck (.pptx) — slide count scales with cadence
 
-**Monthly (flash), ~5-7 slides:** Title/Executive Summary \u2192 KPI Dashboard \u2192 Top Movers \u2192 Cash & Runway \u2192 Red Flags.
+**Monthly (flash), ~5-7 slides:** Title/Executive Summary → KPI Dashboard → Top Movers → Cash & Runway → Red Flags.
 
 **Quarterly (full), ~10-12 slides:**
 1. Title / Executive Summary (currency, period, and accounting basis stated on this slide)
@@ -98,7 +98,7 @@ The Executive Summary leads with at most 5 ranked storylines (playbook §10).
 4. Revenue Drivers (bridge/waterfall chart)
 5. Opex & Headcount
 6. Balance Sheet & Cash / Runway
-7. Budget vs. Actual \u2014 variance highlights
+7. Budget vs. Actual — variance highlights
 8. Risks & Red Flags
 9. Outlook / Next-Quarter Focus
 10. Appendix (methodology, data lineage, FX/consolidation note if applicable)

@@ -219,9 +219,7 @@ def build_population_summary(je_headers: pd.DataFrame, scored_jes: list,
     total_n = len(je_headers)
     total_value = float(je_headers["amount"].sum())
     reviewed = [s for s in scored_jes if s.selected_for_review]
-    completeness_notes = [
-        f"[{i.error_code}] {i.message}" for i in validation_issues if i.severity == "warning"
-    ]
+    completeness_notes = _completeness_notes(validation_issues)
     dominant_patterns = []
     cluster_ids = {s.cluster_id for s in scored_jes if s.cluster_id}
     for cid in cluster_ids:
@@ -242,6 +240,28 @@ def build_population_summary(je_headers: pd.DataFrame, scored_jes: list,
         "dominant_patterns": dominant_patterns,
         "data_completeness_notes": completeness_notes,
     }
+
+
+PER_ENTRY_DETAIL_LIMIT = 5
+
+
+def _completeness_notes(validation_issues: list) -> list[str]:
+    """Population-level warnings first (scope notes a reader must see), then per-entry warnings grouped by code:
+    up to PER_ENTRY_DETAIL_LIMIT of one code are listed one by one; more collapse into one line with the count and
+    the first entry IDs (e.g. a single-sided GL extract gives an E002 for every entry)."""
+    warnings = [i for i in validation_issues if i.severity == "warning"]
+    notes = [f"[{i.error_code}] {i.message}" for i in warnings if i.je_id is None]
+    by_code: dict[str, list] = {}
+    for i in warnings:
+        if i.je_id is not None:
+            by_code.setdefault(i.error_code, []).append(i)
+    for code, items in by_code.items():
+        if len(items) <= PER_ENTRY_DETAIL_LIMIT:
+            notes += [f"[{code}] {i.message}" for i in items]
+        else:
+            ids = ", ".join(str(i.je_id) for i in items[:PER_ENTRY_DETAIL_LIMIT])
+            notes.append(f"[{code}] {len(items)} entries, e.g. {ids}. First: {items[0].message}")
+    return notes
 
 
 def export_all(scored_jes: list, je_headers: pd.DataFrame, narratives: dict,

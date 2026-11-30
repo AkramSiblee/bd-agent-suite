@@ -92,6 +92,11 @@ def main():
     # too small) record why in data_completeness_notes. Surface them as disclosed
     # warnings so the Population_Summary never presents a skipped rule as a clean result.
     from audit_suite.je_testing.schemas import ValidationIssue
+    # Notes from the input adapter (e.g. an incomplete holiday calendar, allow-listed routine entries left out,
+    # a single-sided GL extract) are part of the population's scope: disclose them too.
+    for note in config.get("source_notes") or []:
+        validation_issues.append(ValidationIssue(error_code="SOURCE_NOTE", severity="warning", je_id=None, message=note))
+        print(f"       Disclosed: {note}")
     for note in rule_context.get("data_completeness_notes", []):
         validation_issues.append(ValidationIssue(error_code="RULE_NOT_PERFORMED", severity="warning",
                                                  je_id=None, message=note))

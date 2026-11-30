@@ -325,7 +325,7 @@ data-completeness caveats, preparer/reviewer sign-off lines.
 | E001 | blocking | Required field missing from mapped file |
 | E002 | warning | Entry imbalanced (debit ≠ credit) |
 | E003 | warning | Duplicate JE ID detected |
-| E004 | warning | Posting time unavailable — R04 suppressed for this run |
+| E004 | warning | Posting time unavailable — the after-hours part of R04 is suppressed for this run (weekend and holiday tests still run on the posting date) |
 | E005 | warning | Population below Benford minimum — R01/R02 suppressed |
 | E006 | blocking | Column mapping config references a column not found in source file |
 | E007 | warning | Approval-limit table not supplied — R08 suppressed |

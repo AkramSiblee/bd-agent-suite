@@ -1,7 +1,7 @@
 {
   "name": "bd-business-review-agent",
   "displayName": "BD Business Review Agent",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Advisory work for Bangladesh business clients: periodic business reviews from the client's figures (review workbook, memo and board deck), 5-year plans and valuation support, budgets and 13-week cash flow, treasury, business cases and capex appraisal, bank credit packs and capital raising, in English or Bangla.",
   "author": {
     "name": "AkramSiblee"

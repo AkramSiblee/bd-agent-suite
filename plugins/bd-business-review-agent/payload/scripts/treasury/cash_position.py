@@ -230,7 +230,7 @@ def build(client=None, as_of=None, cash13=None):
                                                            f"{s['account_hint'] or 'not found'}); add it to the Accounts tab"))
             continue
         for lvl, msg in s["checks"]:
-            checks.append(chk(f"{acct['id']} ({base}): {msg.split(':')[0].split(' -- ')[0][:60]}", lvl, msg))
+            checks.append(chk(f"{acct['id']} ({base}): {stmt_check_name(msg)}", lvl, msg))
         if s["currency_hint"] != acct["currency"] and s["currency_hint"] != "BDT":
             checks.append(chk(f"{acct['id']} currency", "REVIEW", f"statement says {s['currency_hint']}, register "
                                                                   f"says {acct['currency']}"))
@@ -630,6 +630,19 @@ def write_workbook(res, root):
     saved = brlib.safe_save(wb.save, path)
     res["excel_check"] = X.excel_check(saved, expect)
     return saved
+
+
+def stmt_check_name(msg):
+    """Short name for a statement check, so the printed line is 'name: detail', not the message twice
+    ('Dates in order: Dates in order')."""
+    low = msg.lower()
+    if low.startswith("ocr"):
+        return "OCR reading"
+    for key, name in (("balance break", "running balance"), ("running balance", "running balance"),
+                      ("dates ", "date order"), ("opening balance", "opening balance")):
+        if key in low:
+            return name
+    return msg.split(":")[0].split(" -- ")[0][:60]
 
 
 def main(argv=None):

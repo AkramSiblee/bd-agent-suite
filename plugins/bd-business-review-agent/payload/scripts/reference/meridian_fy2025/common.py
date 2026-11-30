@@ -49,12 +49,18 @@ ORDER = ["S1", "S2", "S3", "S4", "S5"]
 
 
 def n(v):
-    """1,234,567 / -1,234,567 -- the one number format used in memo and deck."""
-    return f"{v:,.0f}"
+    """1,234,567 / -1,234,567 -- the one number format used in memo and deck. Anything that rounds to zero prints
+    '0', never '-0' (a zero one-time-items quarter shown as a negative)."""
+    return "0" if round(v) == 0 else f"{v:,.0f}"
 
 
 def usd(v):
     return f"{n(v)} {CUR}"
+
+
+def result_phrase(v):
+    """'net loss of 460,133 USD' / 'net income of 1,234 USD' -- the word carries the sign, never 'loss of -460,133'."""
+    return f"net loss of {usd(-v)}" if round(v) < 0 else f"net income of {usd(v)}"
 
 
 def musd(v):

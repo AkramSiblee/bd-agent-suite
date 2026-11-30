@@ -28,13 +28,25 @@ def evaluate(je_headers: pd.DataFrame, context: dict) -> list[dict]:
     config = context["config"]
     known_limitation_entities = set(config.get("known_sod_limitation_entities", []))
 
+    # An extract with no approver recorded on ANY entry is a data gap (the field was not exported), not one
+    # control failure per entry: like E004 for posting times, the blank-approver test is suppressed and disclosed,
+    # and approvals are evidenced another way (access log / SoD matrix). The same-person test still runs.
+    approvers = je_headers.get("approver_id", pd.Series(dtype=object))
+    approver_data = bool(approvers.notna().any() and (approvers.dropna().astype(str).str.strip() != "").any())
+    if not approver_data and len(je_headers):
+        context.setdefault("data_completeness_notes", []).append(
+            "No approver is recorded on any entry in the source extract: the R07 blank-approver test is suppressed "
+            "as a data gap (obtain approval evidence from the access log / SoD review); the same-preparer-and-"
+            "approver test still runs.")
+
     flags = []
     for _, row in je_headers.iterrows():
         preparer = row.get("preparer_id")
         approver = row.get("approver_id")
         same_person = pd.notna(preparer) and pd.notna(approver) and str(preparer) == str(approver)
         blank_approver = (
-            (pd.isna(approver) or str(approver).strip() == "")
+            approver_data
+            and (pd.isna(approver) or str(approver).strip() == "")
             and row.get("entry_type") in REQUIRES_EXPLICIT_APPROVER
         )
 

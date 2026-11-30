@@ -83,8 +83,10 @@ the data to ask for, Bangladesh specifics and traps: read it before a plan. If a
   - VAT owing at the start.
 
   Then run `python scripts/plan/cash13_engine.py --input <file> --client <client>` and
-  `python scripts/plan/verify_cash13.py <root>`. VAT payments and due dates come from the tax table (VAT Act rule:
-  quarterly within 15 days of the quarter-end; Friday-Saturday weekend moves the date). Supplementary duty, advance
+  `python scripts/plan/verify_cash13.py <root>`. VAT payments and due dates come from the tax table (VAT Act s.64:
+  from 1 October 2026 a monthly return (Mushak 9.1) for every tax period, with the net VAT paid, within 15 days after
+  the month-end, i.e. by the 15th of the following month; quarterly returns were allowed only for July-September 2026;
+  a Friday-Saturday due date moves to the next working day). Supplementary duty, advance
   tax on imports and public holidays are not modelled; say so when material.
 - **Lender package (E):** run the Plan with the facility's covenants in `00_Plan_Setup` (`min_dscr`, `max_debt_ebitda`)
   and the request in `30_Lender_Brief` (🧠 drafted with the user, 👤 confirmed). Then

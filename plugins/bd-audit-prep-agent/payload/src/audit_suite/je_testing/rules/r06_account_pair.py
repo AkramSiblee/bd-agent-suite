@@ -41,6 +41,8 @@ def evaluate(je_headers: pd.DataFrame, context: dict) -> list[dict]:
         if entity_id in graced_entities or touches(row, intercompany):
             continue
         pair_key = (row["primary_debit_account"], row["primary_credit_account"])
+        if any(pd.isna(k) or str(k).strip() in ("", "nan") for k in pair_key):
+            continue  # single-sided entry (no contra leg in the extract): nothing to pair -- disclosed via E002
         count = pairs.get(pair_key, 0)
         if count < min_occurrences:
             flags.append({

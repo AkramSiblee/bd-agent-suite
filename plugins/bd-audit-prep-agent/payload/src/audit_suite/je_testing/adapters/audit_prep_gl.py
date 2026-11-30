@@ -34,12 +34,33 @@ from audit_suite.je_testing.config_utils import merge_configs
 GL_SHEET = "GL_Journal_Entries"
 
 
+# Source labels that only say "general ledger / journal": they do not identify a sub-ledger interface, so an entry
+# with one of them (or none) that a named person prepared is a manual journal. Sub-ledger feeds (AR, AP, Inventory,
+# Payroll ...) stay "system".
+GENERIC_SOURCES = {"", "nan", "gl", "general ledger", "journal", "general journal", "jv", "journal voucher"}
+
+
 def _entry_type(row) -> str:
     preparer = str(row.get("prepared_by") or "")
     desc = str(row.get("description") or "").lower()
+    source = str(row.get("source_module") or "").strip()
     if preparer.upper() == "SYSTEM-BATCH" or "recurring" in desc:
         return "recurring"
-    return "manual" if str(row.get("source_module") or "").startswith("Manual") else "system"
+    if source.startswith("Manual"):
+        return "manual"
+    if source.lower() in GENERIC_SOURCES and preparer.strip() and preparer.lower() != "nan":
+        return "manual"
+    return "system"
+
+
+def _parse_dates(col: pd.Series) -> pd.Series:
+    """Real dates and ISO text (yyyy-mm-dd) as they are; other text day-first (dd/mm/yyyy, the Bangladesh convention).
+    Day-first is applied only to the leftovers: applied to ISO text it would swap any day of 12 or less."""
+    out = pd.to_datetime(col, format="ISO8601", errors="coerce")
+    rest = out.isna() & col.notna()
+    if rest.any():
+        out.loc[rest] = pd.to_datetime(col[rest].astype(str), format="mixed", dayfirst=True, errors="coerce")
+    return out
 
 
 def build(data_dir: Path, out_workbook: Path, out_config: Path, settings: Path | None = None) -> dict:
@@ -54,8 +75,36 @@ def build(data_dir: Path, out_workbook: Path, out_config: Path, settings: Path |
     entity = cfg.get("entity_id", "ENTITY-01")
     currency = cfg.get("functional_currency", "UNK")
 
+    need = ["entry_id", "account_number", "posting_date", "amount", "debit_credit", "description", "prepared_by"]
+    missing = [c for c in need if c not in gl.columns]
+    if missing:
+        raise SystemExit(f"INPUT ERROR: the GL detail sheet in {tbgl.name} has no column(s) {', '.join(missing)}. "
+                         f"Required: {', '.join(need)}.")
+    for c in ("approved_by", "source_module", "supporting_doc_ref"):
+        if c not in gl.columns:
+            gl[c] = None
+    notes_pre = []
+    # Routine postings the engagement allow-lists (Engagement_Settings: Preparers / Descriptions to exclude) are left
+    # out of the screened population, exactly as the binder's own JE tests skip them -- and the count is disclosed.
+    jt_cfg = cfg.get("je_testing", {}) or {}
+    allow_prep = {str(x).strip().upper() for x in (jt_cfg.get("allow_listed_preparers") or []) if str(x).strip()}
+    allow_desc = [str(x).strip().lower() for x in (jt_cfg.get("allow_listed_descriptions_contains") or []) if str(x).strip()]
+    if allow_prep or allow_desc:
+        prep = gl["prepared_by"].fillna("").astype(str).str.strip().str.upper()
+        desc = gl["description"].fillna("").astype(str).str.lower()
+        routine = prep.isin(allow_prep) | desc.apply(lambda d: any(a in d for a in allow_desc))
+        n_routine = int(gl.loc[routine, "entry_id"].nunique())
+        if n_routine:
+            notes_pre.append(f"{n_routine} routine entries allow-listed in the engagement settings (preparers "
+                             f"{', '.join(sorted(allow_prep)) or '-'}; descriptions {', '.join(allow_desc) or '-'}) are "
+                             "left out of the JE screen, as in the binder's JE tests.")
+        gl = gl.loc[~routine].reset_index(drop=True)
     is_debit = gl["debit_credit"].astype(str).str.upper().str.startswith("D")
-    posting = pd.to_datetime(gl["posting_date"])
+    posting = _parse_dates(gl["posting_date"])
+    if posting.isna().any():
+        bad = gl.loc[posting.isna(), ["entry_id", "posting_date"]].head(5).to_dict("records")
+        raise SystemExit(f"INPUT ERROR: {int(posting.isna().sum())} GL posting date(s) in {tbgl.name} could not be read "
+                         f"(use a real date or dd/mm/yyyy), e.g. {bad}.")
     je = pd.DataFrame({
         "Document Number": gl["entry_id"].astype(str),
         "Line Item": gl.groupby("entry_id").cumcount() + 1,
@@ -85,7 +134,7 @@ def build(data_dir: Path, out_workbook: Path, out_config: Path, settings: Path |
                            "Period_End": [m.end_time.date() for m in months]})
     sheets = {GL_SHEET: je, "Chart_of_Accounts": coa, "Entity_Structure": entities, "Fiscal_Calendar": fiscal}
 
-    notes = []
+    notes = list(notes_pre)
     access = data_dir / files.get("access_log_workbook", "A7_Access_Activity_Log.xlsx")
     if access.is_file():
         log = pd.read_excel(access, sheet_name=files.get("access_log_sheet", 0))
@@ -118,13 +167,15 @@ def build(data_dir: Path, out_workbook: Path, out_config: Path, settings: Path |
         "large_entry_no_doc_threshold": jt.get("large_entry_no_doc_threshold"),
     }
     overlay = {k: v for k, v in overlay.items() if v is not None}
-    out_config = Path(out_config); out_config.parent.mkdir(parents=True, exist_ok=True)
-    out_config.write_text("# Derived from the audit-prep engagement_config.yaml by audit_suite.je_testing.adapters.audit_prep_gl\n"
-                          + yaml.safe_dump(overlay, sort_keys=False), encoding="utf-8")
     single_sided = int((je.groupby("Document Number").size() == 1).sum())
     if single_sided:
         notes.append(f"{single_sided} of {je['Document Number'].nunique()} entries are single-line (no contra leg in the "
-                     "extract); the JE engine will disclose them as unbalanced (E002) and R06 cannot pair accounts.")
+                     "extract); the JE engine discloses them as unbalanced (E002) and R06 cannot pair accounts.")
+    if notes:
+        overlay["source_notes"] = notes   # disclosed in the workpaper's Population_Summary (je_testing/main.py)
+    out_config = Path(out_config); out_config.parent.mkdir(parents=True, exist_ok=True)
+    out_config.write_text("# Derived from the audit-prep engagement_config.yaml by audit_suite.je_testing.adapters.audit_prep_gl\n"
+                          + yaml.safe_dump(overlay, sort_keys=False), encoding="utf-8")
     return {"workbook": out_workbook, "config_overlay": out_config, "sheet": GL_SHEET, "notes": notes,
             "entries": int(je["Document Number"].nunique())}
 

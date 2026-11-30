@@ -10,11 +10,15 @@ Phase 1 / 2.5 helper -- deterministic first pass over whatever is in the resolve
 Works on one multi-tab workbook (the standard case) or several files (tabs pooled per category).
 docx/pdf/pptx inputs are listed as "needs extraction" -- Claude extracts those itself (Phase 1).
 
-Writes to the resolved outputs folder:
-  <Period>_Data_Validation_Report.xlsx   one sheet, skimmable in seconds (Phase 2.5)
-  _input_profile.json                    machine-readable profile, so a resumed or fresh agent can
+Writes to the resolved outputs folder (Advisory Suite layout):
+  <Period>/1_Validation/<Period>_Intake_Data_Validation_Report.xlsx   one sheet, skimmable in seconds (Phase 2.5)
+  <Period>/_handoff/validation.json      machine-readable profile, so a resumed or fresh agent can
                                          continue Phase 3 without re-deriving the triage
 Prints a short summary only -- never raw rows.
+
+Fiscal year (period label, YTD tests): the 00_Company_Config tab's "Fiscal Year Start Month" if the input has one,
+else income_year_start_month (or fiscal_year_end) in the client's Client-Profile.json, else the Bangladesh income year
+(July - June) -- the last is flagged REVIEW so the user confirms it (banks and finance companies use the calendar year).
 
 --notes JSON format: [{"tier": "LOW", "item": "...", "detail": "..."}, ...]
 """
@@ -42,6 +46,7 @@ del _bd_licence_check
 import argparse
 import json
 import os
+import re
 import sys
 from collections import Counter, defaultdict
 from datetime import date
@@ -133,6 +138,11 @@ def profile(inputs_dir):
                 if cat == "00_Company_Config":
                     t["config_rows"] = [{k: (str(v) if v is not None else None) for k, v in r.items()}
                                         for r in rows]
+                if meta["hidden"] or brlib.SCRATCH_TAB_RE.search(t["tab"]):
+                    # a hidden sheet or a "Copy of ..." / "Sheet1" tab is never a source while a visible tab of the
+                    # same category exists (playbook 2.11); analyse() decides, and it is LOW if it is the only one
+                    t["ignored"] = "hidden sheet" if meta["hidden"] else "tab name looks like a copy / scratch work"
+                    t["confidence"] = "LOW"
                 t["shape_checks"] = shape_checks(t, cat, headers, rows, colmap, pcol, meta)
                 if meta.get("conversion"):
                     t["imported_from"] = meta["conversion"]
@@ -142,14 +152,21 @@ def profile(inputs_dir):
                 tables.append(t)
         except Exception as e:  # corrupt / password-protected / still syncing
             unreadable.append({"file": os.path.basename(path), "error": f"{type(e).__name__}: {e}"})
-    fy_start = config_fy_start([r for t in tables for r in t.get("config_rows", [])])
+    fy = resolve_fy_start([r for t in tables if not t.get("ignored") for r in t.get("config_rows", [])], inputs_dir)
     for t, rows, colmap, pcol in deferred:
-        t["shape_checks"] += gl_checks(t, rows, colmap, pcol, fy_start)
+        t["shape_checks"] += gl_checks(t, rows, colmap, pcol, fy["month"])
     return {"inputs_dir": inputs_dir, "files": [os.path.basename(f) for f in files], "tables": tables,
-            "needs_extraction": needs_extraction, "unreadable": unreadable}
+            "needs_extraction": needs_extraction, "unreadable": unreadable, "fy_start": fy}
 
 
-ACTUALS = ("01_GL_TrialBalance", "02_CashBank_Position")
+# Tabs whose rows are actuals: rows dated after the file's main period range are forecast leakage (playbook 2.12).
+ACTUALS = ("01_GL_TrialBalance", "02_CashBank_Position", "04_Revenue_Bookings")
+MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+               "November", "December"]
+# IAS 29 watch list (IPTF / Big-4 lists, 2024-2025) -- currency: country. Confirm against the current list each year.
+HYPERINFLATIONARY = {"TRY": "Turkey", "ARS": "Argentina", "VES": "Venezuela", "LBP": "Lebanon", "IRR": "Iran",
+                     "ZWL": "Zimbabwe", "ZWG": "Zimbabwe", "SSP": "South Sudan", "SDG": "Sudan", "SYP": "Syria",
+                     "ETB": "Ethiopia", "HTG": "Haiti"}
 
 
 def chk(check, scope, result, detail):
@@ -176,18 +193,31 @@ def outlier_periods(rows, pcol):
 
 
 def config_fy_start(config_rows):
+    """Fiscal Year Start Month from the 00_Company_Config rows, or None when the input has no such value."""
     for r in config_rows:
         v = str(r.get("Fiscal Year Start Month") or "").strip()
-        names = ["january", "february", "march", "april", "may", "june", "july", "august", "september",
-                 "october", "november", "december"]
-        for i, name in enumerate(names, start=1):  # "January", "Apr", "Sept"
-            if len(v) >= 3 and name.startswith(v.lower().rstrip(".")):
+        for i, name in enumerate(MONTH_NAMES, start=1):  # "January", "Apr", "Sept"
+            if len(v) >= 3 and name.lower().startswith(v.lower().rstrip(".")):
                 return i
         try:
-            return int(float(v))
+            m = int(float(v))
         except ValueError:
-            pass
-    return 1
+            continue
+        if 1 <= m <= 12:
+            return m
+    return None
+
+
+def resolve_fy_start(config_rows, inputs_dir):
+    """{"month", "source", "profile_month"}: config tab first, then Client-Profile.json, then the Bangladesh income year."""
+    prof, ppath = brlib.client_profile(inputs_dir)
+    pm = brlib.profile_fy_start(prof) if prof else None
+    cm = config_fy_start(config_rows)
+    if cm:
+        return {"month": cm, "source": "00_Company_Config tab", "profile_month": pm}
+    if pm:
+        return {"month": pm, "source": "Client-Profile.json", "profile_month": pm}
+    return {"month": brlib.BD_INCOME_YEAR_START, "source": "default", "profile_month": None}
 
 
 def amount(row, colmap, headers):
@@ -206,11 +236,7 @@ def signed_amount_col(colmap, headers):
 
 def shape_checks(t, cat, headers, rows, colmap, pcol, meta):
     """Data-shape traps from complex-scenarios-playbook.md section 2 that apply to any tab."""
-    out, src = [], t["source"]
-    if meta["hidden"] or brlib.SCRATCH_TAB_RE.search(t["tab"]):
-        out.append(chk("Hidden / scratch tab", src, "REVIEW",
-                       ("Hidden sheet" if meta["hidden"] else "Tab name looks like scratch work") +
-                       " -- exclude unless it is the only source for its category (playbook 2.11)"))
+    out, src = [], t["source"]   # hidden / scratch tabs are reported by analyse(), which knows whether they are used
     period_headers = [h for h in headers if brlib.to_period(h)]
     if len(period_headers) >= 3:
         out.append(chk("Months laid out as columns", src, "REVIEW",
@@ -220,12 +246,20 @@ def shape_checks(t, cat, headers, rows, colmap, pcol, meta):
     if scale:
         out.append(chk("Unit scale stated", src, "REVIEW",
                        f"'{scale.group(0)}' found in title/headers -- scale to actual units (playbook 2.5)"))
-    errors = Counter(v.strip() for r in rows for v in r.values()
-                     if isinstance(v, str) and v.strip() in brlib.EXCEL_ERRORS)
+    errors, where = Counter(), []
+    for i, r in enumerate(rows):
+        for j, h in enumerate(headers):
+            v = r.get(h)
+            if isinstance(v, str) and v.strip() in brlib.EXCEL_ERRORS:
+                errors[v.strip()] += 1
+                if len(where) < 5:
+                    where.append(error_location(t, meta, i, j, h, r, colmap, pcol))
     if errors:
+        n_err = sum(errors.values())
         out.append(chk("Excel error values", src, "FAIL",
-                       f"{sum(errors.values())} cells ({', '.join(f'{k} x{n}' for k, n in errors.items())}) -- "
-                       f"treat as missing, never zero; source workbook broken upstream (playbook 2.6)"))
+                       f"{n_err} cells ({', '.join(f'{k} x{n}' for k, n in errors.items())}) at "
+                       f"{'; '.join(where)}{' ...' if n_err > len(where) else ''} -- treat as missing, never zero; "
+                       f"source workbook broken upstream (playbook 2.6)"))
     if pcol:
         adj = sum(1 for r in rows if isinstance(r.get(pcol), str) and brlib.ADJ_PERIOD_RE.search(r.get(pcol)))
         if adj:
@@ -239,16 +273,19 @@ def shape_checks(t, cat, headers, rows, colmap, pcol, meta):
                            f"{', '.join(future)}: after today or after the file's main period range, with few rows "
                            f"-- likely forecast leakage; exclude from actuals (playbook 2.12)"))
     ecol, ccol = colmap.get("Entity Code"), colmap.get("Currency")
-    if ecol and ccol and cat in ("01_GL_TrialBalance", "03_Headcount", "04_Revenue_Bookings", "05_Budget_Forecast"):
+    if ecol and ccol and cat in ("01_GL_TrialBalance", "02_CashBank_Position", "03_Headcount", "04_Revenue_Bookings",
+                                 "05_Budget_Forecast"):
         per_ent = defaultdict(set)
         for r in rows:
             if r.get(ccol):
                 per_ent[str(r.get(ecol))].add(str(r.get(ccol)))
         for ent, ccys in sorted(per_ent.items()):
             if len(ccys) > 1:
+                how = ("translate each foreign-currency account at the period-end (closing) rate before tying cash to "
+                       "the bank and the GL" if cat == "02_CashBank_Position"
+                       else "translate each row to functional currency at the same-period rate")
                 out.append(chk("Mixed currencies within an entity", f"{src} / {ent}", "REVIEW",
-                               f"{', '.join(sorted(ccys))} -- translate each row to functional currency at the "
-                               f"same-period rate (playbook 2.8)"))
+                               f"{', '.join(sorted(ccys))} -- {how} (playbook 2.8)"))
     if cat in ("01_GL_TrialBalance", "05_Budget_Forecast") and colmap.get("Account Name"):
         acode = colmap.get("Account Code")
         subt = [r for r in rows if brlib.SUBTOTAL_RE.search(str(r.get(colmap["Account Name"]) or ""))
@@ -262,6 +299,21 @@ def shape_checks(t, cat, headers, rows, colmap, pcol, meta):
     if cat == "06_FX_Rates":
         out += fx_checks(src, rows, colmap)
     return out
+
+
+def error_location(t, meta, i, j, header, row, colmap, pcol):
+    """'05_Budget_Forecast!G123 (HQ01, 2025-10, account 6300, Amount)' -- where an Excel error cell sits."""
+    from openpyxl.utils import get_column_letter
+    rn = meta.get("row_numbers") or []
+    cell = f"{get_column_letter(j + 1)}{rn[i]}" if i < len(rn) else f"data row {i + 1}"
+    ctx = [str(row.get(colmap[c])) for c in ("Entity Code",) if colmap.get(c) and row.get(colmap[c]) not in (None, "")]
+    if pcol and row.get(pcol) not in (None, ""):
+        ctx.append(brlib.to_period(row.get(pcol)) or str(row.get(pcol)))
+    acct = colmap.get("Account Code") or colmap.get("Account Name")
+    if acct and row.get(acct) not in (None, ""):
+        ctx.append(f"account {row.get(acct)}")
+    ctx.append(f"column '{header}'")
+    return f"{meta.get('sheet') or t['tab']}!{cell} ({', '.join(ctx)})"
 
 
 def gl_checks(t, rows, colmap, pcol, fy_start):
@@ -436,17 +488,23 @@ def tb_imbalances(rows, colmap, pcol, skip_periods=()):
 
 
 def analyse(prof):
-    by_cat = defaultdict(list)
+    by_cat, ignored = defaultdict(list), defaultdict(list)
     for t in prof["tables"]:
-        by_cat[t["category"]].append(t)
+        (ignored if t.get("ignored") else by_cat)[t["category"]].append(t)
+    for cat, ts in ignored.items():   # a hidden / copy tab is a source only when nothing visible covers its category
+        if cat and cat not in by_cat:
+            by_cat[cat] = ts
+            for t in ts:
+                t["used_as_only_source"] = True
+    used = [t for t in prof["tables"] if not t.get("ignored") or t.get("used_as_only_source")]
 
     def union(cat, field):
         return sorted({x for t in by_cat.get(cat, []) for x in t[field]})
 
     config_rows = [r for t in by_cat.get("00_Company_Config", []) for r in t.get("config_rows", [])]
     config_entities = sorted({r.get("Entity Code") for r in config_rows if r.get("Entity Code")})
-    all_entities = config_entities or sorted({e for t in prof["tables"] for e in t["entities"]})
-    all_currencies = sorted({c for t in prof["tables"] for c in t["currencies"]})
+    all_entities = config_entities or sorted({e for t in used for e in t["entities"]})
+    all_currencies = sorted({c for t in used for c in t["currencies"]})
     multi = {"multi_entity": len(all_entities) > 1, "multi_currency": len(all_currencies) > 1}
 
     expected = []
@@ -460,8 +518,10 @@ def analyse(prof):
             status = "Not needed"
         else:
             status = "Missing"
+        skipped = [t for t in ignored.get(cat, []) if not t.get("used_as_only_source")]
         expected.append({"category": cat, "status": status,
-                         "matched": "; ".join(f'{t["source"]} ({t["confidence"]})' for t in hits)})
+                         "matched": "; ".join(f'{t["source"]} ({t["confidence"]})' for t in hits)
+                         + "".join(f'; ignored: {t["source"]} ({t["ignored"]}, LOW)' for t in skipped)})
 
     leak = {p for t in by_cat.get("01_GL_TrialBalance", []) for p in t.get("outlier_periods", [])}
     gl_periods = [p for p in union("01_GL_TrialBalance", "periods") if p <= f"{date.today():%Y-%m}" and p not in leak]
@@ -504,7 +564,21 @@ def analyse(prof):
                          "detail": f"No FX rates for GL periods: {', '.join(missing)}"})
 
     checks = []
-    for t in prof["tables"]:
+    fy = prof.get("fy_start") or {"month": brlib.BD_INCOME_YEAR_START, "source": "default", "profile_month": None}
+    if fy["source"] == "default":
+        checks.append(chk("Fiscal year start", "all entities", "REVIEW",
+                          f"No 00_Company_Config tab and no income_year_start_month in Client-Profile.json -- assumed "
+                          f"the Bangladesh income year ({MONTH_NAMES[fy['month'] - 1]} - "
+                          f"{MONTH_NAMES[(fy['month'] - 2) % 12]}); confirm it (banks and finance companies use the "
+                          f"calendar year)"))
+    elif fy["source"] == "Client-Profile.json":
+        checks.append(chk("Fiscal year start", "all entities", "INFO",
+                          f"{MONTH_NAMES[fy['month'] - 1]}, from the {fy['source']} (no 00_Company_Config tab)"))
+    elif fy.get("profile_month") and fy["profile_month"] != fy["month"]:
+        checks.append(chk("Fiscal year start", "00_Company_Config", "REVIEW",
+                          f"Config tab says {MONTH_NAMES[fy['month'] - 1]}, Client-Profile.json says "
+                          f"{MONTH_NAMES[fy['profile_month'] - 1]} -- the config tab is used; correct whichever is wrong"))
+    for t in used:
         for imb in t.get("tb_imbalances", []):
             if imb["entity"] in one_line:  # P&L-only management accounts never balance (playbook 3.2)
                 continue
@@ -537,18 +611,57 @@ def analyse(prof):
                        "result": "PASS", "detail": ""})
     # Data-shape and group-structure traps (complex-scenarios-playbook.md, marked ⚙ there).
     for t in prof["tables"]:
-        checks.extend(t.get("shape_checks", []))
+        if t.get("ignored"):
+            cat = t["category"] or "its category"
+            if t.get("used_as_only_source"):
+                detail = (f"{t['ignored'].capitalize()} -- the only {cat} source, so it is used at LOW confidence; "
+                          f"confirm it is current (playbook 2.11)")
+            else:
+                others = ", ".join(x["tab"] for x in by_cat.get(t["category"], []))
+                detail = (f"{t['ignored'].capitalize()} -- ignored, not a source: the visible tab {others} is used for "
+                          f"{cat}; counting both would double-count (playbook 2.11)")
+            checks.append(chk("Hidden / scratch tab", t["source"], "REVIEW", detail))
+        if t in used:
+            checks.extend(t.get("shape_checks", []))
     checks.extend(config_checks(config_rows))
     for e in dormant:
         checks.append(chk("Dormant / holding entity", e, "INFO",
                           "Balance sheet only, no P&L activity -- consolidate the balance sheet; no headcount, bookings "
                           "or budget expected (playbook 3.7)"))
 
-    fy_start = config_fy_start(config_rows)
+    questions = hyperinflation_items(used, config_rows, all_currencies, checks)
     return {"entities": all_entities, "currencies": all_currencies, **multi, "expected": expected,
-            "gaps": gaps, "checks": checks, "gl_periods": gl_periods, "fy_start_month": fy_start,
+            "gaps": gaps, "checks": checks, "questions": questions, "gl_periods": gl_periods,
+            "fy_start_month": fy["month"], "fy_start_source": fy["source"],
             "reporting_currency": next((r.get("Reporting Currency") for r in config_rows
                                         if r.get("Reporting Currency")), None)}
+
+
+def hyperinflation_items(used, config_rows, currencies, checks):
+    """IAS 29: an entity whose currency is on the hyperinflation watch list needs a general price index to be restated.
+    No index in the input -> a LOW question for the checkpoint (restate, or present unrestated with a caveat)."""
+    index_re = re.compile(r"cpi|price index|inflation index", re.I)
+    has_index = any(index_re.search(" ".join([t["tab"]] + t.get("extra_columns", []))) for t in used)
+    ent_ccy = defaultdict(list)
+    for r in config_rows:
+        if r.get("Functional Currency") and r.get("Entity Code"):
+            ent_ccy[str(r["Functional Currency"]).strip().upper()].append(str(r["Entity Code"]))
+    out = []
+    for ccy in sorted(c for c in {str(x).upper() for x in currencies} if c in HYPERINFLATIONARY):
+        country, ents = HYPERINFLATIONARY[ccy], ", ".join(sorted(ent_ccy.get(ccy, []))) or f"entities in {ccy}"
+        if has_index:
+            checks.append(chk("Hyperinflationary economy (IAS 29)", f"{ents} ({country})", "INFO",
+                              f"{ccy} is on the IAS 29 watch list; a price-index series is in the input -- restate "
+                              f"the {country} figures before translation (playbook 4.1)"))
+            continue
+        checks.append(chk("Hyperinflationary economy (IAS 29)", f"{ents} ({country})", "REVIEW",
+                          f"{ccy} is on the IAS 29 hyperinflation watch list and the input has no general price index "
+                          f"-- question for the checkpoint (section 5, LOW) (playbook 4.1)"))
+        out.append({"tier": "LOW", "item": f"{country} ({ents}): hyperinflation, no price index supplied",
+                    "detail": f"{ccy} is on the IAS 29 watch list (confirm against the current IPTF list). Supply a "
+                              f"general price index so {ents} can be restated under IAS 29, or confirm it is presented "
+                              f"unrestated with a 'not restated for hyperinflation' caveat in the memo and deck."})
+    return out
 
 
 def write_report(path, period, prof, an, notes):
@@ -590,6 +703,9 @@ def write_report(path, period, prof, an, notes):
     line(f"Entities: {', '.join(an['entities']) or 'none detected'}  |  Currencies: "
          f"{', '.join(an['currencies']) or 'none detected'}  |  Reporting currency (config): "
          f"{an['reporting_currency'] or 'not stated'}")
+    fy_src = an.get("fy_start_source", "")
+    line(f"Fiscal year starts: {MONTH_NAMES[an['fy_start_month'] - 1]} ("
+         + ("not stated: Bangladesh income-year default, confirm" if fy_src == "default" else fy_src) + ")")
     line("Status: AWAITING USER CONFIRMATION -- nothing has been consolidated yet (Phase 2.5 checkpoint).")
 
     section("1. Expected vs received")
@@ -625,7 +741,8 @@ def write_report(path, period, prof, an, notes):
 
     section("5. Judgment items for review (LOW = needs your answer; MEDIUM = worth a glance)")
     line("Tier", "Item", "Detail", header=True)
-    for n in notes or [{"tier": "", "item": "No judgment items recorded", "detail": ""}]:
+    for n in (an.get("questions") or []) + (notes or []) or [{"tier": "", "item": "No judgment items recorded",
+                                                                "detail": ""}]:
         line(n.get("tier", ""), n.get("item", ""), n.get("detail", ""), status_col=1)
 
     for letter, width in zip("ABCDEFGH", (34, 22, 40, 10, 22, 26, 14, 40)):
@@ -690,7 +807,8 @@ def main():
     print(f"Inputs: {inputs_dir}  ({len(prof['files'])} file(s))")
     if len(prof["files"]) > 1:
         print("[INFO] More than one input file -- tabs pooled per category (one workbook is the standard case).")
-    print(f"Period label: {period}  |  Entities: {', '.join(an['entities'])}  |  Currencies: "
+    print(f"Period label: {period}  |  Fiscal year starts: {MONTH_NAMES[an['fy_start_month'] - 1]} "
+          f"({an['fy_start_source']})  |  Entities: {', '.join(an['entities'])}  |  Currencies: "
           f"{', '.join(an['currencies'])}")
     for e in an["expected"]:
         print(f"  {e['status']:<11} {e['category']:<24} {e['matched']}")
@@ -708,6 +826,8 @@ def main():
     for c in an["checks"]:
         if c["result"] != "PASS":
             print(f"  - [{c['result']}] {c['check']} @ {c['scope']}: {c['detail']}")
+    for q in an.get("questions", []):
+        print(f"  ? [{q['tier']}] {q['item']}: {q['detail']}")
     if not args.no_report:
         written = write_report(os.path.join(val_dir, f"{period}_Intake_Data_Validation_Report.xlsx"),
                                period, prof, an, notes)

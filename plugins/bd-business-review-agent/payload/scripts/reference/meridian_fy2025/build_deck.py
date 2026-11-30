@@ -31,7 +31,7 @@ from pptx.enum.text import PP_ALIGN
 from pptx.util import Pt
 
 from common import (BS, CF, CUR, DEC, ENG_ROOT, FYL, FYN, HEADLINES, JAN, KPI, META, MON, ORDER, P, PL, PROFILE, Q,
-                    REPORT_STAMP, REVIEW_DIR, WORKBOOK, brlib, gm_ex_hw, lfl, m, n, pct, qsum, usd)
+                    REPORT_STAMP, REVIEW_DIR, WORKBOOK, brlib, gm_ex_hw, lfl, m, n, pct, qsum, result_phrase, usd)
 from pptx_kit import Deck  # noqa: E402  (path set by common)
 
 D = Deck(PROFILE, f"{META['company']}  |  {FYL} (1 Jan - 31 Dec {META['fy']})  |  {CUR}  |  US GAAP / IFRS / Ind AS "
@@ -58,8 +58,8 @@ rif_hw = sum(x[3] for x in m["rif"] if "hardware" in x[2].lower())
 
 # 1 ------------------------------------------------------------------ title / executive summary
 s = new_slide(None, dark=True, notes=(
-    f"{FYL} closed with revenue of {usd(FYN['revenue'])} and Adjusted EBITDA of {usd(FYN['adj_ebitda'])}. The net loss "
-    f"of {usd(FYN['net_income'])} is the cost of exiting hardware. Year-end cash includes the revolver draw."))
+    f"{FYL} closed with revenue of {usd(FYN['revenue'])} and Adjusted EBITDA of {usd(FYN['adj_ebitda'])}. The "
+    f"{result_phrase(FYN['net_income'])} is the cost of exiting hardware. Year-end cash includes the revolver draw."))
 tb(s, 0.6, 0.6, 12, 0.6, META["company"].upper(), 16, True, RGBColor(0x8F, 0xB9, 0xC9), BODY)
 tb(s, 0.6, 1.1, 12, 1.0, f"{FYL} Annual Business Review", 40, True, WHITE, HEAD)
 tb(s, 0.6, 2.05, 12, 0.9, f"Fiscal period 1 Jan - 31 Dec {META['fy']}  |  Reporting currency {CUR}  |  "

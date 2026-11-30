@@ -89,9 +89,10 @@ def check_missing_time(df: pd.DataFrame) -> tuple[pd.DataFrame, list[ValidationI
         issues.append(ValidationIssue(
             error_code="E004", severity="warning", je_id=None,
             message="No posting-time column found anywhere in the source "
-                    "file. R04 (weekend/after-hours posting) is suppressed "
-                    "for the entire population and must be disclosed in the "
-                    "Population Summary -- not silently skipped."))
+                    "file. The after-hours part of R04 is suppressed for the "
+                    "entire population (weekend and holiday tests still run on "
+                    "the posting date) and must be disclosed in the Population "
+                    "Summary -- not silently skipped."))
         return df, issues
 
     df["time_data_available"] = True
@@ -106,10 +107,10 @@ def check_missing_time(df: pd.DataFrame) -> tuple[pd.DataFrame, list[ValidationI
             issues.append(ValidationIssue(
                 error_code="E004", severity="warning", je_id=None,
                 message=f"Entity '{entity_id}': posting time is unavailable for "
-                        f"{pct_missing:.0%} of entries. R04 (weekend/after-hours "
-                        f"posting) is suppressed for this entity and must be "
-                        f"disclosed in the Population Summary -- not silently "
-                        f"skipped."))
+                        f"{pct_missing:.0%} of entries. The after-hours part of R04 "
+                        f"is suppressed for this entity (weekend and holiday tests "
+                        f"still run on the posting date) and must be disclosed in "
+                        f"the Population Summary -- not silently skipped."))
         elif pct_missing > 0:
             df.loc[(df["entity_id"] == entity_id) & (df["posting_time"].isna()),
                     "time_data_available"] = False

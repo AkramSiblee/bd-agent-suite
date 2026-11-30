@@ -12,7 +12,7 @@ from pathlib import Path
 
 from audit_suite.core.layout import tidy_engagement
 from audit_suite.core.manifest import SuiteManifest, load_manifest
-from audit_suite.core.paths import MODULES, input_dir, suite_output_dir, suite_working_dir, working_dir
+from audit_suite.core.paths import MODULES, PACKAGE_DIR, input_dir, suite_output_dir, suite_working_dir, working_dir
 from audit_suite.core.registry import REGISTRY, Plan, act
 
 # Status vocabulary shown in the Suite Index (never "passed"/"clean": a module can
@@ -59,6 +59,10 @@ class RunResult:
 
 def _run_step(module: str, n: int, step, home: Path, log_dir: Path) -> StepResult:
     env = {**os.environ, "AUDIT_SUITE_HOME": str(home), "PYTHONIOENCODING": "utf-8"}
+    # Pin every step to THIS checkout's code: the step runs in the module's working folder, so a relative PYTHONPATH
+    # (e.g. "src") would no longer resolve, and another installed copy of audit_suite (another edition) could run instead.
+    src = str(PACKAGE_DIR.parent)
+    env["PYTHONPATH"] = os.pathsep.join([src] + [p for p in env.get("PYTHONPATH", "").split(os.pathsep) if p and p != src])
     log = log_dir / f"{module}_{n:02d}.log"
     t0 = time.monotonic()
     cwd = working_dir(module, home)

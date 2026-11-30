@@ -59,6 +59,18 @@ def wk(iso):
     return f"{x.day} {x:%b}"
 
 
+def vat_due_text(st):
+    """The due-date rule the engine used (cash13.json sales_tax, from the tax table's vat_filing_rules entry)."""
+    days = st.get("due_days_after_period_end")
+    if st.get("filing") == "quarterly":
+        return f"return and net VAT within {days or 15} days after the quarter-end"
+    if days:
+        d = int(days)
+        suffix = "th" if 10 <= d % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(d % 10, "th")
+        return f"Mushak 9.1 return and net VAT by the {d}{suffix} of the following month"
+    return "by the end of the following month"
+
+
 def findings(c):
     ccy, B, S = c["currency"], c["scenarios"]["Base"]["summary"], c["scenarios"]["Stress"]["summary"]
     st = c["settings"]
@@ -118,7 +130,7 @@ def build(root):
                 widths=[3.6] + [2.6] * (hi - lo + 1), bold_rows=(3,))
     M.para(f"Detail: every receipt and payment, with its source, is on the Schedule tab of {c['workbook']}; "
            f"{c['sales_tax']['type']} returns are filed {c['sales_tax']['filing']} and paid on the VAT Act due date ("
-           + ("15 days after the quarter-end" if c['sales_tax']['filing'] == "quarterly" else "end of the following month")
+           + vat_due_text(c['sales_tax'])
            + "; a Friday-Saturday due date moves to the next working day).", italic=True)
     M.footer([f"{client} | 13-week cash flow {span} | {ccy} | {c['framework']} | Forecast", st])
     memo = M.save(os.path.join(out_dir, f"{eng}_Cash13_Report_{ccy}.docx"))

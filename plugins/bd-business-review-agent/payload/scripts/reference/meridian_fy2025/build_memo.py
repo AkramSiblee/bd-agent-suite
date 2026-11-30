@@ -26,7 +26,7 @@ import os
 from docx.shared import Pt  # noqa: F401
 
 from common import (BS, CF, CUR, DEC, ENG_ROOT, FYL, FYN, HEADLINES, JAN, KPI, META, MON, ORDER, P, PL, PROFILE, Q,
-                    REPORT_STAMP, REVIEW_DIR, WORKBOOK, brlib, gm_ex_hw, lfl, m, n, pct, qsum, usd)
+                    REPORT_STAMP, REVIEW_DIR, WORKBOOK, brlib, gm_ex_hw, lfl, m, n, pct, qsum, result_phrase, usd)
 from docx_kit import MemoDoc  # noqa: E402  (path set by common)
 
 M = MemoDoc(PROFILE)
@@ -77,7 +77,7 @@ doc.add_heading("1. Executive summary", 1)
 before = ("before those items the group made a profit every month"
           if all(v > 0 for v in monthly_pre_one_time_ni) else "")
 para(f"{FYL} revenue was {usd(FYN['revenue'])} with a gross margin of {pct(FYN['gm_pct'])} and Adjusted EBITDA of "
-     f"{usd(FYN['adj_ebitda'])} (reported EBITDA {usd(FYN['ebitda'])}). The year closed with a net loss of {usd(FYN['net_income'])}, driven by "
+     f"{usd(FYN['adj_ebitda'])} (reported EBITDA {usd(FYN['ebitda'])}). The year closed with a {result_phrase(FYN['net_income'])}, driven by "
      f"{usd(FYN['one_time'])} of one-time costs from exiting the Legacy Hardware line"
      + (f"; {before}." if before else ".") +
      f" Year-end cash of {usd(dec_bs['cash'])} includes a {usd(draw_amt)} revolver draw and "

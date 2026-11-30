@@ -113,11 +113,13 @@ def findings(L, meta, res, v, ccy, Y):
                                     "falls to {low} {ccy}. The plan needs more equity, debt or a lower spend.",
                                     lim=n(limit), low=n(low), ccy=ccy)))
     for scen, R in (("Base", B), ("Downside", D)):
-        bad = [Y[i] for i in range(5) if R["lines"]["rt_dscr_test"][i + 1] == "BREACH" or R["lines"]["rt_lev_test"][i + 1] == "BREACH"]
-        if bad:
-            out.append((t("Covenants"), t("{scen}: a lender covenant is breached in {yrs} (DSCR minimum {d}, funded debt / "
-                                          "EBITDA maximum {lv}).", scen=t(scen), yrs=", ".join(bad), d=x(co["min_dscr"]),
-                                          lv=x(co["max_debt_ebitda"]))))
+        dscr_bad = [Y[i] for i in range(5) if R["lines"]["rt_dscr_test"][i + 1] == "BREACH"]
+        lev_bad = [Y[i] for i in range(5) if R["lines"]["rt_lev_test"][i + 1] == "BREACH"]
+        if dscr_bad or lev_bad:   # name only the covenant(s) actually breached, each with its own years
+            what = ([t("DSCR below the {d} minimum in {yrs}", d=x(co["min_dscr"]), yrs=", ".join(dscr_bad))] if dscr_bad
+                    else []) + ([t("funded debt / EBITDA above the {lv} maximum in {yrs}", lv=x(co["max_debt_ebitda"]),
+                                   yrs=", ".join(lev_bad))] if lev_bad else [])
+            out.append((t("Covenants"), t("{scen}: lender covenant breached: {what}.", scen=t(scen), what="; ".join(what))))
         elif scen == "Base":
             ds = [d for d, tt in zip(Ln["rt_dscr"][1:], Ln["rt_dscr_test"][1:]) if tt != "n/a"]
             out.append((t("Covenants"), t("Base: covenants met every year") + " "
@@ -390,10 +392,18 @@ def build(root, as_of=None, lang=None):
     return memo, deck
 
 
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("engagement_root", help="the engagement folder (<outputs>/<engagement>) holding _handoff/model5y_results.json")
+    ap.add_argument("as_of", nargs="?", help="report date YYYY-MM-DD (default: the model's as-of date)")
+    ap.add_argument("--lang", choices=("en", "bn"), help="report language (default: report_language in Client-Profile.json)")
+    a = ap.parse_args(argv)
+    if not os.path.isdir(a.engagement_root):
+        ap.error(f"engagement folder not found: {a.engagement_root}")
+    build(a.engagement_root, a.as_of, lang=a.lang)
+    return 0
+
+
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if not a.startswith("--lang")]
-    lg = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--lang=")), None)
-    if "--lang" in sys.argv:
-        lg = sys.argv[sys.argv.index("--lang") + 1]
-        args = [a for a in args if a != lg]
-    build(args[0], args[1] if len(args) > 1 else None, lang=lg)
+    sys.exit(main())

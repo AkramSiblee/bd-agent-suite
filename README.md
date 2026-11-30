@@ -7,8 +7,8 @@ into the firm's own folder, keeps it updated at every session start, and never t
 | Plugin | Source folder | Status |
 |---|---|---|
 | `bd-tax-agent` | `../bd_tax_agent` | 0.2.2 built and tested (licence check in every calculator) |
-| `bd-audit-prep-agent` | `../bd_Audit_Prep_Agent` | 0.1.0 built and tested (licence check in `audit_suite/__init__.py`) |
-| `bd-business-review-agent` | `../business-plan-review-agent-BD` | 0.1.0 built and tested (licence check in every script) |
+| `bd-audit-prep-agent` | `../bd_Audit_Prep_Agent` | 0.1.1 built and tested (licence check in `audit_suite/__init__.py`) |
+| `bd-business-review-agent` | `../business-plan-review-agent-BD` | 0.1.1 built and tested (licence check in every script) |
 | `bd-suite` (hub: one key installs all, dashboard) | - | 0.1.2 built and tested (covers every built agent) |
 
 ## Layout

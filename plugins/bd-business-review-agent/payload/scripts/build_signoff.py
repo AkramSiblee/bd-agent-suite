@@ -455,9 +455,20 @@ def main():
     ap.add_argument("--outputs", help="Override the outputs folder")
     args = ap.parse_args()
     if args.check:
+        if not os.path.isfile(args.check):
+            ap.error(f"--check: file not found: {args.check}")
         sys.exit(check(args.check))
-    with open(args.spec, encoding="utf-8") as fh:
-        spec = json.load(fh)
+    if not os.path.isfile(args.spec):
+        ap.error(f"--spec: file not found: {args.spec} (the cycle's build scripts write it to "
+                 f"<outputs>/_work/<Period>/signoff_inputs.json)")
+    try:
+        with open(args.spec, encoding="utf-8") as fh:
+            spec = json.load(fh)
+    except ValueError as ex:
+        ap.error(f"--spec: {args.spec} is not valid JSON ({ex})")
+    missing = [k for k in ("period", "currency") if not spec.get(k)]
+    if missing:
+        ap.error(f"--spec: {args.spec} has no {' / '.join(missing)}")
     outputs = args.outputs or brlib.resolve_paths()[1]
     written = build(spec, outputs)
     eng = os.path.join(outputs, spec["period"])

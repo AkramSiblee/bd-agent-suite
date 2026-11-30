@@ -131,6 +131,27 @@ def vat_return_due(period_end, freq, rules):
     return working_day(period_end + dt.timedelta(days=int(rules["quarterly_days_after_period_end"])))
 
 
+def deposit_status(rs, amt_key, dep_key, due, as_of, paid_word):
+    """Status of one due-date group, by amount: what is outstanding (and overdue once the due date has passed), what was
+    deposited on time and what was deposited late -- a partial deposit must not show the whole obligation as overdue."""
+    on_time = sum(r[amt_key] for r in rs if r[dep_key] and r[dep_key] <= due)
+    late_paid = sum(r[amt_key] for r in rs if r[dep_key] and r[dep_key] > due)
+    unpaid = sum(r[amt_key] for r in rs if not r[dep_key])
+    paid = on_time + late_paid
+    parts = []
+    if unpaid and as_of > due:
+        parts.append(f"overdue {unpaid:,.0f} not {paid_word}")
+    elif unpaid:
+        parts.append(f"{unpaid:,.0f} to {'deposit' if paid_word == 'deposited' else 'pay'}")
+    if late_paid:
+        parts.append(f"{late_paid:,.0f} {paid_word} late")
+    if on_time and parts:
+        parts.append(f"{on_time:,.0f} {paid_word} on time")
+    status = "; ".join(parts) if parts else paid_word
+    return status, {"deposited": round(paid, 2), "outstanding": round(unpaid, 2),
+                    "overdue": round(unpaid, 2) if as_of > due else 0.0, "deposited_late": round(late_paid, 2)}
+
+
 def make_template(path):
     import openpyxl
     from openpyxl.styles import Font, PatternFill
@@ -297,11 +318,10 @@ def build(client=None, as_of=None):
     for due, rs in sorted(groups.items()):
         d = dt.date.fromisoformat(due)
         amt = sum(r["tds"] for r in rs)
-        dep = [r["tds_dep"] for r in rs if r["tds_dep"]]
         late = [r for r in rs if (r["tds_dep"] and r["tds_dep"] > d) or (not r["tds_dep"] and as_of > d)]
-        status = "deposited" if len(dep) == len(rs) and not late else ("late / overdue" if late else "to deposit")
+        status, split = deposit_status(rs, "tds", "tds_dep", d, as_of, "deposited")
         cal.append({"date": due, "item": "TDS deposit (A-challan / e-payment)", "amount": amt, "status": status,
-                    "count": len(rs)})
+                    "count": len(rs), **split})
         for r in late:
             months = min(dep_rule["value"].get("late_interest_max_months", 24),
                          max(1, ((r["tds_dep"] or as_of) - d).days / 30.4375))
@@ -309,8 +329,9 @@ def build(client=None, as_of=None):
                               f"{r['tds']:,.0f} due {d:%d %b %Y}, " + (f"deposited {r['tds_dep']:%d %b %Y}" if r["tds_dep"] else
                                                                      "not deposited") +
                               f": indicative interest {r['tds'] * tds_int * months:,.0f} BDT at 2% a month (ITA s.143(3), max 24 months)", "BD-WHT-DEPOSIT"))
-        if status == "to deposit" and 0 <= (d - as_of).days <= 14:
-            checks.append(chk(f"TDS deposit due {d:%d %b %Y}", "REVIEW", f"{amt:,.0f} BDT from {len(rs)} payment(s)"))
+        if split["outstanding"] and not split["overdue"] and 0 <= (d - as_of).days <= 14:
+            checks.append(chk(f"TDS deposit due {d:%d %b %Y}", "REVIEW", f"{split['outstanding']:,.0f} BDT still to deposit "
+                                                                        f"(of {amt:,.0f} from {len(rs)} payment(s))"))
     # ---- VDS
     vg = {}
     for r in rows:
@@ -321,8 +342,8 @@ def build(client=None, as_of=None):
         amt = sum(r["vds"] for r in rs)
         label = "VDS in the VAT return (paid with the net VAT)" if reg else "VDS deposit (A-challan / e-payment)"
         late = [r for r in rs if (r["vds_dep"] and r["vds_dep"] > d) or (not r["vds_dep"] and as_of > d)]
-        cal.append({"date": due, "item": label, "amount": amt, "status": "late / overdue" if late else
-                    ("paid" if all(r["vds_dep"] for r in rs) else "to pay"), "count": len(rs)})
+        status, split = deposit_status(rs, "vds", "vds_dep", d, as_of, "paid")
+        cal.append({"date": due, "item": label, "amount": amt, "status": status, "count": len(rs), **split})
         for r in late:
             months = max(1, ((r["vds_dep"] or as_of) - d).days / 30.4375)
             checks.append(chk(f"{r['voucher']} VDS late", "FAIL", f"{r['vds']:,.0f} due {d:%d %b %Y}: indicative interest "
@@ -390,16 +411,19 @@ def write_workbook(res, root, uplift):
     cl.title = "Calendar"
     title(cl, "TDS / VDS deposit and filing calendar", "Due dates from the tax table; Friday / Saturday move to Sunday; "
                                                        "public holidays not modelled.")
-    hdr(cl, 5, ["Due date", "What", "Amount (BDT)", "Payments", "Status"])
+    hdr(cl, 5, ["Due date", "What", "Amount (BDT)", "Payments", "Status", "Deposited / paid (BDT)", "Outstanding (BDT)"])
     for k, e in enumerate(res["calendar"], start=6):
         cl.cell(k, 1, dt.date.fromisoformat(e["date"])).number_format = "dd mmm yyyy"
         cl.cell(k, 2, e["item"])
         cl.cell(k, 3, e["amount"]).number_format = MONEY
         cl.cell(k, 4, e["count"])
         x = cl.cell(k, 5, e["status"])
-        if "late" in e["status"]:
+        if e.get("overdue") or e.get("deposited_late"):
             x.fill = PatternFill("solid", fgColor="FFC7CE")
-    for col, w in zip("ABCDE", (13, 48, 15, 9, 16)):
+        if e["amount"] is not None:
+            X.inp(cl.cell(k, 6), e.get("deposited", 0.0), MONEY)        # from the register's deposit dates
+            cl.cell(k, 7, f"=C{k}-F{k}").number_format = MONEY          # outstanding = obligation - deposited
+    for col, w in zip("ABCDEFG", (13, 48, 15, 9, 40, 15, 15)):
         cl.column_dimensions[col].width = w
     ws = wb.create_sheet("Deductions")
     title(ws, "Expected vs actual deductions", "Expected TDS = gross x rate (x 1.5 without PSR); shortfalls are formulas.")
@@ -447,7 +471,8 @@ def write_workbook(res, root, uplift):
                       f'Deductions!${amt_c}$6:${amt_c}${n},">0")').number_format = MONEY
         cl.cell(k, 4, f'=COUNTIFS(Deductions!${due_c}$6:${due_c}${n},TEXT(A{k},"yyyy-mm-dd"),Deductions!${amt_c}$6:${amt_c}${n},">0")')
         expect += [("Calendar", f"C{k}", e["amount"], f"{e['date']} {e['item'][:20]} amount"),
-                   ("Calendar", f"D{k}", e["count"], f"{e['date']} {e['item'][:20]} payments")]
+                   ("Calendar", f"D{k}", e["count"], f"{e['date']} {e['item'][:20]} payments"),
+                   ("Calendar", f"G{k}", e["outstanding"], f"{e['date']} {e['item'][:20]} outstanding")]
     ck = wb.create_sheet("Checks")
     title(ck, "Checks", "Tax-table entries used: " + ", ".join(res["tax_entries"]) + " (secondary sources until confirmed "
                                                                                        "against the NBR text).")

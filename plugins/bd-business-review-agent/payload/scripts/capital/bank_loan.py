@@ -566,9 +566,11 @@ def build(root, facts_path, as_of=None, routes=None, pdf=True):
            "as_of": C.as_of.isoformat(), "outputs": [os.path.basename(p) for p in paths],
            "pdf": [os.path.basename(p) for p in pdfs.values()], "qa": results, "figures": len(C.fb.register)}
     json.dump(out, open(os.path.join(root, "_handoff", "capital_bank_loan.json"), "w", encoding="utf-8"), indent=1)
+    read = [p for p in ("_handoff/capex_appraisal.json", "_handoff/model5y.json", "_handoff/model5y_results.json",
+                        "_work/business_case_narrative.json", "_handoff/financing_options.json")
+            if os.path.exists(os.path.join(root, p))]   # list only the hand-offs this engagement actually has
     brlib.append_manifest(root, {"module": "Reporting", "version": "1.0", "step": "capital_bank_loan",
-                                 "inputs": ["_handoff/capex_appraisal.json", "_work/business_case_narrative.json",
-                                            os.path.basename(facts_path)],
+                                 "inputs": read + [os.path.basename(facts_path)],
                                  "outputs": [os.path.relpath(p, root) for p in paths + list(pdfs.values())],
                                  "result": "PASS" if all(v["fail"] == 0 for v in results.values()) else "FAIL",
                                  "type": "⚙ Script"})

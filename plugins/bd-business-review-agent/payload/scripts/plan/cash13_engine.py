@@ -727,7 +727,9 @@ def main(argv=None):
            "client": m.setup["client_name"], "entity_code": m.setup.get("entity_code"), "currency": ccy,
            "framework": m.setup.get("framework", "IFRS"), "vat_regime": m.regime, "generated": str(as_of), "stamp": st,
            "weeks": [str(x) for x in m.weeks], "start": str(m.start), "end": str(m.end),
-           "sales_tax": {"type": m.tax_type, "rate": m.rate, "filing": m.freq, "periods": m.tax_periods},
+           "sales_tax": {"type": m.tax_type, "rate": m.rate, "filing": m.freq, "periods": m.tax_periods,
+                         "due_days_after_period_end": (m.rule.get("quarterly_days_after_period_end") if m.freq == "quarterly"
+                                                       else m.rule.get("monthly_days_after_period_end"))},
            "tax_entries": sorted(m.tax_entries), "settings": {k: m.setup.get(k) for k in (
                "opening_cash", "opening_revolver", "revolver_limit", "min_cash", "revolver_rate", "stress_receipts_pct")},
            "scenarios": {"Base": {"weekly": ser(base), "by_category": cats(base), "summary": summary(base)},

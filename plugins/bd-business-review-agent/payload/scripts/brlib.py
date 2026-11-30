@@ -41,6 +41,22 @@ from datetime import date, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(ROOT, "config", "data-paths.json")
 
+
+def safe_console():
+    """Never crash on printing: a Windows console or pipe in cp1252 cannot encode Bangla text, the minus sign (U+2212)
+    or symbols such as the gear used in manifests. Keep the stream's encoding (so a caller reading the pipe decodes it
+    the way it expects) but replace characters it cannot encode instead of raising UnicodeEncodeError."""
+    for stream in (sys.stdout, sys.stderr):
+        enc = (getattr(stream, "encoding", "") or "").lower().replace("-", "")
+        if enc and enc != "utf8" and hasattr(stream, "reconfigure"):
+            try:
+                stream.reconfigure(errors="replace")
+            except (ValueError, OSError):  # a closed or detached stream
+                pass
+
+
+safe_console()   # every script imports brlib, so this covers them all
+
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".tif", ".tiff"}  # a scanned / photographed TB, read by OCR
 INPUT_EXTS = {".xlsx", ".xlsm", ".xls", ".csv", ".docx", ".pdf", ".pptx", ".xml"} | IMAGE_EXTS  # .xml = Tally export
 # Excel lock files, Drive/OS cruft, and half-synced temp files must never be treated as inputs.
@@ -308,6 +324,43 @@ def warn(msg):
     print(f"[WARN] {msg}", file=sys.stderr)
 
 
+# ---------------------------------------------------------------- client profile
+
+BD_INCOME_YEAR_START = 7   # Bangladesh income year 1 July - 30 June (ITA 2023 s.2); banks / FIs use the calendar year
+
+
+def client_profile(inputs_dir=None):
+    """(profile_dict, path) for the client's Client-Profile.json, which sits in the client folder next to its Input
+    folder (template: config/client-profile.template.json). ({}, None) when there is none."""
+    if inputs_dir is None:
+        inputs_dir = resolve_paths()[0]
+    path = os.path.join(os.path.dirname(os.path.normpath(inputs_dir)), "Client-Profile.json")
+    if not os.path.exists(path):
+        return {}, None
+    try:
+        with open(path, encoding="utf-8-sig") as f:
+            return json.load(f), path
+    except (OSError, ValueError) as ex:
+        warn(f"{path} could not be read ({type(ex).__name__}: {ex}) -- ignored")
+        return {}, None
+
+
+def profile_fy_start(profile):
+    """Fiscal-year start month from a client profile: income_year_start_month, else the month after
+    fiscal_year_end ("06-30" -> 7). None when the profile states neither."""
+    try:
+        m = int(float(str(profile.get("income_year_start_month")).strip()))
+        if 1 <= m <= 12:
+            return m
+    except (TypeError, ValueError):
+        pass
+    fye = str(profile.get("fiscal_year_end") or "").strip()
+    m = re.match(r"^(\d{1,2})[-/]\d{1,2}$", fye)
+    if m and 1 <= int(m.group(1)) <= 12:
+        return int(m.group(1)) % 12 + 1
+    return None
+
+
 # ---------------------------------------------------------------- loading
 
 def _norm(s):
@@ -359,7 +412,7 @@ def load_tables(path):
                 if t:
                     yield t
                     continue
-            for t in _rows_to_table(label, rows, tab_name=ws.title, hidden=hidden):
+            for t in _rows_to_table(label, rows, tab_name=ws.title, hidden=hidden, sheet=ws.title):
                 yield t
     finally:
         wb.close()
@@ -404,19 +457,24 @@ def _imported_tb(path, label, sheet=None):
             [dict(r) for r in res["rows"]], meta)
 
 
-def _rows_to_table(label, rows, tab_name=None, hidden=False):
-    rows = [r for r in rows if r is not None]
-    if not rows:
-        yield (label, tab_name or label, [], [], {"hidden": hidden, "preamble": ""})
+def _rows_to_table(label, rows, tab_name=None, hidden=False, sheet=None):
+    """meta["row_numbers"][i] is the 1-based sheet row of data row i (header and blank rows skipped) and meta["sheet"]
+    the sheet name, so a check can point at a cell (e.g. an Excel error value) instead of only naming the tab."""
+    numbered = [(i + 1, r) for i, r in enumerate(rows) if r is not None]
+    if not numbered:
+        yield (label, tab_name or label, [], [], {"hidden": hidden, "preamble": "", "row_numbers": [], "sheet": sheet})
         return
+    rows = [r for _, r in numbered]
     hi = _find_header_row(rows)
     headers = [str(h).strip() if h is not None else f"col{i+1}" for i, h in enumerate(rows[hi])]
     preamble = " | ".join(str(c) for r in rows[:hi] for c in r if c not in (None, ""))
-    data = []
-    for r in rows[hi + 1:]:
+    data, row_numbers = [], []
+    for n, r in numbered[hi + 1:]:
         if any(c not in (None, "") for c in r):
             data.append(dict(zip(headers, r)))
-    yield (label, tab_name or label, headers, data, {"hidden": hidden, "preamble": preamble})
+            row_numbers.append(n)
+    yield (label, tab_name or label, headers, data, {"hidden": hidden, "preamble": preamble,
+                                                      "row_numbers": row_numbers, "sheet": sheet})
 
 
 # ---------------------------------------------------------------- classification

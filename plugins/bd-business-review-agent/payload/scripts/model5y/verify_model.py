@@ -41,6 +41,19 @@ KEYS = ["is_revenue", "is_gross_profit", "ebitda", "net_income", "is_tax", "bs_c
         "rt_dscr", "rt_lev", "v_fcf", "is_cogs", "is_opex", "is_dep", "ebit", "cfo", "cfi", "debt_total", "bs_equity",
         "capex_all", "is_wppf", "is_tax_def", "taxdep_total", "tx_regular", "tx_turnover", "tot_credit",
         "tax_turnover_binds", "loss_pool"]
+# Excel error values come back through COM as negative ints (0x800A0000 + the CVErr code): translate them for people.
+XL_ERRORS = {-2146826288: "#NULL!", -2146826281: "#DIV/0!", -2146826273: "#VALUE!", -2146826265: "#REF!",
+             -2146826259: "#NAME?", -2146826252: "#NUM!", -2146826246: "#N/A", -2146826245: "#GETTING_DATA",
+             -2146826238: "#SPILL!", -2146826236: "#CALC!"}
+
+
+def xl_text(v):
+    """A cell value as a person should read it: Excel error codes become '#DIV/0! (Excel error)'."""
+    if isinstance(v, int) and v < -2146820000:
+        return f"{XL_ERRORS.get(v, 'error ' + str(v))} (Excel error)"
+    return v
+
+
 SCALARS = ["wacc", "eq_dcf", "eq_ccf", "eq_mkt", "eq_low", "eq_mid", "eq_high", "ev_dcf", "tv_share", "m_ebitda", "checks_overall",
            "ke", "t_val", "g", "net_debt", "mk_n", "mk_median", "mk_mult", "m_basis", "ev_ccf", "ev_mkt"]
 
@@ -119,7 +132,7 @@ def main(argv=None):
                 for i, row in enumerate(vals):
                     for j, val in enumerate(row):
                         if isinstance(val, int) and val < -2146820000:
-                            errs.append(f"{ws.Name}!R{r0 + i}C{c0 + j}")
+                            errs.append(f"{ws.Name}!R{r0 + i}C{c0 + j} {XL_ERRORS.get(val, 'error')}")
             res = {"errors": errs, "lines": {}, "scalars": {}, "checks": {}}
             for k in KEYS + sorted(x for x in meta["rows"] if x.startswith("rt_") and x not in KEYS):
                 s, r = meta["rows"][k]
@@ -135,9 +148,9 @@ def main(argv=None):
                 if name and ck.Cells(r, 3).Value:
                     res["checks"][name] = ck.Cells(r, 3).Value
             results[scen] = res
-            bad = {k: v for k, v in res["checks"].items() if v not in ("OK", "ALL OK")}
+            bad = {k: xl_text(v) for k, v in res["checks"].items() if v not in ("OK", "ALL OK")}
             print(f"[QA] {scen:8s} formula errors: {len(errs)}{' ' + str(errs[:5]) if errs else ''} | checks: "
-                  f"{res['scalars']['checks_overall']}{' ' + str(bad) if bad else ''}")
+                  f"{xl_text(res['scalars']['checks_overall'])}{' ' + str(bad) if bad else ''}")
             if errs:
                 fails.append(f"{scen}: formula errors")
             hard = {k: v for k, v in bad.items() if v == "ERROR" or v == "MISSING" or v == "DOES NOT BALANCE"}

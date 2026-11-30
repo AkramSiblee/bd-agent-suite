@@ -50,10 +50,11 @@ def evaluate_r04(je_headers: pd.DataFrame, context: dict) -> list[dict]:
     for _, row in je_headers.iterrows():
         if row["entry_type"] not in applies_to:
             continue
-        if not row.get("time_data_available", True):
-            continue  # suppressed for this entity per E004 -- see validation.py
+        # E004 (no posting time for this entity): weekend and statutory-holiday tests need only the date, so they
+        # still run; only the after-hours part is suppressed (and disclosed) -- see validation.py.
+        time_ok = row.get("time_data_available", True)
         d = row["posting_date"]
-        t = row["posting_time"]
+        t = row["posting_time"] if time_ok else None
         country = entity_country.get(row.get("entity_id"), None)
 
         is_weekend = _is_weekend(d, country)  # Bangladesh: Friday-Saturday

@@ -162,7 +162,10 @@ firms should calibrate per Section 10.
 - **Weight**: 3
 - **Reference**: ISA 240.A47
 - **False-positive drivers**: legitimate shift work, month-end close teams working weekends, batch/system-generated entries misclassified as manual, global entities across time zones.
-- **Dependency**: requires posting time — see data-gap flag in Section 5.2.
+- **Dependency**: the after-hours test requires posting time — see data-gap flag in Section 5.2. Without posting
+  times (E004) only the after-hours part is suppressed and disclosed; the weekend and statutory-holiday tests
+  still run on the posting date (the jurisdiction's weekend, e.g. Friday–Saturday in Bangladesh, and its holiday
+  calendar).
 
 ### R05 — Period-End Clustering
 - **Logic**: Entry posted within the last N business days of the reporting period AND flagged by at least one other rule.
@@ -179,11 +182,16 @@ firms should calibrate per Section 10.
 - **Weight**: 3
 - **Reference**: ISA 240.A47
 - **False-positive drivers**: new account structure, first year of a new business line, chart-of-accounts restructuring — requires a recency exception rule (Section 9).
+- **Not applicable**: an entry without both a debit and a credit account (a single-sided GL extract) has no pair
+  to judge and is skipped; the extract is disclosed as unbalanced (E002).
 - **Routine intercompany exemption (v1.2)**: as R03 -- a once-a-period intercompany funding pair is routine for a
   group, and the in-file baseline (no persisted 12-month history yet) would otherwise call it novel.
 
 ### R07 — Segregation of Duties Violation
 - **Logic**: Preparer and approver are the same user ID, or approver field is blank on an entry requiring approval.
+  If no entry in the population carries an approver (the field was not exported), the blank-approver test is a
+  disclosed data gap (approval evidence comes from the access log / SoD review), not a finding on every entry;
+  the same-person test still runs.
 - **Default threshold**: any occurrence.
 - **Weight**: 5 (highest — direct control bypass)
 - **Reference**: ISA 240.32, ISA 315 (control environment)
