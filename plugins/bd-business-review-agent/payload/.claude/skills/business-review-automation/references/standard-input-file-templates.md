@@ -10,9 +10,11 @@ falling back to the general heuristics in `file-triage-guide.md`. If a user's wo
 these tab names and columns, classification confidence is HIGH by construction and mapping is nearly
 mechanical. If it doesn't match exactly (different tab names, different column order, extra columns),
 fall back to content-based triage — never reject a tab, or the file as a whole, just because it doesn't
-match this template verbatim. The sample workbook in `sample-data/sample-test-data/Business_Review_Sample_Input_FY2025.xlsx`
-uses this exact tab layout and is the easiest way to see the contract in a real file — copy it as a
-starting template if the user wants a blank version to fill in.
+match this template verbatim. The sample workbooks use this exact tab layout and are the easiest way to see the
+contract in a real file — copy one as a starting template if the user wants a blank version to fill in:
+`sample-data/bd-sample-test-data/Business_Review_BD_Sample_Input_FY2026.xlsx` (Bangladesh: BDT, `Fiscal Year Start
+Month` 7, an EPZ entity in USD) or `sample-data/sample-test-data/Business_Review_Sample_Input_FY2025.xlsx` (USD,
+calendar year).
 
 ## Setup tab (one-time, or revisited on structural change)
 

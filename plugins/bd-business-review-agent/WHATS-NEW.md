@@ -1,5 +1,18 @@
 # What's new in the BD Business Review Agent
 
+## 0.1.2
+- New Bangladeshi practice client, `SAMPLE-BD-Client`: Kashful Foods Group, a fictional food-processing group (factory
+  near Dhaka, Chattogram distributor, EPZ export unit) for the income year 1 July 2025 - 30 June 2026, in BDT under IFRS
+  as adopted in Bangladesh. It is the active client after installation: ask "Run this month's business review". It
+  contains 13 planted issues for the review to find (VAT arrears, a missing WPPF provision, a minimum-tax shortfall,
+  advance income tax build-up, a cash credit hiding negative operating cash flow, FX loss on USD LCs and more) and two
+  traps it should not flag (Eid bonus months, a USD export retention account). The answer key is in
+  `sample-data/answer-keys/`.
+- Bangladeshi reviews now start from a Bangladeshi worked example: a review workbook with a Statutory & Tax (BD) tab,
+  memo, board deck and sign-off.
+- The intake check reads day/month dates consistently within each entity.
+- Existing firms: the new practice client is added to `data/`; your own clients and settings are not changed.
+
 ## 0.1.1
 - The intake check now uses the client's own year: the July-June income year from the client profile (or July by
   default for Bangladesh, which it asks you to confirm), so a July-June ledger is reviewed as a full year, not as a

@@ -1,0 +1,35 @@
+{
+ "legal_name": "Kashful Foods Ltd (group parent; fictional practice client)",
+ "country": "BD",
+ "company_category": "non_listed_company",
+ "cashless": false,
+ "turnover_tax_category": "general",
+ "commercial_production_start": "",
+ "exempt_income_share": 0.0,
+ "public_interest_entity": false,
+ "listed": false,
+ "framework": "IFRS",
+ "income_tax_method": "deferred",
+ "wppf_applies": true,
+ "income_year_start_month": 7,
+ "fiscal_year_end": "06-30",
+ "reporting_currency": "BDT",
+ "report_language": "en",
+ "report_numerals": "",
+ "report_grouping": "",
+ "vat_regime": "standard",
+ "vat_filing_frequency": "monthly",
+ "tin": "",
+ "bin": "",
+ "registered_office_division": "Dhaka",
+ "industry_packs": [
+  "manufacturing-distribution"
+ ],
+ "assurance_client": false,
+ "contacts": {
+  "engagement_partner": "",
+  "preparer": "",
+  "reviewer": ""
+ },
+ "_note": "Practice client built from sample-data/bd-sample-test-data (developer/bd-sample/generate_bd_sample.py). Group: BD01 parent, BD02 distribution, BD03 EPZ unit (USD)."
+}

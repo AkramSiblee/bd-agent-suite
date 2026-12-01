@@ -592,10 +592,25 @@ def analyse(prof):
         if t["unparsed_periods"]:
             checks.append({"check": "Period values readable", "scope": t["source"], "result": "REVIEW",
                            "detail": f'{t["unparsed_periods"]} period values could not be parsed'})
+        # One entity's export uses one date order (locale-and-standards-config.md section 5): an AMBIGUOUS column
+        # (e.g. a few termination dates, all with day <= 12) takes the order another date column of the same entity
+        # in the same tab proves, instead of raising a second REVIEW for the same file convention.
+        proven = {}
         for h, ev in t["date_order_evidence"].items():
+            m = re.search(r" \[(.+)\]$", h)
+            if ev in ("DD/MM", "MM/DD"):
+                proven.setdefault(m.group(1) if m else None, (ev, h[:m.start()] if m else h))
+        for h, ev in t["date_order_evidence"].items():
+            m = re.search(r" \[(.+)\]$", h)
+            ent = m.group(1) if m else None
             if ev in ("DD/MM", "MM/DD"):
                 checks.append({"check": "Date component order", "scope": f'{t["source"]} / {h}',
                                "result": "INFO", "detail": f"{ev} proven by a component > 12 -- parse as {ev}/YYYY"})
+            elif ev == "AMBIGUOUS" and ent in proven:
+                order, other = proven[ent]
+                checks.append({"check": "Date component order", "scope": f'{t["source"]} / {h}',
+                               "result": "INFO", "detail": f"No value in this column proves the order, but {other} "
+                               f"proves {order} for {ent} in the same tab -- parse as {order}/YYYY"})
             else:
                 checks.append({"check": "Date component order", "scope": f'{t["source"]} / {h}',
                                "result": "REVIEW",

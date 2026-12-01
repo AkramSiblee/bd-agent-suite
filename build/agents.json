@@ -71,8 +71,12 @@
       "replace": {
         "CLAUDE.md": [
           [
-            "It is already set up as the `TEST-Meridian-FY2025` client (set `active_client` to that name; the\ncomplex Halcyon dataset is `TEST-Halcyon-FY2025`) and run a full cycle before connecting real data, to",
-            "In a firm's copy it is already set up as the `SAMPLE-Client` client, the active client after installation;\na 5-year plan sample is in `SAMPLE-5Y-Manufacturing`. Run a full cycle before connecting real data, to"
+            "It is set\nup as the `TEST-BD-Sample-FY2026` client (with a `Client-Profile.json`); run a full cycle on it before connecting real\ndata.",
+            "In a firm's\ncopy it is the `SAMPLE-BD-Client` client, the active client after installation (with a `Client-Profile.json`); run a\nfull cycle on it before connecting real data."
+          ],
+          [
+            "is the `TEST-Meridian-FY2025` client, worked\nbuild `scripts/reference/meridian_fy2025/`. The complex Halcyon stress test is `TEST-Halcyon-FY2025`.",
+            "is the `SAMPLE-Client` client in a firm's\ncopy, worked build `scripts/reference/meridian_fy2025/`. The complex Halcyon stress-test input is in\n`sample-data/complex-test-data/`."
           ]
         ],
         "config/data-paths.json": [
@@ -82,7 +86,7 @@
           ],
           [
             "\"active_client\": \"TEST-Halcyon-FY2025\",",
-            "\"active_client\": \"SAMPLE-Client\","
+            "\"active_client\": \"SAMPLE-BD-Client\","
           ]
         ]
       },

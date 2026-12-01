@@ -41,9 +41,12 @@ those results into the report, re-run the profiler with `--notes`.
   never syncs a half-written file, and a deliverable the user has open in Office gets a timestamped
   copy instead of crashing the cycle.
 - Cycle-specific build scripts go in `<outputs>/<Period>/_work/`, next to the data and outside the
-  git repo. Never put them in `scripts/`. `scripts/reference/meridian_fy2025/` holds a worked example
-  from the sample-data run: copy its *structure*, but **never reuse its hardcoded facts, figures, entity
-  codes, or narrative** in another cycle.
+  git repo. Never put them in `scripts/`. Two worked examples show the structure:
+  `scripts/reference/bd_sample_fy2026/` (the Bangladesh practice client: BDT, 30 June income year, an EPZ unit in
+  USD, the Statutory & Tax (BD) tab -- **start a Bangladeshi cycle from this one**) and
+  `scripts/reference/meridian_fy2025/` (international: USD, calendar year, mixed standards). Copy their *structure*,
+  but **never reuse their hardcoded facts, figures, entity codes, or narrative** in another cycle. Their
+  `common_paths.py` finds the project folder from `_work/` (or `BR_PROJECT` when outputs live on Drive).
 - If `verify_setup.py` reports the Drive root unreachable, tell the user before falling back to local
   folders. Don't let deliverables land somewhere they won't see without saying so.
 

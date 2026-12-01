@@ -1,0 +1,37 @@
+[
+ {
+  "tier": "MEDIUM",
+  "item": "BD03 headcount dates: DD/MM vs MM/DD not provable",
+  "detail": "No BD03 date has a day above 12. Default: read as DD/MM (Bangladesh convention; BD02's export proves DD/MM). Confirm BD03's HR export format; reading MM/DD would move some hire / leave months."
+ },
+ {
+  "tier": "MEDIUM",
+  "item": "BD01 bank tab: USD account (profiler 'mixed currencies')",
+  "detail": "Shimul Bank PLC - ERQ (USD) is an Export Retention Quota account (FEPD-1 Circular No. 26). Translated at month-end spot, BD01 GL cash ties to the bank every month. Explained - not an error."
+ },
+ {
+  "tier": "MEDIUM",
+  "item": "Bookings dated 2026-07 / 2026-08 (3 rows)",
+  "detail": "FY2027 orders in the FY2026 export: excluded from FY2026 bookings (playbook 2.12)."
+ },
+ {
+  "tier": "MEDIUM",
+  "item": "BD03 has no budget",
+  "detail": "Budget comparison runs like-for-like on BD01 + BD02; BD03 shown as unbudgeted scope."
+ },
+ {
+  "tier": "MEDIUM",
+  "item": "Intercompany BD01 -> BD02, June 2026",
+  "detail": "BD01's intercompany sale and receivable exceed BD02's purchase and payable by the same amount (goods in transit). Lower amount eliminated; difference disclosed."
+ },
+ {
+  "tier": "LOW",
+  "item": "BD03 (EPZ) tax status and workers' fund",
+  "detail": "EPZ incentives are not in the firm's tax table: BD03's tax rate and the absence of WPPF cannot be tested. Carried as an open item unless the EPZ status documents are supplied."
+ },
+ {
+  "tier": "MEDIUM",
+  "item": "Structural tie-outs (Claude)",
+  "detail": "Balance sheet balances after rolling current-month profit into retained earnings, RE rollforward and GL cash = bank (USD at spot): 105/105 pass. Headcount cost = GL salaries in normal months; Eid months higher by the festival bonus (company note)."
+ }
+]

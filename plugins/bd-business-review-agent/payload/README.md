@@ -65,16 +65,21 @@ tab/column contract, and `sample-data/` (below) for two ready-made examples of t
 
 ## First run: test the pipeline before trusting it with real data
 
-`sample-data/sample-test-data/Business_Review_Sample_Input_FY2025.xlsx` is a single workbook (8 tabs,
-one per standard category) with a full synthetic FY2025 dataset (Meridian Technologies Group, 3
-entities, ~2,000 rows) purpose-built to exercise every part of this skill -- customer churn, a
-restructuring charge, an RIF, multi-currency/multi-standard consolidation, transfer pricing, a
-deliberately missing tab, ambiguous dates, and a disclosed restatement.
+`sample-data/bd-sample-test-data/Business_Review_BD_Sample_Input_FY2026.xlsx` is the Bangladesh practice client: a
+single workbook (8 tabs, one per standard category) for a synthetic food-processing group (Kashful Foods Group: a
+factory, a Chattogram distributor and an EPZ export unit in USD), in BDT, for the income year 1 Jul 2025 - 30 Jun 2026.
+It plants 13 issues a review should catch (VAT arrears, a missing WPPF provision, a minimum-tax shortfall, a cash
+credit draw masking negative operating cash flow, distributor churn, FX loss on LC payables and more) and two traps it
+must not flag (Eid festival-bonus spikes, a USD Export Retention Quota account). The answer key is
+`sample-data/answer-keys/BD_Sample_Answer_Key_FY2026.xlsx`.
 
-Copy that one file into your Drive `inputs` folder (or just point `data-paths.json` at
-`sample-data/sample-test-data` directly for a first test), then in VS Code ask Claude Code:
+Copy that one file into the `TEST-BD-Sample-FY2026` client's `Input` folder (see `data/README.md`), then in VS Code ask
+Claude Code:
 
-> Run a business review cycle using the sample test data.
+> Run a business review cycle on the Bangladesh sample client.
+
+The international example (`sample-data/sample-test-data/Business_Review_Sample_Input_FY2025.xlsx`, Meridian
+Technologies Group, USD, calendar year 2025, US GAAP / IFRS / Ind AS entities) is the `TEST-Meridian-FY2025` client.
 
 Check the outputs folder for the workbook, memo, and deck, and read the Assumptions & Judgment Log
 to see how it handled each deliberately tricky element.
@@ -164,10 +169,12 @@ business-plan-review-agent-BD/
 │   ├── inputs/                            <- drop your ONE file here each cycle (fallback if Drive isn't configured)
 │   └── outputs/                           <- deliverables land here (fallback if Drive isn't configured)
 ├── sample-data/
-│   ├── sample-test-data/                  <- Meridian FY2025 test file, for first-run validation
+│   ├── bd-sample-test-data/               <- Bangladesh practice client (Kashful Foods Group FY2026): start here
+│   ├── sample-test-data/                  <- Meridian FY2025 international example
 │   ├── complex-test-data/                 <- Halcyon FY2025 stress-test input (the only file to copy)
 │   └── answer-keys/                       <- plain-English answer key + scorecard (Excel); never copy to inputs
 ├── developer/
+│   ├── bd-sample/                         <- Bangladesh sample: generator, EXPECTED.json, answer-key builder
 │   └── complex-test-data/                 <- technical files: dataset generator, EXPECTED.json, answer-key builder
 └── scripts/
     ├── brlib.py                           <- shared: path resolution, tab loading/classification, safe writes

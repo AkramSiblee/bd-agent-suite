@@ -3,19 +3,21 @@
 Phase 9 -- Reconciliation & Sign-off file: the real-data counterpart of a test answer key.
 
 Build (after Phase 8 QA passes):
-  python scripts/build_signoff.py --spec <outputs>/_work/<Period>/signoff_inputs.json [--outputs DIR]
+  python scripts/build_signoff.py --spec <outputs>/<Period>/_work/signoff_inputs.json [--outputs DIR]
 
 Read back the client's filled-in copy:
-  python scripts/build_signoff.py --check <outputs>/<Period>_Reconciliation_and_Signoff.xlsx
+  python scripts/build_signoff.py --check <outputs>/<Period>/5_Signoff/<Period>_QA_Reconciliation_and_Signoff.xlsx
+  (runs before Nov 2026: <outputs>/<Period>_Reconciliation_and_Signoff.xlsx)
 
-The spec JSON (written by the cycle's build scripts, figures read FROM the model workbook, never retyped):
+The spec JSON (written by the cycle's build scripts, figures read FROM the model workbook, never retyped; worked
+example: scripts/reference/bd_sample_fy2026/build_signoff_spec.py):
   {
-    "period": "2026-Q1", "period_text": "Q1 FY2026 (1 Jan - 31 Mar 2026)", "currency": "USD",
-    "basis": "US GAAP (HQ01); IFRS (DE01)", "company": "Example Group",
-    "workbook": "2026-Q1_Business_Review_USD.xlsx",
+    "period": "2026-FY", "period_text": "FY2026 (income year 2025-26: 1 Jul 2025 - 30 Jun 2026)", "currency": "BDT",
+    "basis": "IFRS as adopted in Bangladesh", "company": "Example Group",
+    "workbook": "2026-FY_Review_Model_BDT.xlsx",
     "figures": [   # control totals the client can check against systems they already trust
-      {"section": "Entity (own currency)", "entity": "DE01", "figure": "Revenue", "unit": "EUR",
-       "value": 1234567, "source": "FX & Consolidation!D14", "where_to_find": "DE01 accounting system P&L",
+      {"section": "Entity (own currency)", "entity": "BD03", "figure": "Revenue", "unit": "USD",
+       "value": 1234567, "source": "Income Statement!S10", "where_to_find": "BD03 accounting system P&L",
        "tolerance": "1", "client_value": null}
     ],
     "checks":    [{"check": "Balance sheet balances, every period", "result": "PASS", "detail": "..."}],

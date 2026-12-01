@@ -245,7 +245,7 @@
         }
       ],
       "start": [
-        "See it first: Tasks, Make this the active client (choose SAMPLE-Client), then ask Claude: Run this month's business review.",
+        "See it first: SAMPLE-BD-Client (Kashful Foods Group, a Bangladeshi practice client) is the active client: ask Claude: Run this month's business review. SAMPLE-Client is an international example.",
         "5-year plan sample: Tasks, Build the 5-year model, memo and deck, choosing the file in SAMPLE-5Y-Manufacturing.",
         "For a real client: Tasks, Add a client, then Make this the active client, and upload the period workbook in Client files.",
         "Tasks: Check the setup and input file, then Data validation report, so problems are caught before the review."

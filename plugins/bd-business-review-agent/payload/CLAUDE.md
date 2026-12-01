@@ -31,7 +31,7 @@ phone or browser shows up locally without any custom sync code.
    input is still syncing.
 1. Read `config/data-paths.json` first, every cycle.
 2. **One folder per client.** `google_drive_root` holds one folder per client or test dataset (e.g.
-   `CLNT-1`, `TEST-Meridian-FY2025`), each with its own `Input` and `Output` subfolders. The input
+   `CLNT-1`, `TEST-BD-Sample-FY2026`), each with its own `Input` and `Output` subfolders. The input
    folder is `<google_drive_root>/<active_client>/Input` and the output folder is
    `<google_drive_root>/<active_client>/Output`. **Confirm which client the cycle is for before starting**:
    if the user names a different client than `active_client`, update `active_client` in the config (or
@@ -51,16 +51,24 @@ phone or browser shows up locally without any custom sync code.
 
 ## First run / testing this pipeline
 
-`sample-data/sample-test-data/Business_Review_Sample_Input_FY2025.xlsx` is a full synthetic test
-dataset (Meridian Technologies Group, FY2025, 3 entities, ~2,000 rows across all 8 standard tabs in
-one workbook) built specifically to exercise this skill: customer churn and concentration risk, a
-restructuring charge and RIF, an inventory write-down, a debt draw that masks a cash-vs-earnings
-divergence, multi-currency/multi-standard consolidation (US GAAP / IFRS / Ind AS), transfer pricing
-between entities, a deliberately missing budget tab, ambiguous DD/MM/YYYY dates, and a disclosed
-restatement. In a firm's copy it is already set up as the `SAMPLE-Client` client, the active client after installation;
-a 5-year plan sample is in `SAMPLE-5Y-Manufacturing`. Run a full cycle before connecting real data, to
-confirm the pipeline behaves end-to-end and to see how the skill's autonomy doctrine handles each
-embedded issue.
+**Primary practice client (Bangladesh):** `sample-data/bd-sample-test-data/Business_Review_BD_Sample_Input_FY2026.xlsx`
+is a synthetic Bangladeshi food-processing group (Kashful Foods Group: BD01 parent factory near Dhaka, BD02 distribution
+in Chattogram, BD03 an EPZ export unit keeping USD books), reporting in BDT under IFRS as adopted in Bangladesh, for the
+income year 1 Jul 2025 - 30 Jun 2026 (FY2026, period `2026-FY`). It plants 13 issues (customer concentration, a
+distributor's churn, a cash credit draw masking negative operating cash flow, VAT (Mushak 9.1) arrears with a penalty,
+advance income tax build-up, an expired-stock write-down, FX loss on USD LC payables, a missing WPPF provision, a
+minimum-tax shortfall, a missing budget, ambiguous DD/MM dates, an intercompany mismatch, bookings after the period)
+and two traps that must not be flagged (Eid festival-bonus spikes; a USD Export Retention Quota bank account). In a firm's
+copy it is the `SAMPLE-BD-Client` client, the active client after installation (with a `Client-Profile.json`); run a
+full cycle on it before connecting real data. Answer key: `sample-data/answer-keys/BD_Sample_Answer_Key_FY2026.xlsx` (developer key and generator:
+`developer/bd-sample/`); the worked build of that cycle is `scripts/reference/bd_sample_fy2026/`, the template to start
+a Bangladeshi cycle from.
+
+**International example:** `sample-data/sample-test-data/Business_Review_Sample_Input_FY2025.xlsx` (Meridian
+Technologies Group, FY2025 calendar year, USD, 3 entities on US GAAP / IFRS / Ind AS: churn, restructuring, a revolver
+draw, transfer pricing, a missing budget, DD/MM dates, a restatement) is the `SAMPLE-Client` client in a firm's
+copy, worked build `scripts/reference/meridian_fy2025/`. The complex Halcyon stress-test input is in
+`sample-data/complex-test-data/`.
 
 ## Running a cycle
 

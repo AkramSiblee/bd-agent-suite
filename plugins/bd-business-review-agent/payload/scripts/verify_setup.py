@@ -134,11 +134,13 @@ def main():
         info("OCR not available -- scanned trial balances and bank statements cannot be read automatically; "
              + ocr.INSTALL_HINT + " (pip install pytesseract pypdfium2 Pillow)")
 
-    sample = os.path.join(brlib.ROOT, "sample-data", "sample-test-data")
-    if os.path.isdir(sample) and any(n.endswith(".xlsx") for n in os.listdir(sample)):
-        ok("Sample test workbook present")
-    else:
-        info("Sample test workbook not found (only needed for test runs)")
+    for folder, label in (("bd-sample-test-data", "Bangladesh practice workbook (TEST-BD-Sample-FY2026)"),
+                          ("sample-test-data", "International sample workbook (TEST-Meridian-FY2025)")):
+        sample = os.path.join(brlib.ROOT, "sample-data", folder)
+        if os.path.isdir(sample) and any(n.endswith(".xlsx") for n in os.listdir(sample)):
+            ok(f"{label} present")
+        else:
+            info(f"{label} not found in sample-data/{folder} (only needed for test runs)")
 
     skill = os.path.join(brlib.ROOT, ".claude", "skills", "business-review-automation")
     refs = os.path.join(skill, "references")

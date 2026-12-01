@@ -7,7 +7,7 @@
     "linux_rclone_mount": "/home/yourname/gdrive/Business-Review-Automation"
   },
   "google_drive_root": "",
-  "active_client": "SAMPLE-Client",
+  "active_client": "SAMPLE-BD-Client",
   "inputs_subfolder": "Input",
   "outputs_subfolder": "Output",
   "_resulting_paths": {

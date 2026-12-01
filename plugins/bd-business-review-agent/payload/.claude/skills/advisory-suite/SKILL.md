@@ -126,7 +126,9 @@ Point to the deliverables by folder: `1_Validation`, `2_Review`, `3_Plan`, `4_Va
   comes from `config/firm-profile.json` and `references/bangladesh/`. The suite never asserts compliance on the firm's behalf.
 
 ## Tests (run after changing any module)
-- Review: Meridian (`TEST-Meridian-FY2025`): `final_qa`, `check_attribution`.
+- Review: the Bangladesh practice client (`TEST-BD-Sample-FY2026`, worked build `scripts/reference/bd_sample_fy2026/`;
+  `developer/test-cases/bd-sample/check_case.py`, 9 checks) and Meridian (`TEST-Meridian-FY2025`): `final_qa`,
+  `check_attribution`.
 - Plan / Value: `developer/test-cases/retail-ecommerce/` (30 + 16 checks).
 - Review → Plan → Review loop: `python developer/test-cases/review-plan-loop/run_loop.py` (14 checks).
 - 13-week cash flow: `developer/test-cases/cash13/` (13 checks). Lender package: `check_lender_case.py` (11 checks).
